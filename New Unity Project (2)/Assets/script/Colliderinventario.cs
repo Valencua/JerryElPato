@@ -1,0 +1,52 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class Colliderinventario : MonoBehaviour
+{
+    public Inventario inv;
+    public bool inrange;
+    public GameObject trigger;
+
+    private void Start()
+    {
+        inv = FindObjectOfType<Inventario>();
+    }
+    private void OnTriggerEnter2D(Collider2D coll)
+    {
+        inrange = true;
+        Debug.Log(coll);
+        trigger = coll.gameObject;
+    }
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Z) && inrange)
+        {
+            inv.AddItem(trigger);
+            Destroy(trigger);
+        }
+    }
+
+    private void OnTriggerExit2D (Collider2D coll)
+    {
+        inrange = false; 
+    }
+
+    //public void AddItem(GameObject item)
+    //{
+    //    Debug.Log(Bag.Count);
+    //    for (int i = 0; i < Bag.Count; i++)
+    //    {
+    //        Debug.Log(Bag[i]);
+    //        if (Bag[i].GetComponent<Image>().enabled == false)
+    //        {
+    //            Bag[i].GetComponent<Image>().enabled = true;
+    //            Bag[i].GetComponent<Image>().sprite = item.GetComponent<SpriteRenderer>().sprite;
+    //            break;
+    //        }
+    //    }
+    //}
+}
+

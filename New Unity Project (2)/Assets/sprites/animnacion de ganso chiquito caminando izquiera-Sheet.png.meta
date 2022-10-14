@@ -1,0 +1,592 @@
+fileFormatVersion: 2
+guid: 0525342b01afc7244966cff1bcd74c53
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: animnacion de ganso chiquito caminando izquiera-Sheet_0
+    21300002: animnacion de ganso chiquito caminando izquiera-Sheet_1
+    21300004: animnacion de ganso chiquito caminando izquiera-Sheet_2
+    21300006: animnacion de ganso chiquito caminando izquiera-Sheet_3
+    21300008: animnacion de ganso chiquito caminando izquiera-Sheet_4
+    21300010: animnacion de ganso chiquito caminando izquiera-Sheet_5
+    21300012: animnacion de ganso chiquito caminando izquiera-Sheet_6
+    21300014: animnacion de ganso chiquito caminando izquiera-Sheet_7
+    21300016: animnacion de ganso chiquito caminando izquiera-Sheet_8
+    21300018: animnacion de ganso chiquito caminando izquiera-Sheet_9
+    21300020: animnacion de ganso chiquito caminando izquiera-Sheet_10
+    21300022: animnacion de ganso chiquito caminando izquiera-Sheet_11
+    21300024: animnacion de ganso chiquito caminando izquiera-Sheet_12
+    21300026: animnacion de ganso chiquito caminando izquiera-Sheet_13
+    21300028: animnacion de ganso chiquito caminando izquiera-Sheet_14
+    21300030: animnacion de ganso chiquito caminando izquiera-Sheet_15
+    21300032: animnacion de ganso chiquito caminando izquiera-Sheet_16
+    21300034: animnacion de ganso chiquito caminando izquiera-Sheet_17
+    21300036: animnacion de ganso chiquito caminando izquiera-Sheet_18
+    21300038: animnacion de ganso chiquito caminando izquiera-Sheet_19
+    21300040: animnacion de ganso chiquito caminando izquiera-Sheet_20
+    21300042: animnacion de ganso chiquito caminando izquiera-Sheet_21
+    21300044: animnacion de ganso chiquito caminando izquiera-Sheet_22
+    21300046: animnacion de ganso chiquito caminando izquiera-Sheet_23
+  externalObjects: {}
+  serializedVersion: 9
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd5720b4b77fba46a01d5de65efb909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c01ced3e487d0e64999fb67992cd0e25
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68ce8a9e4d98b6042937ae85facab313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf79607e20656264684224eb02bc35b5
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe3fb6ef15748c643bb2343dfd168a3c
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba00bd39497c77a4d96a54d8a259a432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d82795764c9dc84a993558739660af8
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86e0c6cedac98424a9d0c0eabacdc74e
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4235209b83abece43b0bff64c47eac5b
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd50627196d0f540803cfb61e3c6191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443291371dc84984c90f39c50bb73c01
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d405c6649e64440b4e4926d809a386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b240fab943a9744c8f24d0de6e3cae0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3a78f72203f65f48838bead1349e326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 626667a09fb7d1a49b30d161532f42c6
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b34d9a3e687fdf4287b60b8b9d47181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b64592590d356c43aa07d0ccb52a3c5
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 900d10dc866e5ce4b99c690f7fb21f93
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aba00164fbdbe544a16d65f360676cc
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4830d67b41620ca4ebee8158b9d78795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802275f93f2dad642ada052d4317618a
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fdfe8efc1c5d2a41813e8fafaa1f660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ec1ddc0387170d42a0d932956042801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: animnacion de ganso chiquito caminando izquiera-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 2
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a0f0104bca877148bfeb55b90b66467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 21cf6d34f3a424e4ca837af3636cdb00
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

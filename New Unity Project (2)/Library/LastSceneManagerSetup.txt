@@ -1,0 +1,4 @@
+sceneSetups:
+- path: Assets/Scenes/Estado Salvaje.unity
+  isLoaded: 1
+  isActive: 1

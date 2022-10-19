@@ -17,4 +17,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Perdiste.unity
     guid: f40557fd610a0b040bdbdf1c5784f6bb
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2a4b4af0648e0484ab5867d2c20358b5
   m_configObjects: {}

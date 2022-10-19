@@ -17189,3 +17189,45 @@ PrefabInstance:
     m_RemovedComponents:
     - {fileID: 6667857393301534890, guid: a70b84241d4341b4d98810c43af5fc3e, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: a70b84241d4341b4d98810c43af5fc3e, type: 3}
+--- !u!1 &6667857393553608896 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6667857393301534893, guid: a70b84241d4341b4d98810c43af5fc3e,
+    type: 3}
+  m_PrefabInstance: {fileID: 6667857393553608895}
+  m_PrefabAsset: {fileID: 0}
+--- !u!60 &6667857393553608897
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6667857393553608896}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 70, y: 60}
+    newSize: {x: 70, y: 60}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 22.06546, y: 16.597641}
+      - {x: 34.960403, y: 99.94394}
+      - {x: 9.009796, y: 99.28381}
+      - {x: -30.764542, y: 98.62369}
+      - {x: -15.66008, y: 9.119797}
+      - {x: -15, y: 9}
+      - {x: -15.330078, y: -1.1864014}
+      - {x: -13.941124, y: -26.039246}
+      - {x: 17.611076, y: -24.388931}
+      - {x: 19.33007, y: -10.156967}
+      - {x: 19, y: 5}

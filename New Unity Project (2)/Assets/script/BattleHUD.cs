@@ -10,7 +10,7 @@ public class BattleHUD : MonoBehaviour
     public Slider VocalCordsSlider;
 
 
-    public void SetHUD(Unit unit)
+    /*public void SetHUD(Unit unit)
     {
         nameText.text = unit.unitName;
         lvlText.text = "Lvl" + unit.unitLevel;
@@ -30,5 +30,5 @@ public class BattleHUD : MonoBehaviour
     {
         VocalCordsSlider.value = vc;
     }
-
+    */
 }

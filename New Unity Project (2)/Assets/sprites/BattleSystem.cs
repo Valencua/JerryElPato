@@ -1,0 +1,360 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
+public enum BattleState { START, PLAYERTURN, ENEMYTURN, WON, LOST }
+
+public class BattleSystem : MonoBehaviour
+{
+    public GameObject playerPrefab;
+    public GameObject enemyPrefab;
+
+    public Transform playerSpawn;
+    public Transform enemySpawn;
+
+    Unit playerUnit;
+    Unit enemyUnit;
+
+    public BattleHUD playerHUD;
+    public BattleHUD enemyHUD;
+
+    public TextMeshPro dialogueText1;
+    public TextMeshPro dialogueText2;
+    public TextMeshPro dialogueText3;
+
+    public GameObject panel1;
+    public GameObject panel2;
+    public GameObject panel3;
+    public BattleState state;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        state = BattleState.START;
+        panel3.SetActive(false);
+        panel2.SetActive(false);
+        panel1.SetActive(true);
+        StartCoroutine(SetupBattle());
+    }
+
+    IEnumerator SetupBattle()
+    {
+        GameObject PlayerGO = Instantiate(playerPrefab, playerSpawn);
+        playerUnit = PlayerGO.GetComponent<Unit>();
+
+        GameObject EnemyGO = Instantiate(enemyPrefab, enemySpawn);
+        enemyUnit = EnemyGO.GetComponent<Unit>();
+
+        dialogueText1.text = enemyUnit.unitName + " se acerca no sospechosamente";
+
+        playerHUD.SetHUD(playerUnit);
+        enemyHUD.SetHUD(enemyUnit);
+
+        yield return new WaitForSeconds(2f);
+
+        state = BattleState.PLAYERTURN;
+        PlayerTurn();
+    }
+
+    void EndBattle()
+    {
+        if (state == BattleState.WON)
+        {
+            dialogueText1.text = "Ganaste la batalla";
+        }
+        else if (state == BattleState.LOST)
+        {
+            dialogueText1.text = "Perdiste...";
+        }
+
+    }
+
+    IEnumerator EnemyTurn()
+    {
+        dialogueText1.text = enemyUnit.unitName + " esta atacando";
+
+        yield return new WaitForSeconds(1f);
+
+        bool isDead = playerUnit.TakeDamage(enemyUnit.damage);
+
+        playerHUD.SetHP(playerUnit.CurrentHP);
+
+        yield return new WaitForSeconds(1f);
+
+        if (isDead)
+        {
+            state = BattleState.LOST;
+            EndBattle();
+        }
+        else
+        {
+            state = BattleState.PLAYERTURN;
+            PlayerTurn();
+        }
+    }
+
+    IEnumerator PlayerHeal()
+    {
+        playerUnit.Heal(playerUnit.damage + playerUnit.unitLevel);
+        enemyUnit.TakeDamage(playerUnit.MaxVocalCords / 20);
+
+        playerHUD.SetVC(playerUnit.CurrentVocalCords);
+        enemyHUD.SetHP(enemyUnit.CurrentHP);
+
+        if (enemyUnit.CurrentHP <= 0)
+        {
+            enemyUnit.CurrentHP = 1;
+        }
+
+        panel1.SetActive(true);
+        panel2.SetActive(false);
+        dialogueText1.text = "Desconcentraste al enemigo";
+
+        state = BattleState.ENEMYTURN;
+
+        yield return new WaitForSeconds(2f);
+
+        StartCoroutine(EnemyTurn());
+    }
+
+    IEnumerator PlayerAttack1()
+    {
+        if (playerUnit.CurrentVocalCords >= 10)
+        {
+            panel1.SetActive(true);
+            panel3.SetActive(false);
+            bool isDead = enemyUnit.TakeDamage(playerUnit.damage);
+
+            enemyHUD.SetHP(enemyUnit.CurrentHP);
+            playerUnit.VocalCords(10);
+            playerHUD.SetVC(playerUnit.CurrentVocalCords);
+
+            dialogueText1.text = "El ataque fue exitoso";
+
+            if (isDead)
+            {
+                state = BattleState.WON;
+            }
+            else
+            {
+                state = BattleState.ENEMYTURN;
+            }
+            yield return new WaitForSeconds(2f);
+
+
+            if (state == BattleState.WON)
+            {
+                EndBattle();
+            }
+            else
+            {
+                StartCoroutine(EnemyTurn());
+            }
+
+
+
+        }
+        else
+        {
+            panel1.SetActive(true);
+            panel3.SetActive(false);
+            dialogueText1.text = playerUnit.unitName + " no pudo atacar";
+            yield return new WaitForSeconds(2f);
+            state = BattleState.ENEMYTURN;
+            StartCoroutine(EnemyTurn());
+        }
+    }
+
+    IEnumerator PlayerAttack2()
+    {
+        if (playerUnit.CurrentVocalCords >= 7)
+        {
+            panel1.SetActive(true);
+            panel3.SetActive(false);
+            bool isDead = enemyUnit.TakeDamage(playerUnit.damage - 9);
+
+            enemyHUD.SetHP(enemyUnit.CurrentHP);
+            playerUnit.VocalCords(7);
+            playerHUD.SetVC(playerUnit.CurrentVocalCords);
+
+            dialogueText1.text = "El ataque fue exitoso";
+
+            if (isDead)
+            {
+                state = BattleState.WON;
+            }
+            else
+            {
+                state = BattleState.ENEMYTURN;
+            }
+            yield return new WaitForSeconds(2f);
+
+
+            if (state == BattleState.WON)
+            {
+                EndBattle();
+            }
+            else
+            {
+                StartCoroutine(EnemyTurn());
+            }
+
+
+
+        }
+        else
+        {
+            panel1.SetActive(true);
+            panel3.SetActive(false);
+            dialogueText1.text = playerUnit.unitName + " no pudo atacar";
+            yield return new WaitForSeconds(2f);
+            state = BattleState.ENEMYTURN;
+            StartCoroutine(EnemyTurn());
+        }
+    }
+
+    IEnumerator PlayerAttack3()
+    {
+        if (playerUnit.CurrentVocalCords >= 18)
+        {
+            panel1.SetActive(true);
+            panel3.SetActive(false);
+            bool isDead = enemyUnit.TakeDamage(playerUnit.damage + 15);
+
+            enemyHUD.SetHP(enemyUnit.CurrentHP);
+            playerUnit.VocalCords(18);
+            playerHUD.SetVC(playerUnit.CurrentVocalCords);
+
+            dialogueText1.text = "El ataque fue exitoso";
+
+            if (isDead)
+            {
+                state = BattleState.WON;
+            }
+            else
+            {
+                state = BattleState.ENEMYTURN;
+            }
+            yield return new WaitForSeconds(2f);
+
+
+            if (state == BattleState.WON)
+            {
+                EndBattle();
+            }
+            else
+            {
+                StartCoroutine(EnemyTurn());
+            }
+
+
+
+        }
+        else
+        {
+            panel1.SetActive(true);
+            panel3.SetActive(false);
+            dialogueText1.text = playerUnit.unitName + " no pudo atacar";
+            yield return new WaitForSeconds(2f);
+            state = BattleState.ENEMYTURN;
+            StartCoroutine(EnemyTurn());
+        }
+    }
+
+    IEnumerator PlayerAttack4()
+    {
+        if (playerUnit.CurrentVocalCords >= 25)
+        {
+            panel1.SetActive(true);
+            panel3.SetActive(false);
+            bool isDead = enemyUnit.TakeDamage(playerUnit.damage + 30);
+
+            enemyHUD.SetHP(enemyUnit.CurrentHP);
+            playerUnit.VocalCords(25);
+            playerHUD.SetVC(playerUnit.CurrentVocalCords);
+
+            dialogueText1.text = "El ataque fue exitoso";
+
+            if (isDead)
+            {
+                state = BattleState.WON;
+            }
+            else
+            {
+                state = BattleState.ENEMYTURN;
+            }
+            yield return new WaitForSeconds(2f);
+
+
+            if (state == BattleState.WON)
+            {
+                EndBattle();
+            }
+            else
+            {
+                StartCoroutine(EnemyTurn());
+            }
+
+
+
+        }
+        else
+        {
+            panel1.SetActive(true);
+            panel3.SetActive(false);
+            dialogueText1.text = playerUnit.unitName + " no pudo atacar";
+            yield return new WaitForSeconds(2f);
+            state = BattleState.ENEMYTURN;
+            StartCoroutine(EnemyTurn());
+        }
+    }
+
+    void PlayerTurn()
+    {
+        panel1.SetActive(false);
+        panel2.SetActive(true);
+        dialogueText2.text = "Qué hará " + playerUnit.unitName;
+    }
+
+    public void OnAttackButton()
+    {
+        if (state != BattleState.PLAYERTURN)
+            return;
+        panel2.SetActive(false);
+        panel3.SetActive(true);
+        dialogueText3.text = "Qué hará " + playerUnit.unitName;
+    }
+
+    public void OnHealButton()
+    {
+        if (state != BattleState.PLAYERTURN)
+            return;
+
+        StartCoroutine(PlayerHeal());
+    }
+    public void AttackButton1()
+    {
+        if (state != BattleState.PLAYERTURN)
+            return;
+        StartCoroutine(PlayerAttack1());
+    }
+    public void AttackButton2()
+    {
+        if (state != BattleState.PLAYERTURN)
+            return;
+        StartCoroutine(PlayerAttack2());
+    }
+    public void AttackButton3()
+    {
+        if (state != BattleState.PLAYERTURN)
+            return;
+        StartCoroutine(PlayerAttack3());
+    }
+    public void AttackButton4()
+    {
+        if (state != BattleState.PLAYERTURN)
+            return;
+        StartCoroutine(PlayerAttack4());
+    }
+}

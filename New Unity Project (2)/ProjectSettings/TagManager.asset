@@ -10,6 +10,7 @@ TagManager:
   - "Obst\xE1culo"
   - Agua
   - Huevo
+  - Item
   layers:
   - Default
   - TransparentFX

@@ -189,10 +189,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7a893e15b91d9542abe30f14a219c0a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
   textLabel: {fileID: 1966561939}
 --- !u!114 &96463204
 MonoBehaviour:
@@ -275055,10 +275051,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7a893e15b91d9542abe30f14a219c0a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
   textLabel: {fileID: 0}
 --- !u!60 &1237030520
 PolygonCollider2D:
@@ -275115,10 +275107,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ffe7767710eda604db687e870951ed1f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
   texto: {fileID: 123735243}
 --- !u!1 &1588742333 stripped
 GameObject:
@@ -275136,10 +275124,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3e201185ceb2de84b813f1ee5a490705, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
   m_Name: 
   m_EditorClassIdentifier: 
   inv: {fileID: 0}
@@ -275193,10 +275177,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ffe7767710eda604db687e870951ed1f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
   m_Name: 
   m_EditorClassIdentifier: 
   texto: {fileID: 2074288338}
@@ -275345,10 +275325,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ffe7767710eda604db687e870951ed1f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
   texto: {fileID: 1096386249}
 --- !u!58 &1825966504
 CircleCollider2D:
@@ -275458,16 +275434,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color:
-    r: 1
-    g: 1
-    b: 1
-    a: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
@@ -275482,42 +275450,25 @@ MonoBehaviour:
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
+    serializedVersion: 2
     rgba: 4278190080
-  m_fontColor:
-    r: 0
-    g: 0
-    b: 0
-    a: 1
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
-    topLeft:
-      r: 1
-      g: 1
-      b: 1
-      a: 1
-    topRight:
-      r: 1
-      g: 1
-      b: 1
-      a: 1
-    bottomLeft:
-      r: 1
-      g: 1
-      b: 1
-      a: 1
-    bottomRight:
-      r: 1
-      g: 1
-      b: 1
-      a: 1
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
   m_fontColorGradientPreset: {fileID: 0}
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_overrideHtmlColors: 0
   m_faceColor:
+    serializedVersion: 2
     rgba: 4294967295
   m_outlineColor:
+    serializedVersion: 2
     rgba: 4278190080
   m_fontSize: 20
   m_fontSizeBase: 20
@@ -276044,6 +275995,47 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 412860367213756234, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 37
+      objectReference: {fileID: 0}
+    - target: {fileID: 412860367213756234, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1308552193491552943, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -164
+      objectReference: {fileID: 0}
+    - target: {fileID: 1888898789932481406, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 5a844203b0005044296308188c7e2456,
+        type: 3}
+    - target: {fileID: 2220345775934596132, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -364
+      objectReference: {fileID: 0}
+    - target: {fileID: 2498883815295328883, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -363
+      objectReference: {fileID: 0}
+    - target: {fileID: 2498883815295328883, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.8685029
+      objectReference: {fileID: 0}
+    - target: {fileID: 2498883815295328883, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: -1.8798025
+      objectReference: {fileID: 0}
     - target: {fileID: 3097231981110240036, guid: 815634b65b1c71140917ec34f465deb3,
         type: 3}
       propertyPath: Visible
@@ -276059,6 +276051,31 @@ PrefabInstance:
       propertyPath: InvVisible
       value: 
       objectReference: {fileID: 792270812}
+    - target: {fileID: 7654623741909094148, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 238
+      objectReference: {fileID: 0}
+    - target: {fileID: 8081766528918290439, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 63.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8081766528918290439, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8081766528918290439, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 1122.8743
+      objectReference: {fileID: 0}
+    - target: {fileID: 8081766528918290439, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 634.19305
+      objectReference: {fileID: 0}
     - target: {fileID: 8081766529784814801, guid: 815634b65b1c71140917ec34f465deb3,
         type: 3}
       propertyPath: m_LocalPosition.x

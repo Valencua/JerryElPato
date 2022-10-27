@@ -15,14 +15,16 @@ public class Colliderinventario : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D coll)
     {
-        inrange = true;
         Debug.Log(coll);
+
+        if (coll.CompareTag("Item"))
+        inrange = true;
         trigger = coll.gameObject;
     }
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Z) && inrange)
+        if (Input.GetKeyDown(KeyCode.E) && inrange)
         {
             inv.AddItem(trigger);
             Destroy(trigger);

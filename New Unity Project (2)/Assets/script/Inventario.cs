@@ -7,38 +7,43 @@ public class Inventario : MonoBehaviour
 {
     public List<GameObject> Bag = new List<GameObject>();
     public GameObject inv;
-    //public bool isVisible;
     public GameObject Selector;
     public int ID;
+    public IsVisible InvVisible;
+
+
+
 
     public void Navegar()
+    
     {
-        if (Input.GetKeyDown(KeyCode.RightArrow) && ID<Bag.Count - 1)
+        if (InvVisible.Visible == true)
+        { 
+        if (Input.GetKeyDown(KeyCode.C) && ID<Bag.Count - 1)
         {
 
             ID++;
 
         }
-        if (Input.GetKeyDown(KeyCode.LeftArrow) && ID > 0)
+        if (Input.GetKeyDown(KeyCode.Z) && ID > 0)
         {
 
             ID--;
 
         }
-        if(Selector)
+        }
+        if (Selector)
             Selector.transform.position = Bag[ID].transform.position;
+        
     }
 
-    // Update is called once per frame
-    //void Update()
-    //{
-    //    gameObject.SetActive(isVisible);
-    //    if (Input.GetKeyDown(KeyCode.E))
-    //    {
-    //        isVisible = !isVisible;
-    //    }
-    //    Navegar();
-    //}
+    void Update()
+    {
+        Navegar();
+    }
+
+   
+
 
 
     //// Start is called before the first frame update

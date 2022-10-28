@@ -275306,6 +275306,7 @@ GameObject:
   - component: {fileID: 1825966505}
   - component: {fileID: 1825966504}
   - component: {fileID: 1825966503}
+  - component: {fileID: 1825966507}
   m_Layer: 0
   m_Name: megafono
   m_TagString: Item
@@ -275404,6 +275405,18 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1825966507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1825966502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 252d0b101d8729e4b87cc6aa93f8cd66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1966561938
 GameObject:
   m_ObjectHideFlags: 0
@@ -276193,3 +276206,21 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 815634b65b1c71140917ec34f465deb3, type: 3}
+--- !u!1 &8081766527853645638 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3610197725484848440, guid: 815634b65b1c71140917ec34f465deb3,
+    type: 3}
+  m_PrefabInstance: {fileID: 8081766527853645637}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8081766527853645639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8081766527853645638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b6bae8c710b40d4489f63ea1818ca39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

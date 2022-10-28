@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-public enum BattleState { START, PLAYERTURN, ENEMYTURN, WON, LOST }
+public enum BattleState { START, PLAYERTURN, ENEMYTURN, WON, LOST, RUN }
 
 public class BattleSystem : MonoBehaviour
 {
@@ -19,14 +19,17 @@ public class BattleSystem : MonoBehaviour
     public BattleHUD playerHUD;
     public BattleHUD enemyHUD;
 
-    public TextMeshPro dialogueText1;
-    public TextMeshPro dialogueText2;
-    public TextMeshPro dialogueText3;
+    public TextMeshProUGUI dialogueText1;
+    public TextMeshProUGUI dialogueText2;
+    public TextMeshProUGUI dialogueText3;
 
     public GameObject panel1;
     public GameObject panel2;
     public GameObject panel3;
     public BattleState state;
+
+    public Inventario Inv;
+    public IsVisible Visible;
 
     // Start is called before the first frame update
     void Start()
@@ -66,6 +69,10 @@ public class BattleSystem : MonoBehaviour
         else if (state == BattleState.LOST)
         {
             dialogueText1.text = "Perdiste...";
+        }
+        else if ( state == BattleState.RUN)
+        {
+            dialogueText1.text = "Escapaste de la pelea";
         }
 
     }
@@ -310,6 +317,16 @@ public class BattleSystem : MonoBehaviour
         }
     }
 
+    IEnumerator PlayerFailedRun()
+    {
+        panel2.SetActive(false);
+        panel1.SetActive(true);
+        dialogueText1.text = "¡No se pudo escapar!";
+        yield return new WaitForSeconds(2f);
+        state = BattleState.ENEMYTURN;
+        StartCoroutine(EnemyTurn());
+    }
+
     void PlayerTurn()
     {
         panel1.SetActive(false);
@@ -356,5 +373,39 @@ public class BattleSystem : MonoBehaviour
         if (state != BattleState.PLAYERTURN)
             return;
         StartCoroutine(PlayerAttack4());
+    }
+    public void RunButton()
+    {
+        if (playerUnit.CurrentHP > playerUnit.MaxHP * 0.75)
+        {
+            state = BattleState.RUN;
+            panel2.SetActive(false);
+            panel1.SetActive(true);
+            EndBattle();
+        }
+        else if (playerUnit.CurrentHP < playerUnit.MaxHP * 0.75)
+        {
+            StartCoroutine(PlayerFailedRun());
+        }
+    }
+
+    public void ObjectButton()
+    {
+        if (state != BattleState.PLAYERTURN)
+        {
+            return;
+        }
+        else if (state == BattleState.PLAYERTURN)
+        {
+            Visible.inv.gameObject.SetActive(true);
+            Visible.Visible = true;
+            panel2.SetActive(false);
+            Inv.InvCombate();
+        }
+    }
+
+    IEnumerator PlayerInv()
+    {
+
     }
 }

@@ -10,6 +10,12 @@ public class Inventario : MonoBehaviour
     public GameObject Selector;
     public int ID;
     public IsVisible InvVisible;
+    public BattleSystem Battle;
+    Image Slot1;
+    Image Slot2;
+    Image Slot3;
+    Image Slot4;
+    public Megafono Mega;
 
 
 
@@ -34,6 +40,21 @@ public class Inventario : MonoBehaviour
         }
         if (Selector)
             Selector.transform.position = Bag[ID].transform.position;
+        if (Battle.state == BattleState.PLAYERTURN)
+        {
+            if (Input.GetKeyDown(KeyCode.E) && ID == 0)
+            {
+                if (Slot1 == true)
+                {
+                    Mega = FindObjectOfType<Megafono>();
+                    if (Mega == true)
+                    {
+                        Mega.MegafonoBattle();
+                    }
+
+                }
+            }
+        }
         
     }
 
@@ -67,4 +88,10 @@ public class Inventario : MonoBehaviour
             }
         }
     }
+    public void InvCombate()
+    {
+        Navegar();
+    }
 }
+
+

@@ -8,6 +8,8 @@ public class Colliderinventario : MonoBehaviour
     public Inventario inv;
     public bool inrange;
     public GameObject trigger;
+    public Megafono Mega;
+    public ItemHolder Hold;
 
     private void Start()
     {
@@ -21,6 +23,7 @@ public class Colliderinventario : MonoBehaviour
         {
             inrange = true;
             trigger = coll.gameObject;
+            Mega = FindObjectOfType<Megafono>();
         }
     }
 

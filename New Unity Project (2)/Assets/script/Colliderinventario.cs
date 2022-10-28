@@ -13,6 +13,7 @@ public class Colliderinventario : MonoBehaviour
 
     private void Start()
     {
+        Hold = FindObjectOfType<ItemHolder>();
         inv = FindObjectOfType<Inventario>();
     }
     private void OnTriggerEnter2D(Collider2D coll)
@@ -33,6 +34,7 @@ public class Colliderinventario : MonoBehaviour
         {
             inv.AddItem(trigger);
             Destroy(trigger);
+            Hold.ScriptHold();
         }
     }
 

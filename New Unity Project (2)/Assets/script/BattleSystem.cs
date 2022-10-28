@@ -31,9 +31,14 @@ public class BattleSystem : MonoBehaviour
     public Inventario Inv;
     public IsVisible Visible;
 
+    public GameObject PlayerGO;
+    public GameObject EnemyGO;
+
     // Start is called before the first frame update
     void Start()
     {
+        Inv = FindObjectOfType<Inventario>();
+        Visible = FindObjectOfType<IsVisible>();
         state = BattleState.START;
         panel3.SetActive(false);
         panel2.SetActive(false);
@@ -43,10 +48,10 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator SetupBattle()
     {
-        GameObject PlayerGO = Instantiate(playerPrefab, playerSpawn);
+        PlayerGO = Instantiate(playerPrefab, playerSpawn);
         playerUnit = PlayerGO.GetComponent<Unit>();
 
-        GameObject EnemyGO = Instantiate(enemyPrefab, enemySpawn);
+        EnemyGO = Instantiate(enemyPrefab, enemySpawn);
         enemyUnit = EnemyGO.GetComponent<Unit>();
 
         dialogueText1.text = enemyUnit.unitName + " se acerca no sospechosamente";
@@ -60,7 +65,7 @@ public class BattleSystem : MonoBehaviour
         PlayerTurn();
     }
 
-    void EndBattle()
+     public void EndBattle()
     {
         if (state == BattleState.WON)
         {
@@ -77,7 +82,7 @@ public class BattleSystem : MonoBehaviour
 
     }
 
-    IEnumerator EnemyTurn()
+    public IEnumerator EnemyTurn()
     {
         dialogueText1.text = enemyUnit.unitName + " esta atacando";
 
@@ -374,7 +379,7 @@ public class BattleSystem : MonoBehaviour
             return;
         StartCoroutine(PlayerAttack4());
     }
-    public void RunButton()
+    public void OnRunButton()
     {
         if (playerUnit.CurrentHP > playerUnit.MaxHP * 0.75)
         {
@@ -389,7 +394,7 @@ public class BattleSystem : MonoBehaviour
         }
     }
 
-    public void ObjectButton()
+    public void OnObjectButton()
     {
         if (state != BattleState.PLAYERTURN)
         {
@@ -404,8 +409,4 @@ public class BattleSystem : MonoBehaviour
         }
     }
 
-    IEnumerator PlayerInv()
-    {
-
-    }
 }

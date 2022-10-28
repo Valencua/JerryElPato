@@ -11,14 +11,18 @@ public class Inventario : MonoBehaviour
     public int ID;
     public IsVisible InvVisible;
     public BattleSystem Battle;
-    Image Slot1;
-    Image Slot2;
-    Image Slot3;
-    Image Slot4;
+    public Image Slot1;
+    public Image Slot2;
+    public Image Slot3;
+    public Image Slot4;
     public Megafono Mega;
 
 
 
+    public void Start()
+    {
+        Battle = FindObjectOfType<BattleSystem>(); 
+    }
 
     public void Navegar()
     
@@ -62,17 +66,6 @@ public class Inventario : MonoBehaviour
     {
         Navegar();
     }
-
-   
-
-
-
-    //// Start is called before the first frame update
-    //void Awake()
-    //{
-    //    inv = Instantiate(invPreFab);
-
-    //}
 
     public void AddItem(GameObject item)
     {

@@ -369334,8 +369334,9 @@ GameObject:
   - component: {fileID: 1666939081}
   - component: {fileID: 1666939080}
   - component: {fileID: 1666939079}
-  - component: {fileID: 1666939078}
   - component: {fileID: 1666939082}
+  - component: {fileID: 1666939078}
+  - component: {fileID: 1666939083}
   m_Layer: 0
   m_Name: maquina de garra estatico
   m_TagString: Untagged
@@ -369352,10 +369353,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1666939077}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ffe7767710eda604db687e870951ed1f, type: 3}
+  m_Script: {fileID: 11500000, guid: b9d3ee04890008544a48d3c7b03f05c1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   texto: {fileID: 2074288338}
+  thisAnim: {fileID: 1666939083}
 --- !u!61 &1666939079
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -369374,7 +369376,7 @@ BoxCollider2D:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 64, y: 64}
-    newSize: {x: 0.64, y: 0.64}
+    newSize: {x: 64, y: 64}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -369424,7 +369426,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.64, y: 0.64}
+  m_Size: {x: 64, y: 64}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -369462,7 +369464,7 @@ BoxCollider2D:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 64, y: 64}
-    newSize: {x: 0.64, y: 0.64}
+    newSize: {x: 64, y: 64}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -369470,6 +369472,25 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 32.451126, y: 34.774796}
   m_EdgeRadius: 0
+--- !u!95 &1666939083
+Animator:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1666939077}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 7003c5060a36d9942a4033cbf9d00bee, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorControllerStateOnDisable: 0
 --- !u!1 &1825966502
 GameObject:
   m_ObjectHideFlags: 0
@@ -370365,7 +370386,7 @@ PrefabInstance:
     - target: {fileID: 8081766529784814805, guid: 815634b65b1c71140917ec34f465deb3,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 815634b65b1c71140917ec34f465deb3, type: 3}

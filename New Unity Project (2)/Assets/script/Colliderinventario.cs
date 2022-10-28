@@ -18,8 +18,10 @@ public class Colliderinventario : MonoBehaviour
         Debug.Log(coll);
 
         if (coll.CompareTag("Item"))
-        inrange = true;
-        trigger = coll.gameObject;
+        {
+            inrange = true;
+            trigger = coll.gameObject;
+        }
     }
 
     private void Update()

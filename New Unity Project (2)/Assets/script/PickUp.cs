@@ -23,6 +23,7 @@ public class PickUp : MonoBehaviour
         if (collision.CompareTag("Jerry"))
         {
             texto.gameObject.SetActive(true);
+            
             //Se puede agarrar
         }
     }

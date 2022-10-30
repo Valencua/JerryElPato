@@ -1,4 +1,0 @@
-sceneSetups:
-- path: Assets/Scenes/Club Ciudad.unity
-  isLoaded: 1
-  isActive: 1

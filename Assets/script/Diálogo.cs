@@ -10,6 +10,7 @@ public class Diálogo : MonoBehaviour
     public GameObject texto;
     private bool Agarrar;
     private bool cerrar;
+    public PlayerControler player;
 
     void Start()
     {
@@ -30,12 +31,14 @@ public class Diálogo : MonoBehaviour
                 dialogo.gameObject.SetActive(true);
                 caja.gameObject.SetActive(true);
                 cerrar = true;
+                player.enabled = false;
             }
             if (Input.GetButtonDown("Fire1") && cerrar)
             {
                 Debug.Log("Debería andar");
                 dialogo.gameObject.SetActive(false);
                 caja.gameObject.SetActive(false);
+                player.enabled = true;
             }
         }
     }

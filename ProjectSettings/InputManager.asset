@@ -186,8 +186,8 @@ InputManager:
     descriptiveName: 
     descriptiveNegativeName: 
     negativeButton: 
-    positiveButton: joystick button 0
-    altNegativeButton: 
+    positiveButton: mouse 0
+    altNegativeButton: left ctrl
     altPositiveButton: 
     gravity: 1000
     dead: 0.001

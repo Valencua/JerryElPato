@@ -11,6 +11,7 @@ public class Diálogo : MonoBehaviour
     private bool Agarrar;
     private bool cerrar;
     public PlayerControler player;
+    public Animator playeranim;
 
     void Start()
     {
@@ -31,6 +32,7 @@ public class Diálogo : MonoBehaviour
                 dialogo.gameObject.SetActive(true);
                 caja.gameObject.SetActive(true);
                 cerrar = true;
+                player.enabled = false;
                 player.enabled = false;
             }
             if (Input.GetButtonDown("Fire1") && cerrar)

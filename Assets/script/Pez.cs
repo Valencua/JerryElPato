@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class Pez : MonoBehaviour
 {
-
+private Animator thisAnim;
 public GameObject dialogo1;
 public GameObject dialogo2;
 public GameObject dialogo3;
@@ -22,6 +22,7 @@ private bool texto6;
 private bool texto7;
 private bool cerrar;
 public PlayerControler player;
+public Animator playeranim;
 
 void Start()
 {
@@ -40,6 +41,7 @@ void Update()
             caja.gameObject.SetActive(true);
             texto2 = true;
             player.enabled = false;
+            playeranim.enabled = false;
         if (Input.GetButtonDown("Fire1") && texto2)
         {
             texto3 = true;

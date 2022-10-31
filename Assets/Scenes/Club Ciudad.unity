@@ -369334,6 +369334,7 @@ MonoBehaviour:
   caja: {fileID: 1078048808}
   texto: {fileID: 123735243}
   player: {fileID: 1588742337}
+  playeranim: {fileID: 1588742336}
 --- !u!60 &1237030520
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -369725,6 +369726,7 @@ MonoBehaviour:
   caja: {fileID: 1078048808}
   texto: {fileID: 1096386249}
   player: {fileID: 0}
+  playeranim: {fileID: 0}
 --- !u!1 &1966561938
 GameObject:
   m_ObjectHideFlags: 0

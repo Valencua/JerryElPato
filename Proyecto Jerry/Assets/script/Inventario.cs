@@ -26,13 +26,34 @@ public class Inventario : MonoBehaviour
     }
 
     public void Navegar()
-    
+
+    { 
+            if (InvVisible.Visible == true)
+            {
+                if (Input.GetKeyDown(KeyCode.C) && ID < Bag.Count - 1)
+                {
+
+                    ID++;
+
+                }
+                if (Input.GetKeyDown(KeyCode.Z) && ID > 0)
+                {
+
+                    ID--;
+
+                }
+            }
+        if (Selector)
+            Selector.transform.position = Bag[ID].transform.position;   
+    }
+
+    public void NavegarCombate()
     {
         if (Battle.state == BattleState.PLAYERTURN)
         {
 
 
-        
+
             if (InvVisible.Visible == true)
             {
                 if (Input.GetKeyDown(KeyCode.C) && ID < Bag.Count - 1)
@@ -52,7 +73,6 @@ public class Inventario : MonoBehaviour
                 Selector.transform.position = Bag[ID].transform.position;
             if (Input.GetKeyDown(KeyCode.E) && ID == 0)
             {
-                Debug.Log("trigger");
 
                 if (Slot1.GetComponent<Image>().enabled == true)
                 {
@@ -67,6 +87,9 @@ public class Inventario : MonoBehaviour
 
 
     }
+
+
+
 
     void Update()
     {
@@ -93,7 +116,7 @@ public class Inventario : MonoBehaviour
     {
         hold = FindObjectOfType<ItemHolder>();
         Mega = hold.Mega;
-        Navegar();
+        NavegarCombate();
     }
 }
 

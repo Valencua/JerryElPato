@@ -12,6 +12,8 @@ public class Pez : MonoBehaviour
     public GameObject miniaturaP;
     private int index;
 
+        
+    
     void Start()
     {
         textComponent.text = string.Empty;
@@ -75,5 +77,6 @@ public class Pez : MonoBehaviour
             Destroy(miniaturaP);
         }
     }
+     
 }
 

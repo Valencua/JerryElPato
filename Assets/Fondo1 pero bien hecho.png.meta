@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: fe3c02e0f0f6d4d4382e8987a1751574
+guid: 70d8c1228d85ea84a9da24fbf61bd8c5
 TextureImporter:
   fileIDToRecycleName: {}
   externalObjects: {}
@@ -75,7 +75,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 439fadef0e781ba428e603578981b6fa
+    spriteID: b432928b5a97fef469c8dadded2dad51
     vertices: []
     indices: 
     edges: []

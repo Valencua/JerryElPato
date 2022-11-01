@@ -13,8 +13,8 @@ public class BattleSystem : MonoBehaviour
     public Transform playerSpawn;
     public Transform enemySpawn;
 
-    Unit playerUnit;
-    Unit enemyUnit;
+    public Unit playerUnit;
+    public Unit enemyUnit;
 
     public BattleHUD playerHUD;
     public BattleHUD enemyHUD;
@@ -31,9 +31,6 @@ public class BattleSystem : MonoBehaviour
     public Inventario Inv;
     public IsVisible Visible;
 
-    public GameObject PlayerGO;
-    public GameObject EnemyGO;
-
     // Start is called before the first frame update
     void Start()
     {
@@ -48,6 +45,9 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator SetupBattle()
     {
+        GameObject PlayerGO;
+        GameObject EnemyGO;
+
         PlayerGO = Instantiate(playerPrefab, playerSpawn);
         playerUnit = PlayerGO.GetComponent<Unit>();
 

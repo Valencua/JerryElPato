@@ -76,13 +76,17 @@ public class Inventario : MonoBehaviour
 
                 if (Slot1.GetComponent<Image>().enabled == true)
                 {
-                    if (Mega == true)
+                    Debug.Log("slot ocupado");
+                    if (Mega == hold.Mega)
                     {
                         Mega.MegafonoBattle();
                     }
-
                 }
+
+                
             }
+                 
+          
         }
 
 

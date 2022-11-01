@@ -2748,25 +2748,6 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 735515866}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &826246100
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 826246094}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d622bcbe172ad9e4f98559390a7d4478, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  unitName: Gansochikito
-  unitLevel: 3
-  damage: 7
-  MaxHP: 89
-  CurrentHP: 89
-  MaxVocalCords: 0
-  CurrentVocalCords: 0
 --- !u!1001 &927564796
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3313,7 +3294,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2, y: -98.4}
+  m_AnchoredPosition: {x: -2, y: -98.40001}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1087710362
@@ -4412,7 +4393,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2, y: -98.4}
+  m_AnchoredPosition: {x: -2, y: -98.40001}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1809454496
@@ -4520,7 +4501,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2, y: -98.4}
+  m_AnchoredPosition: {x: -2, y: -98.40001}
   m_SizeDelta: {x: 0, y: 0.0000076293945}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1842282799

@@ -20,11 +20,11 @@ public class Megafono : MonoBehaviour
     void Update()
     {
         Visible = FindObjectOfType<IsVisible>();
-        enemyUnit = Battle.EnemyGO.GetComponent<Unit>();
-        playerUnit = Battle.PlayerGO.GetComponent<Unit>();
+        enemyUnit = Battle.enemyUnit;
+        playerUnit = Battle.playerUnit;
         Battle = FindObjectOfType<BattleSystem>();
         enemyHUD = FindObjectOfType<BattleHUD>();
-        enemyHUD.SetHUD(enemyUnit);
+        //enemyHUD.SetHUD(enemyUnit);
     }
 
     public IEnumerator MegafonoBattle()

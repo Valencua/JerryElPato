@@ -3,13 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class Menú : MonoBehaviour
+
+public class Botón : MonoBehaviour
 {
-    public BoxCollider2D jugar;
-    public BoxCollider2D cargar;
-    public BoxCollider2D salir;
-    Botones collision;
-    public GameObject botonJugar;
     public int escena;
     // Start is called before the first frame update
     void Start()
@@ -20,11 +16,10 @@ public class Menú : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        collision = FindObjectOfType<Botones>();
+        
     }
-    public void CambioEscena()
+    public void Play()
     {
         SceneManager.LoadScene(escena);
     }
-        
-
+}

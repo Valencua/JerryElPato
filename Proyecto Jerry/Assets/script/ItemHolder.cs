@@ -10,13 +10,13 @@ public class ItemHolder : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        collision = FindObjectOfType<Colliderinventario>();
+        
     }
 
     // Update is called once per frame
     void Update()
     {
-
+        collision = FindObjectOfType<Colliderinventario>();
     }
 
     public void ScriptHold()

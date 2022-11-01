@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class Enemies : MonoBehaviour
 
@@ -16,9 +17,13 @@ public class Enemies : MonoBehaviour
     public int escena;
     public Vector3 movement;
     public int caminando;
+    public CanvasInv inv;
+    public ItemHolder Hold;
     // Start is called before the first frame update
     void Start()
     {
+        Hold = FindObjectOfType<ItemHolder>();
+        inv = FindObjectOfType<CanvasInv>();
         anim.SetBool("Caminando", false);
         target = GameObject.Find("Jerry").transform;
     }
@@ -38,13 +43,15 @@ public class Enemies : MonoBehaviour
 
             if (target && distanceBtwPlayer > maxDistance)
             {
-                
+
                 movement = transform.position = Vector2.MoveTowards(transform.position, target.position, Time.deltaTime * speed);
 
 
             }
             else
             {
+                DontDestroyOnLoad(inv);
+                DontDestroyOnLoad(Hold.Mega);
                 SceneManager.LoadScene(escena);
             }
         }

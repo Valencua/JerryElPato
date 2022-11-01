@@ -8,10 +8,18 @@ public class Megafono : MonoBehaviour
     Unit enemyUnit;
     BattleSystem Battle;
     BattleHUD enemyHUD;
+    IsVisible Visible;
     
     // Start is called before the first frame update
     void Start()
     {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        Visible = FindObjectOfType<IsVisible>();
         enemyUnit = Battle.EnemyGO.GetComponent<Unit>();
         playerUnit = Battle.PlayerGO.GetComponent<Unit>();
         Battle = FindObjectOfType<BattleSystem>();
@@ -19,14 +27,10 @@ public class Megafono : MonoBehaviour
         enemyHUD.SetHUD(enemyUnit);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
     public IEnumerator MegafonoBattle()
     {
+        Visible.inv.gameObject.SetActive(false);
+        Visible.Visible = false;
         Battle.panel1.SetActive(true);
         Battle.panel2.SetActive(false);
         bool IsDead = enemyUnit.TakeDamage(playerUnit.damage * 2);

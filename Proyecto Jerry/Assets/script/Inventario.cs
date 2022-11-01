@@ -16,41 +16,46 @@ public class Inventario : MonoBehaviour
     public Image Slot3;
     public Image Slot4;
     public Megafono Mega;
-
+    public ItemHolder hold;
+    public Colliderinventario collision;
 
 
     public void Start()
     {
-        Battle = FindObjectOfType<BattleSystem>(); 
+        //Battle = FindObjectOfType<BattleSystem>(); 
     }
 
     public void Navegar()
     
     {
-        if (InvVisible.Visible == true)
-        { 
-        if (Input.GetKeyDown(KeyCode.C) && ID<Bag.Count - 1)
-        {
-
-            ID++;
-
-        }
-        if (Input.GetKeyDown(KeyCode.Z) && ID > 0)
-        {
-
-            ID--;
-
-        }
-        }
-        if (Selector)
-            Selector.transform.position = Bag[ID].transform.position;
         if (Battle.state == BattleState.PLAYERTURN)
         {
+
+
+        
+            if (InvVisible.Visible == true)
+            {
+                if (Input.GetKeyDown(KeyCode.C) && ID < Bag.Count - 1)
+                {
+
+                    ID++;
+
+                }
+                if (Input.GetKeyDown(KeyCode.Z) && ID > 0)
+                {
+
+                    ID--;
+
+                }
+            }
+            if (Selector)
+                Selector.transform.position = Bag[ID].transform.position;
             if (Input.GetKeyDown(KeyCode.E) && ID == 0)
             {
-                if (Slot1 == true)
+                Debug.Log("trigger");
+
+                if (Slot1.GetComponent<Image>().enabled == true)
                 {
-                    Mega = FindObjectOfType<Megafono>();
                     if (Mega == true)
                     {
                         Mega.MegafonoBattle();
@@ -59,11 +64,13 @@ public class Inventario : MonoBehaviour
                 }
             }
         }
-        
+
+
     }
 
     void Update()
     {
+        Battle = FindObjectOfType<BattleSystem>();
         Navegar();
     }
 
@@ -78,11 +85,14 @@ public class Inventario : MonoBehaviour
                 Bag[i].GetComponent<Image>().enabled = true;
                 Bag[i].GetComponent<Image>().sprite = item.GetComponent<SpriteRenderer>().sprite;
                 break;
+
             }
         }
     }
     public void InvCombate()
     {
+        hold = FindObjectOfType<ItemHolder>();
+        Mega = hold.Mega;
         Navegar();
     }
 }

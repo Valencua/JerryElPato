@@ -20,4 +20,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Combate.unity
     guid: 2a4b4af0648e0484ab5867d2c20358b5
+  - enabled: 1
+    path: "Assets/Scenes/Men\xFA.unity"
+    guid: 9a3bbcd78d5ce754b8f5c4bc1c1fda34
   m_configObjects: {}

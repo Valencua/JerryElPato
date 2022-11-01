@@ -11,6 +11,9 @@ TagManager:
   - Agua
   - Huevo
   - Item
+  - jugar
+  - cargar
+  - salir
   layers:
   - Default
   - TransparentFX

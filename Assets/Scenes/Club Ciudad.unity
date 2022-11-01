@@ -369033,6 +369033,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8081766529784814807, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_UiScaleMode
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 815634b65b1c71140917ec34f465deb3, type: 3}
 --- !u!1 &702367830 stripped
@@ -369097,7 +369102,6 @@ GameObject:
   - component: {fileID: 808891592}
   - component: {fileID: 808891591}
   - component: {fileID: 808891590}
-  - component: {fileID: 808891589}
   - component: {fileID: 808891588}
   m_Layer: 0
   m_Name: megafonocopy
@@ -369116,32 +369120,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 252d0b101d8729e4b87cc6aa93f8cd66, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &808891589
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 808891587}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ffe7767710eda604db687e870951ed1f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Name: 
-  m_EditorClassIdentifier: 
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!58 &808891590
@@ -369669,6 +369647,25 @@ MonoBehaviour:
   trigger: {fileID: 0}
   Mega: {fileID: 0}
   Hold: {fileID: 0}
+--- !u!114 &1588742335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588742333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d622bcbe172ad9e4f98559390a7d4478, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unitName: Jerry
+  unitLevel: 1
+  damage: 10
+  MaxHP: 100
+  CurrentHP: 100
+  MaxVocalCords: 100
+  CurrentVocalCords: 100
 --- !u!95 &1588742336 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 3045082837756169608, guid: 7d8ba4ff15560554788f2b0a02b8954a,
@@ -369867,7 +369864,6 @@ GameObject:
   - component: {fileID: 1825966505}
   - component: {fileID: 1825966504}
   - component: {fileID: 1825966508}
-  - component: {fileID: 1825966503}
   - component: {fileID: 1825966507}
   m_Layer: 0
   m_Name: megafono
@@ -369876,18 +369872,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1825966503
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1825966502}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ffe7767710eda604db687e870951ed1f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!58 &1825966504
 CircleCollider2D:
   m_ObjectHideFlags: 0

@@ -11,11 +11,13 @@ public class Pez : MonoBehaviour
     public GameObject miniaturaJ; 
     public GameObject miniaturaP;
     private int index;
+    public Animator pez;
 
         
     
     void Start()
     {
+        pez.SetTrigger("Saliendo");
         textComponent.text = string.Empty;
         InicioDiálogo();
     }
@@ -38,11 +40,13 @@ public class Pez : MonoBehaviour
         {
             miniaturaJ.gameObject.SetActive(false);
             miniaturaP.gameObject.SetActive(true);
+            pez.SetBool("Hablando", true);
         }
         else
         {
             miniaturaJ.gameObject.SetActive(true);
             miniaturaP.gameObject.SetActive(false);
+            pez.SetBool("Hablando", false);
         }
     }
 
@@ -72,6 +76,7 @@ public class Pez : MonoBehaviour
         }
         else
         {
+            pez.SetTrigger("Ocultarse");
             gameObject.SetActive(false);
             textComponent.gameObject.SetActive(false);
             Destroy(miniaturaP);

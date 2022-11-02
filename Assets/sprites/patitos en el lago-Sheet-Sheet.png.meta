@@ -1,18 +1,12 @@
 fileFormatVersion: 2
-guid: e151ceb57faea8a4695a61b75214f79a
+guid: ad802dd8b5eff564fabd5299f533b8b2
 TextureImporter:
   fileIDToRecycleName:
-    21300000: "Patitas animaci\xF3n_0"
-    21300002: "Patitas animaci\xF3n_1"
-    21300004: "Patitas animaci\xF3n_2"
-    21300006: "Patitas animaci\xF3n_3"
-    21300008: "Patitas animaci\xF3n_4"
-    21300010: "Patitas animaci\xF3n_5"
-    21300012: "Patitas animaci\xF3n_6"
-    21300014: "Patitas animaci\xF3n_7"
-    21300016: "Patitas animaci\xF3n_8"
-    21300018: "Patitas animaci\xF3n_9"
-    21300020: "Patitas animaci\xF3n_10"
+    21300000: patitos en el lago-Sheet-Sheet_0
+    21300002: patitos en el lago-Sheet-Sheet_1
+    21300004: patitos en el lago-Sheet-Sheet_2
+    21300006: patitos en el lago-Sheet-Sheet_3
+    21300008: patitos en el lago-Sheet-Sheet_4
   externalObjects: {}
   serializedVersion: 9
   mipmaps:
@@ -72,7 +66,7 @@ TextureImporter:
   - serializedVersion: 2
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
-    resizeAlgorithm: 1
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
     compressionQuality: 50
@@ -84,113 +78,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Patitas animaci\xF3n_0"
-      rect:
-        serializedVersion: 2
-        x: 64
-        y: 128
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d11b85d324c51e245b222926c0d8b85c
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Patitas animaci\xF3n_1"
-      rect:
-        serializedVersion: 2
-        x: 128
-        y: 128
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: db594006ce3bf2c4fb7ef9ec17290770
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Patitas animaci\xF3n_2"
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 64
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 219e6ce06f2ae4746835bdab7dc11bfb
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Patitas animaci\xF3n_3"
-      rect:
-        serializedVersion: 2
-        x: 64
-        y: 64
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6943533986ffd12459c722afa2c4678f
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Patitas animaci\xF3n_4"
-      rect:
-        serializedVersion: 2
-        x: 128
-        y: 64
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 03e1fef75cd7ad84b81be135a9a708e2
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Patitas animaci\xF3n_5"
+      name: patitos en el lago-Sheet-Sheet_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 64
-        height: 64
+        width: 190
+        height: 84
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -198,19 +92,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 775d728250088df4c8d30926bbec4595
+      spriteID: 755a5ef4ac2e74647a1dd204b2194f90
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Patitas animaci\xF3n_6"
+      name: patitos en el lago-Sheet-Sheet_1
       rect:
         serializedVersion: 2
-        x: 64
+        x: 190
         y: 0
-        width: 64
-        height: 64
+        width: 190
+        height: 84
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -218,19 +112,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d97e191ecaecd4648adf81f91b1875f0
+      spriteID: c674c353b45e181468d4cfe77d31f17c
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Patitas animaci\xF3n_7"
+      name: patitos en el lago-Sheet-Sheet_2
       rect:
         serializedVersion: 2
-        x: 128
+        x: 380
         y: 0
-        width: 64
-        height: 64
+        width: 190
+        height: 84
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -238,7 +132,47 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3325407bfdb0e4748b4370eaee2f9f38
+      spriteID: 6a4f087d9d361aa45abb1e721e83d356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: patitos en el lago-Sheet-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 0
+        width: 190
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9f0b6606742bb04493d0cfc8e5c07da
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: patitos en el lago-Sheet-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 190
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a622788f2e1279347a620808ebe79536
       vertices: []
       indices: 
       edges: []
@@ -246,7 +180,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: f4fed8a964ff80446b3c3344fde2f4cb
+    spriteID: 8ae7260a138094f47b56fed964a7a9d6
     vertices: []
     indices: 
     edges: []

@@ -1781,7 +1781,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   unitName: Jerry
   unitLevel: 1
-  damage: 10
+  damage: 120
   MaxHP: 100
   CurrentHP: 100
   MaxVocalCords: 100
@@ -3294,7 +3294,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2, y: -98.400024}
+  m_AnchoredPosition: {x: -2, y: -98.399994}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1087710362
@@ -4393,7 +4393,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2, y: -98.400024}
+  m_AnchoredPosition: {x: -2, y: -98.399994}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1809454496
@@ -4501,7 +4501,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2, y: -98.400024}
+  m_AnchoredPosition: {x: -2, y: -98.399994}
   m_SizeDelta: {x: 0, y: 0.0000076293945}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1842282799
@@ -5108,8 +5108,11 @@ MonoBehaviour:
   panel2: {fileID: 1809454494}
   panel3: {fileID: 1087710360}
   state: 0
+  CanvasInv: {fileID: 0}
   Inv: {fileID: 0}
   Visible: {fileID: 0}
+  escenaCiudad: 2
+  EscenaLoss: 3
 --- !u!4 &2126593809
 Transform:
   m_ObjectHideFlags: 0

@@ -24,10 +24,7 @@ public class Colliderinventario : MonoBehaviour
         {
             inrange = true;
             trigger = coll.gameObject;
-            if (trigger.GetComponent<Megafono>() == true)
-            {
-                Mega = trigger;
-            }
+            Mega = GameObject.Find("megafonocopy");
         }
     }
 
@@ -36,8 +33,9 @@ public class Colliderinventario : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.E) && inrange)
         {
             inv.AddItem(trigger);
-            Destroy(trigger);
             Hold.ScriptHold();
+            Destroy(trigger);
+            
         }
     }
 

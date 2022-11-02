@@ -16,6 +16,15 @@ public class Unit : MonoBehaviour
     public int MaxVocalCords;
     public int CurrentVocalCords;
 
+    //public bool Death = false;
+
+    //private void Update()
+    //{
+    //    if(Death == true)
+    //    {
+    //        Destroy.this;
+    //    }
+    //}
     public bool TakeDamage(int dmg)
     {
         CurrentHP -= dmg;
@@ -43,5 +52,7 @@ public class Unit : MonoBehaviour
             CurrentVocalCords = 0;
         }
     }
+
+
 
 }

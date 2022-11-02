@@ -12,6 +12,7 @@ public class Pez : MonoBehaviour
     public GameObject miniaturaP;
     private int index;
     public Animator pez;
+    public GameObject coll;
 
         
     
@@ -80,6 +81,7 @@ public class Pez : MonoBehaviour
             gameObject.SetActive(false);
             textComponent.gameObject.SetActive(false);
             Destroy(miniaturaP);
+            Destroy(coll);
         }
     }
      

@@ -51,7 +51,11 @@ public class Enemies : MonoBehaviour
             else
             {
                 DontDestroyOnLoad(inv);
-                DontDestroyOnLoad(Hold.Mega);
+                if (Hold.Mega == true)
+                {
+                    DontDestroyOnLoad(Hold.Mega);
+                }
+                
                 SceneManager.LoadScene(escena);
             }
         }

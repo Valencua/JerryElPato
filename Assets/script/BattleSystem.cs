@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 public enum BattleState { START, PLAYERTURN, ENEMYTURN, WON, LOST, RUN }
 
 public class BattleSystem : MonoBehaviour
@@ -28,14 +29,33 @@ public class BattleSystem : MonoBehaviour
     public GameObject panel3;
     public BattleState state;
 
+    public CanvasInv CanvasInv;
     public Inventario Inv;
     public IsVisible Visible;
+    public int escenaCiudad;
+    public int EscenaLoss;
 
     // Start is called before the first frame update
     void Start()
     {
-        Inv = FindObjectOfType<Inventario>();
-        Visible = FindObjectOfType<IsVisible>();
+
+        var C = FindObjectOfType<CanvasInv>();
+        if (C)
+        {
+            CanvasInv = C;
+        }
+
+        var I = FindObjectOfType<Inventario>();
+        if (I)
+        {
+            Inv = I;
+        }
+
+        var V = FindObjectOfType<IsVisible>();
+        if (V)
+        {
+            Visible = V;
+        }
         state = BattleState.START;
         panel3.SetActive(false);
         panel2.SetActive(false);
@@ -65,7 +85,7 @@ public class BattleSystem : MonoBehaviour
         PlayerTurn();
     }
 
-     public void EndBattle()
+    public IEnumerator EndBattle()
     {
         if (state == BattleState.WON)
         {
@@ -80,6 +100,33 @@ public class BattleSystem : MonoBehaviour
             dialogueText1.text = "Escapaste de la pelea";
         }
 
+
+        yield return new WaitForSeconds(2f);
+
+        if (state == BattleState.WON)
+        {
+            if (CanvasInv == true)
+            {
+                DontDestroyOnLoad(CanvasInv);
+            }
+            
+            DontDestroyOnLoad(playerUnit);
+            SceneManager.LoadScene(escenaCiudad);
+        }
+        else if (state == BattleState.LOST)
+        {
+            SceneManager.LoadScene(EscenaLoss);
+        }
+        else if (state == BattleState.RUN)
+        {
+
+            if (CanvasInv == true)
+            {
+                DontDestroyOnLoad(CanvasInv);
+            }
+            DontDestroyOnLoad(playerUnit.GetComponent<Unit>());
+            SceneManager.LoadScene(escenaCiudad);
+        }
     }
 
     public IEnumerator EnemyTurn()
@@ -97,7 +144,7 @@ public class BattleSystem : MonoBehaviour
         if (isDead)
         {
             state = BattleState.LOST;
-            EndBattle();
+            StartCoroutine(EndBattle());
         }
         else
         {
@@ -157,7 +204,7 @@ public class BattleSystem : MonoBehaviour
 
             if (state == BattleState.WON)
             {
-                EndBattle();
+                StartCoroutine(EndBattle());
             }
             else
             {
@@ -205,7 +252,7 @@ public class BattleSystem : MonoBehaviour
 
             if (state == BattleState.WON)
             {
-                EndBattle();
+                StartCoroutine(EndBattle());
             }
             else
             {
@@ -253,7 +300,7 @@ public class BattleSystem : MonoBehaviour
 
             if (state == BattleState.WON)
             {
-                EndBattle();
+                StartCoroutine(EndBattle());
             }
             else
             {
@@ -301,7 +348,7 @@ public class BattleSystem : MonoBehaviour
 
             if (state == BattleState.WON)
             {
-                EndBattle();
+                StartCoroutine(EndBattle());
             }
             else
             {
@@ -386,7 +433,7 @@ public class BattleSystem : MonoBehaviour
             state = BattleState.RUN;
             panel2.SetActive(false);
             panel1.SetActive(true);
-            EndBattle();
+            StartCoroutine(EndBattle());
         }
         else if (playerUnit.CurrentHP < playerUnit.MaxHP * 0.75)
         {

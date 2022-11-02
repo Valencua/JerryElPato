@@ -13,16 +13,18 @@ public class Megafono : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        
+        //var B = FindObjectOfType<BattleSystem>();
+        //if(B)
+        //    Battle = B;
     }
 
     // Update is called once per frame
     void Update()
     {
         Visible = FindObjectOfType<IsVisible>();
+        Battle = FindObjectOfType<BattleSystem>();
         enemyUnit = Battle.enemyUnit;
         playerUnit = Battle.playerUnit;
-        Battle = FindObjectOfType<BattleSystem>();
         enemyHUD = FindObjectOfType<BattleHUD>();
         //enemyHUD.SetHUD(enemyUnit);
     }
@@ -32,10 +34,10 @@ public class Megafono : MonoBehaviour
         Visible.inv.gameObject.SetActive(false);
         Visible.Visible = false;
         Battle.panel1.SetActive(true);
-        Battle.panel2.SetActive(false);
         bool IsDead = enemyUnit.TakeDamage(playerUnit.damage * 4);
         enemyHUD.SetHP(enemyUnit.CurrentHP);
         Battle.dialogueText1.text = playerUnit.unitName + " uso el megafono";
+        Debug.Log(playerUnit.unitName + " uso el megafono");
         
         if (IsDead)
         {
@@ -49,11 +51,11 @@ public class Megafono : MonoBehaviour
 
         if (Battle.state == BattleState.WON)
         {
-            Battle.EndBattle();
+            StartCoroutine(Battle.EndBattle());
         }
         else
         {
-            Battle.EnemyTurn();
+            StartCoroutine(Battle.EnemyTurn());
         }
     }
 }

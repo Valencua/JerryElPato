@@ -71,22 +71,8 @@ public class Inventario : MonoBehaviour
             }
             if (Selector)
                 Selector.transform.position = Bag[ID].transform.position;
-            if (Input.GetKeyDown(KeyCode.E) && ID == 0)
-            {
-
-                if (Slot1 == true)
-                {
-                    Debug.Log("slot ocupado");
-                    if (Mega == hold.Mega)
-                    {
-                        Megafono Megascript = Mega.GetComponent<Megafono>();
-                        Megascript.MegafonoBattle();
-
-                    }
-                }
-
-                
-            }
+            
+            canInteract = true;
                  
           
         }
@@ -94,13 +80,34 @@ public class Inventario : MonoBehaviour
 
     }
 
-
+    bool canInteract = false;
 
 
     void Update()
     {
         Battle = FindObjectOfType<BattleSystem>();
         Navegar();
+        if(canInteract)
+        {
+            if (Input.GetKeyDown(KeyCode.E) && ID == 0)
+            {
+                
+                canInteract = false;
+                if (Slot1 == true)
+                {
+                    
+                    if (Mega == hold.Mega)
+                    {
+                        Debug.Log("uso megafono");
+                        Megafono Megascript = Mega.GetComponent<Megafono>();
+                        StartCoroutine(Megascript.MegafonoBattle());
+
+                    }
+                }
+
+
+            }
+        }
     }
 
     public void AddItem(GameObject item)

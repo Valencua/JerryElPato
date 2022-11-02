@@ -154,7 +154,7 @@ Transform:
   m_Children:
   - {fileID: 425571266}
   m_Father: {fileID: 0}
-  m_RootOrder: 6
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &96463202
 GameObject:
@@ -248,7 +248,7 @@ RectTransform:
   m_Children:
   - {fileID: 960553177}
   m_Father: {fileID: 0}
-  m_RootOrder: 4
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -368884,7 +368884,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 8
+  m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &702367829
 PrefabInstance:
@@ -368913,6 +368913,11 @@ PrefabInstance:
       propertyPath: Slot4
       value: 
       objectReference: {fileID: 1024273831}
+    - target: {fileID: 8081766528918290439, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.95973617
+      objectReference: {fileID: 0}
     - target: {fileID: 8081766529784814801, guid: 815634b65b1c71140917ec34f465deb3,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -368951,7 +368956,7 @@ PrefabInstance:
     - target: {fileID: 8081766529784814801, guid: 815634b65b1c71140917ec34f465deb3,
         type: 3}
       propertyPath: m_RootOrder
-      value: 11
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 8081766529784814801, guid: 815634b65b1c71140917ec34f465deb3,
         type: 3}
@@ -369089,7 +369094,7 @@ Transform:
   - {fileID: 1096386251}
   - {fileID: 123735244}
   m_Father: {fileID: 0}
-  m_RootOrder: 10
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &808891587
 GameObject:
@@ -369122,6 +369127,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 252d0b101d8729e4b87cc6aa93f8cd66, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerUnit: {fileID: 0}
+  enemyUnit: {fileID: 0}
+  Battle: {fileID: 0}
+  enemyHUD: {fileID: 0}
+  Visible: {fileID: 0}
 --- !u!58 &808891590
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -369198,7 +369208,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 12
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &872132453
 GameObject:
@@ -369264,7 +369274,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 5
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &960553176
 GameObject:
@@ -369546,7 +369556,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 3
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!58 &1237030518
 CircleCollider2D:
@@ -369805,7 +369815,7 @@ Transform:
   m_LocalScale: {x: 1.448909, y: 1.448909, z: 1.448909}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 9
+  m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &1666939082
 BoxCollider2D:
@@ -369948,7 +369958,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1825966507
 MonoBehaviour:
@@ -369962,6 +369972,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 252d0b101d8729e4b87cc6aa93f8cd66, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerUnit: {fileID: 0}
+  enemyUnit: {fileID: 0}
+  Battle: {fileID: 0}
+  enemyHUD: {fileID: 0}
+  Visible: {fileID: 0}
 --- !u!114 &1825966508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -370272,7 +370287,7 @@ PrefabInstance:
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_RootOrder
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
@@ -370356,7 +370371,7 @@ PrefabInstance:
     - target: {fileID: 6517977930062391116, guid: c5369695a970f5c4d82e7165b8acf134,
         type: 3}
       propertyPath: m_RootOrder
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6517977930062391116, guid: c5369695a970f5c4d82e7165b8acf134,
         type: 3}
@@ -370493,7 +370508,7 @@ PrefabInstance:
     - target: {fileID: 6667857393301534888, guid: a70b84241d4341b4d98810c43af5fc3e,
         type: 3}
       propertyPath: m_RootOrder
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6667857393301534888, guid: a70b84241d4341b4d98810c43af5fc3e,
         type: 3}

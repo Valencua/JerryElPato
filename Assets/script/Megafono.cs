@@ -4,11 +4,11 @@ using UnityEngine;
 
 public class Megafono : MonoBehaviour
 {
-    Unit playerUnit;
-    Unit enemyUnit;
-    BattleSystem Battle;
-    BattleHUD enemyHUD;
-    IsVisible Visible;
+    public Unit playerUnit;
+    public Unit enemyUnit;
+    public BattleSystem Battle;
+    public BattleHUD enemyHUD;
+    public IsVisible Visible;
     
     // Start is called before the first frame update
     void Start()

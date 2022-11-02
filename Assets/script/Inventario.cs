@@ -15,7 +15,7 @@ public class Inventario : MonoBehaviour
     public Image Slot2;
     public Image Slot3;
     public Image Slot4;
-    public Megafono Mega;
+    public GameObject Mega;
     public ItemHolder hold;
     public Colliderinventario collision;
 
@@ -74,12 +74,14 @@ public class Inventario : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.E) && ID == 0)
             {
 
-                if (Slot1.GetComponent<Image>().enabled == true)
+                if (Slot1 == true)
                 {
                     Debug.Log("slot ocupado");
                     if (Mega == hold.Mega)
                     {
-                        Mega.MegafonoBattle();
+                        Megafono Megascript = Mega.GetComponent<Megafono>();
+                        Megascript.MegafonoBattle();
+
                     }
                 }
 

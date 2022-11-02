@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class ItemHolder : MonoBehaviour
 {
-    public Megafono Mega;
+    public GameObject Mega;
     public Colliderinventario collision;
     
     // Start is called before the first frame update

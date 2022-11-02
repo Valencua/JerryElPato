@@ -3294,7 +3294,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2, y: -98.40001}
+  m_AnchoredPosition: {x: -2, y: -98.400024}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1087710362
@@ -4393,7 +4393,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2, y: -98.40001}
+  m_AnchoredPosition: {x: -2, y: -98.400024}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1809454496
@@ -4501,7 +4501,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -2, y: -98.40001}
+  m_AnchoredPosition: {x: -2, y: -98.400024}
   m_SizeDelta: {x: 0, y: 0.0000076293945}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1842282799
@@ -5058,7 +5058,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2057282636}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.26, y: -0.29, z: 1}
+  m_LocalPosition: {x: -20.16, y: 4.46, z: 1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
@@ -5095,8 +5095,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playerPrefab: {fileID: 626365380}
   enemyPrefab: {fileID: 826246094}
-  playerSpawn: {fileID: 0}
+  playerSpawn: {fileID: 2057282637}
   enemySpawn: {fileID: 163513138}
+  playerUnit: {fileID: 0}
+  enemyUnit: {fileID: 0}
   playerHUD: {fileID: 1069310682}
   enemyHUD: {fileID: 1984946712}
   dialogueText1: {fileID: 552509593}
@@ -5108,8 +5110,6 @@ MonoBehaviour:
   state: 0
   Inv: {fileID: 0}
   Visible: {fileID: 0}
-  PlayerGO: {fileID: 0}
-  EnemyGO: {fileID: 0}
 --- !u!4 &2126593809
 Transform:
   m_ObjectHideFlags: 0

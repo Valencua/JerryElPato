@@ -22,4 +22,8 @@ public class Botón : MonoBehaviour
     {
         SceneManager.LoadScene(escena);
     }
+    public void Quit()
+    {
+        Debug.Log("Quit");
+    }
 }

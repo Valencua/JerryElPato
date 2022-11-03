@@ -18,6 +18,7 @@ public class Pez : MonoBehaviour
     
     void Start()
     {
+
         pez.SetTrigger("Saliendo");
         textComponent.text = string.Empty;
         InicioDiálogo();

@@ -373033,7 +373033,7 @@ PrefabInstance:
     - target: {fileID: 6517977930062391116, guid: c5369695a970f5c4d82e7165b8acf134,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 111
+      value: 2236
       objectReference: {fileID: 0}
     - target: {fileID: 6517977930062391116, guid: c5369695a970f5c4d82e7165b8acf134,
         type: 3}
@@ -373098,7 +373098,7 @@ PrefabInstance:
     - target: {fileID: 6517977930062391119, guid: c5369695a970f5c4d82e7165b8acf134,
         type: 3}
       propertyPath: alturaMax
-      value: 1000
+      value: 2236
       objectReference: {fileID: 0}
     - target: {fileID: 6517977930062391119, guid: c5369695a970f5c4d82e7165b8acf134,
         type: 3}

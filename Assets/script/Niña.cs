@@ -20,14 +20,15 @@ public class Niña : MonoBehaviour
     void Start()
     {
         if (this.enabled)
-        {
-            Debug.Log("En rango");
+        { 
+            Debug.Log("Sinmovimiento");
             
             textComponent.text = string.Empty;
             playermove.enabled = false;
             InicioDiálogo();
+
         }
-    }
+}
 
     private void Update()
     {

@@ -8,9 +8,12 @@ public class MáquinaGarra : MonoBehaviour
     public GameObject texto;
     public Animator thisAnim;
     private bool Agarrar;
+    public GameObject cartel;
+    public bool ejecutando;
 
     void Start()
     {
+        cartel.SetActive(false);
         Agarrar = false;
         texto.gameObject.SetActive(false);
     }
@@ -22,9 +25,9 @@ public class MáquinaGarra : MonoBehaviour
         {
             if (Input.GetButtonDown("E"))
             {
-                Destroy(texto);
-                thisAnim.SetBool("Agarrando", true);
-                Debug.Log("Ejecutando");
+                cartel.SetActive(true);
+                texto.SetActive(false);
+                
             }
         }
     }
@@ -48,4 +51,5 @@ public class MáquinaGarra : MonoBehaviour
             Agarrar = false;
         }
     }
+    
 }

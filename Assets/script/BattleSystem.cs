@@ -32,6 +32,8 @@ public class BattleSystem : MonoBehaviour
     public CanvasInv CanvasInv;
     public Inventario Inv;
     public IsVisible Visible;
+    public GameManager Enemigo;
+
     public int escenaCiudad;
     public int EscenaLoss;
 
@@ -56,6 +58,7 @@ public class BattleSystem : MonoBehaviour
         {
             Visible = V;
         }
+        Enemigo = FindObjectOfType<GameManager>();
         state = BattleState.START;
         panel3.SetActive(false);
         panel2.SetActive(false);
@@ -109,8 +112,12 @@ public class BattleSystem : MonoBehaviour
             {
                 DontDestroyOnLoad(CanvasInv);
             }
-            
             DontDestroyOnLoad(playerUnit);
+            GameObject.Find("Gansochikito");
+            if (GameObject.Find("Gansochikito") == true)
+            {
+                GameManager.destruir[0] = false;
+            }
             SceneManager.LoadScene(escenaCiudad);
         }
         else if (state == BattleState.LOST)
@@ -124,7 +131,7 @@ public class BattleSystem : MonoBehaviour
             {
                 DontDestroyOnLoad(CanvasInv);
             }
-            DontDestroyOnLoad(playerUnit.GetComponent<Unit>());
+            DontDestroyOnLoad(playerUnit);
             SceneManager.LoadScene(escenaCiudad);
         }
     }

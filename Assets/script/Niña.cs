@@ -16,7 +16,6 @@ public class Niña : MonoBehaviour
     public GameObject misión;
 
 
-
     void Start()
     {
         if (this.enabled)

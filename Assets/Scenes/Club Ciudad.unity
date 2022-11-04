@@ -5130,6 +5130,81 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &293520282
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 293520283}
+  - component: {fileID: 293520285}
+  - component: {fileID: 293520284}
+  m_Layer: 5
+  m_Name: Caja
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &293520283
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293520282}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 1697504351}
+  - {fileID: 506939319}
+  - {fileID: 2008819423}
+  m_Father: {fileID: 1118351493}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 6, y: 5}
+  m_SizeDelta: {x: 1097.9468, y: 242.32895}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &293520284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293520282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: ba3e52cc4796c0c468b7526bcb09e463, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+--- !u!222 &293520285
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293520282}
+  m_CullTransparentMesh: 0
 --- !u!1 &294444174
 GameObject:
   m_ObjectHideFlags: 0
@@ -5752,7 +5827,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 208.1, y: 171.88}
+  m_AnchoredPosition: {x: 198.49997, y: 99.68}
   m_SizeDelta: {x: 130.19347, y: 130.19347}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &326654815
@@ -6479,6 +6554,7 @@ MonoBehaviour:
   "m\xE1quina": {fileID: 0}
   texto: {fileID: 0}
   activando: 0
+  "ni\xF1a": {fileID: 0}
 --- !u!114 &352457157
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -192767,8 +192843,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 34, z: 0}
     second:
-      m_TileIndex: 220
-      m_TileSpriteIndex: 217
+      m_TileIndex: 219
+      m_TileSpriteIndex: 216
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -192785,8 +192861,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 34, z: 0}
     second:
-      m_TileIndex: 217
-      m_TileSpriteIndex: 214
+      m_TileIndex: 220
+      m_TileSpriteIndex: 217
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -192803,8 +192879,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 34, z: 0}
     second:
-      m_TileIndex: 217
-      m_TileSpriteIndex: 214
+      m_TileIndex: 219
+      m_TileSpriteIndex: 216
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -192821,8 +192897,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 34, z: 0}
     second:
-      m_TileIndex: 217
-      m_TileSpriteIndex: 214
+      m_TileIndex: 218
+      m_TileSpriteIndex: 215
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -192857,8 +192933,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 34, z: 0}
     second:
-      m_TileIndex: 217
-      m_TileSpriteIndex: 214
+      m_TileIndex: 220
+      m_TileSpriteIndex: 217
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -192875,8 +192951,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 34, z: 0}
     second:
-      m_TileIndex: 220
-      m_TileSpriteIndex: 217
+      m_TileIndex: 219
+      m_TileSpriteIndex: 216
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -192893,8 +192969,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 34, z: 0}
     second:
-      m_TileIndex: 217
-      m_TileSpriteIndex: 214
+      m_TileIndex: 220
+      m_TileSpriteIndex: 217
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -192911,8 +192987,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 34, z: 0}
     second:
-      m_TileIndex: 220
-      m_TileSpriteIndex: 217
+      m_TileIndex: 219
+      m_TileSpriteIndex: 216
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -192929,8 +193005,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 34, z: 0}
     second:
-      m_TileIndex: 217
-      m_TileSpriteIndex: 214
+      m_TileIndex: 218
+      m_TileSpriteIndex: 215
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -192947,8 +193023,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -8, y: 34, z: 0}
     second:
-      m_TileIndex: 219
-      m_TileSpriteIndex: 216
+      m_TileIndex: 217
+      m_TileSpriteIndex: 214
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196286,8 +196362,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 35, z: 0}
     second:
-      m_TileIndex: 214
-      m_TileSpriteIndex: 211
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196304,8 +196380,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 35, z: 0}
     second:
-      m_TileIndex: 213
-      m_TileSpriteIndex: 210
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196394,8 +196470,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 35, z: 0}
     second:
-      m_TileIndex: 210
-      m_TileSpriteIndex: 207
+      m_TileIndex: 214
+      m_TileSpriteIndex: 211
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196412,8 +196488,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 35, z: 0}
     second:
-      m_TileIndex: 211
-      m_TileSpriteIndex: 208
+      m_TileIndex: 213
+      m_TileSpriteIndex: 210
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196430,8 +196506,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 35, z: 0}
     second:
-      m_TileIndex: 210
-      m_TileSpriteIndex: 207
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196448,8 +196524,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 35, z: 0}
     second:
-      m_TileIndex: 210
-      m_TileSpriteIndex: 207
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196466,8 +196542,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 35, z: 0}
     second:
-      m_TileIndex: 211
-      m_TileSpriteIndex: 208
+      m_TileIndex: 214
+      m_TileSpriteIndex: 211
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196484,8 +196560,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 35, z: 0}
     second:
-      m_TileIndex: 211
-      m_TileSpriteIndex: 208
+      m_TileIndex: 213
+      m_TileSpriteIndex: 210
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196502,8 +196578,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 35, z: 0}
     second:
-      m_TileIndex: 211
-      m_TileSpriteIndex: 208
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196538,8 +196614,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 35, z: 0}
     second:
-      m_TileIndex: 211
-      m_TileSpriteIndex: 208
+      m_TileIndex: 214
+      m_TileSpriteIndex: 211
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196556,8 +196632,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 35, z: 0}
     second:
-      m_TileIndex: 210
-      m_TileSpriteIndex: 207
+      m_TileIndex: 213
+      m_TileSpriteIndex: 210
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196574,8 +196650,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 35, z: 0}
     second:
-      m_TileIndex: 211
-      m_TileSpriteIndex: 208
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196592,8 +196668,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 35, z: 0}
     second:
-      m_TileIndex: 210
-      m_TileSpriteIndex: 207
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -196610,8 +196686,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 35, z: 0}
     second:
-      m_TileIndex: 211
-      m_TileSpriteIndex: 208
+      m_TileIndex: 214
+      m_TileSpriteIndex: 211
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -199967,8 +200043,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 36, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -199985,8 +200061,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 36, z: 0}
     second:
-      m_TileIndex: 207
-      m_TileSpriteIndex: 204
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200075,8 +200151,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 36, z: 0}
     second:
-      m_TileIndex: 204
-      m_TileSpriteIndex: 201
+      m_TileIndex: 208
+      m_TileSpriteIndex: 205
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200093,8 +200169,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 36, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 207
+      m_TileSpriteIndex: 204
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200111,8 +200187,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 36, z: 0}
     second:
-      m_TileIndex: 204
-      m_TileSpriteIndex: 201
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200129,8 +200205,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 36, z: 0}
     second:
-      m_TileIndex: 204
-      m_TileSpriteIndex: 201
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200147,8 +200223,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 36, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 208
+      m_TileSpriteIndex: 205
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200165,8 +200241,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 36, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 207
+      m_TileSpriteIndex: 204
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200183,8 +200259,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 36, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200219,8 +200295,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 36, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 208
+      m_TileSpriteIndex: 205
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200237,8 +200313,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 36, z: 0}
     second:
-      m_TileIndex: 204
-      m_TileSpriteIndex: 201
+      m_TileIndex: 207
+      m_TileSpriteIndex: 204
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200255,8 +200331,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 36, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200273,8 +200349,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 36, z: 0}
     second:
-      m_TileIndex: 204
-      m_TileSpriteIndex: 201
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -200291,8 +200367,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 36, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 208
+      m_TileSpriteIndex: 205
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203648,8 +203724,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 37, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203666,8 +203742,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 37, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203756,8 +203832,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 37, z: 0}
     second:
-      m_TileIndex: 198
-      m_TileSpriteIndex: 195
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203774,8 +203850,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 37, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 201
+      m_TileSpriteIndex: 198
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203792,8 +203868,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 37, z: 0}
     second:
-      m_TileIndex: 198
-      m_TileSpriteIndex: 195
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203810,8 +203886,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 37, z: 0}
     second:
-      m_TileIndex: 198
-      m_TileSpriteIndex: 195
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203828,8 +203904,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 37, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203846,8 +203922,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 37, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 201
+      m_TileSpriteIndex: 198
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203864,8 +203940,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 37, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203900,8 +203976,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 37, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203918,8 +203994,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 37, z: 0}
     second:
-      m_TileIndex: 198
-      m_TileSpriteIndex: 195
+      m_TileIndex: 201
+      m_TileSpriteIndex: 198
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203936,8 +204012,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 37, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203954,8 +204030,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 37, z: 0}
     second:
-      m_TileIndex: 198
-      m_TileSpriteIndex: 195
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -203972,8 +204048,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 37, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207293,8 +207369,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -29, y: 38, z: 0}
     second:
-      m_TileIndex: 214
-      m_TileSpriteIndex: 211
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207311,8 +207387,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -28, y: 38, z: 0}
     second:
-      m_TileIndex: 213
-      m_TileSpriteIndex: 210
+      m_TileIndex: 195
+      m_TileSpriteIndex: 192
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207329,8 +207405,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 38, z: 0}
     second:
-      m_TileIndex: 212
-      m_TileSpriteIndex: 209
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207347,8 +207423,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 38, z: 0}
     second:
-      m_TileIndex: 211
-      m_TileSpriteIndex: 208
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207437,8 +207513,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 38, z: 0}
     second:
-      m_TileIndex: 192
-      m_TileSpriteIndex: 189
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207455,8 +207531,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 38, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 195
+      m_TileSpriteIndex: 192
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207473,8 +207549,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 38, z: 0}
     second:
-      m_TileIndex: 192
-      m_TileSpriteIndex: 189
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207491,8 +207567,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 38, z: 0}
     second:
-      m_TileIndex: 192
-      m_TileSpriteIndex: 189
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207509,8 +207585,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 38, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207527,8 +207603,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 38, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 195
+      m_TileSpriteIndex: 192
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207545,8 +207621,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 38, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207581,8 +207657,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 38, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207599,8 +207675,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 38, z: 0}
     second:
-      m_TileIndex: 192
-      m_TileSpriteIndex: 189
+      m_TileIndex: 195
+      m_TileSpriteIndex: 192
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207617,8 +207693,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 38, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207635,8 +207711,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 38, z: 0}
     second:
-      m_TileIndex: 192
-      m_TileSpriteIndex: 189
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -207653,8 +207729,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 38, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -210956,8 +211032,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -30, y: 39, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 191
+      m_TileSpriteIndex: 188
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -210974,8 +211050,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -29, y: 39, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -210992,8 +211068,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -28, y: 39, z: 0}
     second:
-      m_TileIndex: 207
-      m_TileSpriteIndex: 204
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211010,8 +211086,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 39, z: 0}
     second:
-      m_TileIndex: 206
-      m_TileSpriteIndex: 203
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211028,8 +211104,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 39, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211046,8 +211122,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -25, y: 39, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211064,8 +211140,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -24, y: 39, z: 0}
     second:
-      m_TileIndex: 207
-      m_TileSpriteIndex: 204
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211082,8 +211158,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -23, y: 39, z: 0}
     second:
-      m_TileIndex: 206
-      m_TileSpriteIndex: 203
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211100,8 +211176,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -22, y: 39, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211118,8 +211194,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 39, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211136,8 +211212,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 39, z: 0}
     second:
-      m_TileIndex: 207
-      m_TileSpriteIndex: 204
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211154,8 +211230,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 39, z: 0}
     second:
-      m_TileIndex: 206
-      m_TileSpriteIndex: 203
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211172,8 +211248,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 39, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211190,8 +211266,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 39, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211208,8 +211284,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 39, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211226,8 +211302,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 39, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211244,8 +211320,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -14, y: 39, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211262,8 +211338,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 39, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211280,8 +211356,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 39, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211298,8 +211374,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 39, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211316,8 +211392,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 39, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211334,8 +211410,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 39, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211352,8 +211428,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -8, y: 39, z: 0}
     second:
-      m_TileIndex: 207
-      m_TileSpriteIndex: 204
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211370,8 +211446,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -7, y: 39, z: 0}
     second:
-      m_TileIndex: 206
-      m_TileSpriteIndex: 203
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -211388,8 +211464,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -6, y: 39, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214637,8 +214713,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -30, y: 40, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 209
+      m_TileSpriteIndex: 206
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214655,8 +214731,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -29, y: 40, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 208
+      m_TileSpriteIndex: 205
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214673,8 +214749,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -28, y: 40, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 213
+      m_TileSpriteIndex: 210
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214691,8 +214767,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 40, z: 0}
     second:
-      m_TileIndex: 200
-      m_TileSpriteIndex: 197
+      m_TileIndex: 214
+      m_TileSpriteIndex: 211
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214709,8 +214785,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 40, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 213
+      m_TileSpriteIndex: 210
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214727,8 +214803,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -25, y: 40, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214745,8 +214821,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -24, y: 40, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214763,8 +214839,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -23, y: 40, z: 0}
     second:
-      m_TileIndex: 200
-      m_TileSpriteIndex: 197
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214781,8 +214857,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -22, y: 40, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214799,8 +214875,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 40, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 214
+      m_TileSpriteIndex: 211
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214817,8 +214893,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 40, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 213
+      m_TileSpriteIndex: 210
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214835,8 +214911,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 40, z: 0}
     second:
-      m_TileIndex: 200
-      m_TileSpriteIndex: 197
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214853,8 +214929,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 40, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214871,8 +214947,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 40, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214889,8 +214965,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 40, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214907,8 +214983,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 40, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 214
+      m_TileSpriteIndex: 211
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214925,8 +215001,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -14, y: 40, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 213
+      m_TileSpriteIndex: 210
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214943,8 +215019,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 40, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214961,8 +215037,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 40, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214979,8 +215055,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 40, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -214997,8 +215073,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 40, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -215015,8 +215091,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 40, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 214
+      m_TileSpriteIndex: 211
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -215033,8 +215109,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -8, y: 40, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 213
+      m_TileSpriteIndex: 210
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -215051,8 +215127,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -7, y: 40, z: 0}
     second:
-      m_TileIndex: 200
-      m_TileSpriteIndex: 197
+      m_TileIndex: 212
+      m_TileSpriteIndex: 209
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -215069,8 +215145,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -6, y: 40, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 211
+      m_TileSpriteIndex: 208
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -215087,8 +215163,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -5, y: 40, z: 0}
     second:
-      m_TileIndex: 198
-      m_TileSpriteIndex: 195
+      m_TileIndex: 210
+      m_TileSpriteIndex: 207
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218318,8 +218394,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -30, y: 41, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 215
+      m_TileSpriteIndex: 212
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218336,8 +218412,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -29, y: 41, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218354,8 +218430,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -28, y: 41, z: 0}
     second:
-      m_TileIndex: 195
-      m_TileSpriteIndex: 192
+      m_TileIndex: 207
+      m_TileSpriteIndex: 204
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218372,8 +218448,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 41, z: 0}
     second:
-      m_TileIndex: 194
-      m_TileSpriteIndex: 191
+      m_TileIndex: 208
+      m_TileSpriteIndex: 205
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218390,8 +218466,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 41, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 207
+      m_TileSpriteIndex: 204
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218408,8 +218484,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -25, y: 41, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218426,8 +218502,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -24, y: 41, z: 0}
     second:
-      m_TileIndex: 195
-      m_TileSpriteIndex: 192
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218444,8 +218520,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -23, y: 41, z: 0}
     second:
-      m_TileIndex: 194
-      m_TileSpriteIndex: 191
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218462,8 +218538,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -22, y: 41, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218480,8 +218556,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 41, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 208
+      m_TileSpriteIndex: 205
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218498,8 +218574,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 41, z: 0}
     second:
-      m_TileIndex: 195
-      m_TileSpriteIndex: 192
+      m_TileIndex: 207
+      m_TileSpriteIndex: 204
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218516,8 +218592,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 41, z: 0}
     second:
-      m_TileIndex: 194
-      m_TileSpriteIndex: 191
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218534,8 +218610,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 41, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218552,8 +218628,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 41, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218570,8 +218646,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 41, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218588,8 +218664,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 41, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 208
+      m_TileSpriteIndex: 205
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218606,8 +218682,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -14, y: 41, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 207
+      m_TileSpriteIndex: 204
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218624,8 +218700,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 41, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218642,8 +218718,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 41, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218660,8 +218736,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 41, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218678,8 +218754,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 41, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218696,8 +218772,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 41, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 208
+      m_TileSpriteIndex: 205
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218714,8 +218790,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -8, y: 41, z: 0}
     second:
-      m_TileIndex: 195
-      m_TileSpriteIndex: 192
+      m_TileIndex: 207
+      m_TileSpriteIndex: 204
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218732,8 +218808,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -7, y: 41, z: 0}
     second:
-      m_TileIndex: 194
-      m_TileSpriteIndex: 191
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218750,8 +218826,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -6, y: 41, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 205
+      m_TileSpriteIndex: 202
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -218768,8 +218844,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -5, y: 41, z: 0}
     second:
-      m_TileIndex: 192
-      m_TileSpriteIndex: 189
+      m_TileIndex: 204
+      m_TileSpriteIndex: 201
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222017,8 +222093,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -29, y: 42, z: 0}
     second:
-      m_TileIndex: 190
-      m_TileSpriteIndex: 187
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222035,8 +222111,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -28, y: 42, z: 0}
     second:
-      m_TileIndex: 189
-      m_TileSpriteIndex: 186
+      m_TileIndex: 201
+      m_TileSpriteIndex: 198
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222053,8 +222129,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 42, z: 0}
     second:
-      m_TileIndex: 188
-      m_TileSpriteIndex: 185
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222071,8 +222147,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 42, z: 0}
     second:
-      m_TileIndex: 187
-      m_TileSpriteIndex: 184
+      m_TileIndex: 201
+      m_TileSpriteIndex: 198
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222089,8 +222165,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -25, y: 42, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222107,8 +222183,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -24, y: 42, z: 0}
     second:
-      m_TileIndex: 207
-      m_TileSpriteIndex: 204
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222125,8 +222201,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -23, y: 42, z: 0}
     second:
-      m_TileIndex: 206
-      m_TileSpriteIndex: 203
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222143,8 +222219,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -22, y: 42, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222161,8 +222237,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 42, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222179,8 +222255,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 42, z: 0}
     second:
-      m_TileIndex: 207
-      m_TileSpriteIndex: 204
+      m_TileIndex: 201
+      m_TileSpriteIndex: 198
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222197,8 +222273,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 42, z: 0}
     second:
-      m_TileIndex: 206
-      m_TileSpriteIndex: 203
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222215,8 +222291,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 42, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222233,8 +222309,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 42, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222251,8 +222327,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 42, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222269,8 +222345,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 42, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222287,8 +222363,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -14, y: 42, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 201
+      m_TileSpriteIndex: 198
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222305,8 +222381,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 42, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222323,8 +222399,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 42, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222341,8 +222417,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 42, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222359,8 +222435,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 42, z: 0}
     second:
-      m_TileIndex: 208
-      m_TileSpriteIndex: 205
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222377,8 +222453,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 42, z: 0}
     second:
-      m_TileIndex: 209
-      m_TileSpriteIndex: 206
+      m_TileIndex: 202
+      m_TileSpriteIndex: 199
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222395,8 +222471,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -8, y: 42, z: 0}
     second:
-      m_TileIndex: 207
-      m_TileSpriteIndex: 204
+      m_TileIndex: 201
+      m_TileSpriteIndex: 198
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222413,8 +222489,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -7, y: 42, z: 0}
     second:
-      m_TileIndex: 206
-      m_TileSpriteIndex: 203
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222431,8 +222507,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -6, y: 42, z: 0}
     second:
-      m_TileIndex: 205
-      m_TileSpriteIndex: 202
+      m_TileIndex: 199
+      m_TileSpriteIndex: 196
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -222449,8 +222525,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -5, y: 42, z: 0}
     second:
-      m_TileIndex: 204
-      m_TileSpriteIndex: 201
+      m_TileIndex: 198
+      m_TileSpriteIndex: 195
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225698,8 +225774,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -29, y: 43, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225716,8 +225792,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -28, y: 43, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 195
+      m_TileSpriteIndex: 192
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225734,8 +225810,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 43, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225752,8 +225828,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 43, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 195
+      m_TileSpriteIndex: 192
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225770,8 +225846,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -25, y: 43, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225788,8 +225864,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -24, y: 43, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225806,8 +225882,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -23, y: 43, z: 0}
     second:
-      m_TileIndex: 200
-      m_TileSpriteIndex: 197
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225824,8 +225900,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -22, y: 43, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225842,8 +225918,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 43, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225860,8 +225936,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 43, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 195
+      m_TileSpriteIndex: 192
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225878,8 +225954,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 43, z: 0}
     second:
-      m_TileIndex: 200
-      m_TileSpriteIndex: 197
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225896,8 +225972,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 43, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225914,8 +225990,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 43, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225932,8 +226008,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 43, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225950,8 +226026,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 43, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225968,8 +226044,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -14, y: 43, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 195
+      m_TileSpriteIndex: 192
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -225986,8 +226062,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 43, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -226004,8 +226080,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 43, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -226022,8 +226098,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 43, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -226040,8 +226116,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 43, z: 0}
     second:
-      m_TileIndex: 202
-      m_TileSpriteIndex: 199
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -226058,8 +226134,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 43, z: 0}
     second:
-      m_TileIndex: 203
-      m_TileSpriteIndex: 200
+      m_TileIndex: 196
+      m_TileSpriteIndex: 193
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -226076,8 +226152,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -8, y: 43, z: 0}
     second:
-      m_TileIndex: 201
-      m_TileSpriteIndex: 198
+      m_TileIndex: 195
+      m_TileSpriteIndex: 192
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -226094,8 +226170,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -7, y: 43, z: 0}
     second:
-      m_TileIndex: 200
-      m_TileSpriteIndex: 197
+      m_TileIndex: 194
+      m_TileSpriteIndex: 191
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -226112,8 +226188,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -6, y: 43, z: 0}
     second:
-      m_TileIndex: 199
-      m_TileSpriteIndex: 196
+      m_TileIndex: 193
+      m_TileSpriteIndex: 190
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -226130,8 +226206,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -5, y: 43, z: 0}
     second:
-      m_TileIndex: 198
-      m_TileSpriteIndex: 195
+      m_TileIndex: 192
+      m_TileSpriteIndex: 189
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229379,8 +229455,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -29, y: 44, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229397,8 +229473,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -28, y: 44, z: 0}
     second:
-      m_TileIndex: 195
-      m_TileSpriteIndex: 192
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229415,8 +229491,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -27, y: 44, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229433,8 +229509,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -26, y: 44, z: 0}
     second:
-      m_TileIndex: 195
-      m_TileSpriteIndex: 192
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229451,8 +229527,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -25, y: 44, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229469,8 +229545,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -24, y: 44, z: 0}
     second:
-      m_TileIndex: 195
-      m_TileSpriteIndex: 192
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229487,8 +229563,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -23, y: 44, z: 0}
     second:
-      m_TileIndex: 194
-      m_TileSpriteIndex: 191
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229505,8 +229581,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -22, y: 44, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229523,8 +229599,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 44, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229541,8 +229617,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 44, z: 0}
     second:
-      m_TileIndex: 195
-      m_TileSpriteIndex: 192
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229559,8 +229635,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 44, z: 0}
     second:
-      m_TileIndex: 194
-      m_TileSpriteIndex: 191
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229577,8 +229653,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 44, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229595,8 +229671,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 44, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229613,8 +229689,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 44, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229631,8 +229707,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 44, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229649,8 +229725,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -14, y: 44, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229667,8 +229743,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 44, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229685,8 +229761,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 44, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229703,8 +229779,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 44, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229721,8 +229797,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 44, z: 0}
     second:
-      m_TileIndex: 196
-      m_TileSpriteIndex: 193
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229739,8 +229815,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 44, z: 0}
     second:
-      m_TileIndex: 197
-      m_TileSpriteIndex: 194
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229757,8 +229833,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -8, y: 44, z: 0}
     second:
-      m_TileIndex: 195
-      m_TileSpriteIndex: 192
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229775,8 +229851,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -7, y: 44, z: 0}
     second:
-      m_TileIndex: 194
-      m_TileSpriteIndex: 191
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229793,8 +229869,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -6, y: 44, z: 0}
     second:
-      m_TileIndex: 193
-      m_TileSpriteIndex: 190
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -229811,8 +229887,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -5, y: 44, z: 0}
     second:
-      m_TileIndex: 192
-      m_TileSpriteIndex: 189
+      m_TileIndex: 186
+      m_TileSpriteIndex: 183
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233168,8 +233244,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -23, y: 45, z: 0}
     second:
-      m_TileIndex: 188
-      m_TileSpriteIndex: 185
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233186,8 +233262,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -22, y: 45, z: 0}
     second:
-      m_TileIndex: 191
-      m_TileSpriteIndex: 188
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233204,8 +233280,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 45, z: 0}
     second:
-      m_TileIndex: 190
-      m_TileSpriteIndex: 187
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233222,8 +233298,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 45, z: 0}
     second:
-      m_TileIndex: 189
-      m_TileSpriteIndex: 186
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233240,8 +233316,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 45, z: 0}
     second:
-      m_TileIndex: 188
-      m_TileSpriteIndex: 185
+      m_TileIndex: 190
+      m_TileSpriteIndex: 187
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233258,8 +233334,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 45, z: 0}
     second:
-      m_TileIndex: 190
-      m_TileSpriteIndex: 187
+      m_TileIndex: 189
+      m_TileSpriteIndex: 186
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233276,8 +233352,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 45, z: 0}
     second:
-      m_TileIndex: 191
-      m_TileSpriteIndex: 188
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233294,8 +233370,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 45, z: 0}
     second:
-      m_TileIndex: 191
-      m_TileSpriteIndex: 188
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233312,8 +233388,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 45, z: 0}
     second:
-      m_TileIndex: 191
-      m_TileSpriteIndex: 188
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233330,8 +233406,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -14, y: 45, z: 0}
     second:
-      m_TileIndex: 191
-      m_TileSpriteIndex: 188
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233348,8 +233424,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 45, z: 0}
     second:
-      m_TileIndex: 191
-      m_TileSpriteIndex: 188
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233366,8 +233442,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 45, z: 0}
     second:
-      m_TileIndex: 190
-      m_TileSpriteIndex: 187
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233384,8 +233460,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 45, z: 0}
     second:
-      m_TileIndex: 191
-      m_TileSpriteIndex: 188
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233402,8 +233478,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 45, z: 0}
     second:
-      m_TileIndex: 190
-      m_TileSpriteIndex: 187
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233420,8 +233496,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 45, z: 0}
     second:
-      m_TileIndex: 191
-      m_TileSpriteIndex: 188
+      m_TileIndex: 188
+      m_TileSpriteIndex: 185
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233438,8 +233514,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -8, y: 45, z: 0}
     second:
-      m_TileIndex: 189
-      m_TileSpriteIndex: 186
+      m_TileIndex: 187
+      m_TileSpriteIndex: 184
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233456,8 +233532,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -7, y: 45, z: 0}
     second:
-      m_TileIndex: 188
-      m_TileSpriteIndex: 185
+      m_TileIndex: 206
+      m_TileSpriteIndex: 203
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233474,8 +233550,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -6, y: 45, z: 0}
     second:
-      m_TileIndex: 187
-      m_TileSpriteIndex: 184
+      m_TileIndex: 201
+      m_TileSpriteIndex: 198
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -233492,8 +233568,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -5, y: 45, z: 0}
     second:
-      m_TileIndex: 186
-      m_TileSpriteIndex: 183
+      m_TileIndex: 200
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -236885,8 +236961,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -21, y: 46, z: 0}
     second:
-      m_TileIndex: 184
-      m_TileSpriteIndex: 181
+      m_TileIndex: 182
+      m_TileSpriteIndex: 179
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -236903,8 +236979,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -20, y: 46, z: 0}
     second:
-      m_TileIndex: 183
-      m_TileSpriteIndex: 180
+      m_TileIndex: 181
+      m_TileSpriteIndex: 178
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -236921,8 +236997,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -19, y: 46, z: 0}
     second:
-      m_TileIndex: 182
-      m_TileSpriteIndex: 179
+      m_TileIndex: 184
+      m_TileSpriteIndex: 181
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -236939,8 +237015,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -18, y: 46, z: 0}
     second:
-      m_TileIndex: 182
-      m_TileSpriteIndex: 179
+      m_TileIndex: 183
+      m_TileSpriteIndex: 180
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -236957,8 +237033,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -17, y: 46, z: 0}
     second:
-      m_TileIndex: 183
-      m_TileSpriteIndex: 180
+      m_TileIndex: 182
+      m_TileSpriteIndex: 179
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -236975,8 +237051,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -16, y: 46, z: 0}
     second:
-      m_TileIndex: 183
-      m_TileSpriteIndex: 180
+      m_TileIndex: 181
+      m_TileSpriteIndex: 178
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -236993,8 +237069,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -15, y: 46, z: 0}
     second:
-      m_TileIndex: 183
-      m_TileSpriteIndex: 180
+      m_TileIndex: 182
+      m_TileSpriteIndex: 179
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -237011,8 +237087,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -14, y: 46, z: 0}
     second:
-      m_TileIndex: 183
-      m_TileSpriteIndex: 180
+      m_TileIndex: 181
+      m_TileSpriteIndex: 178
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -237029,8 +237105,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -13, y: 46, z: 0}
     second:
-      m_TileIndex: 183
-      m_TileSpriteIndex: 180
+      m_TileIndex: 182
+      m_TileSpriteIndex: 179
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -237047,8 +237123,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -12, y: 46, z: 0}
     second:
-      m_TileIndex: 182
-      m_TileSpriteIndex: 179
+      m_TileIndex: 181
+      m_TileSpriteIndex: 178
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -237065,8 +237141,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -11, y: 46, z: 0}
     second:
-      m_TileIndex: 183
-      m_TileSpriteIndex: 180
+      m_TileIndex: 182
+      m_TileSpriteIndex: 179
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -237083,8 +237159,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -10, y: 46, z: 0}
     second:
-      m_TileIndex: 182
-      m_TileSpriteIndex: 179
+      m_TileIndex: 181
+      m_TileSpriteIndex: 178
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -237101,8 +237177,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -9, y: 46, z: 0}
     second:
-      m_TileIndex: 183
-      m_TileSpriteIndex: 180
+      m_TileIndex: 182
+      m_TileSpriteIndex: 179
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -237119,8 +237195,8 @@ Tilemap:
       m_ColliderType: 1
   - first: {x: -8, y: 46, z: 0}
     second:
-      m_TileIndex: 183
-      m_TileSpriteIndex: 180
+      m_TileIndex: 181
+      m_TileSpriteIndex: 178
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_ObjectToInstantiate: {fileID: 0}
@@ -375559,11 +375635,11 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 7d78a44b98bd6da4e952c04aeaa525c8, type: 2}
   - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 634822af69a584b428572051999ecf0d, type: 2}
-  - m_RefCount: 1
+  - m_RefCount: 7
     m_Data: {fileID: 11400000, guid: 64648b873016e7b4c89a32856e6c922e, type: 2}
-  - m_RefCount: 5
+  - m_RefCount: 7
     m_Data: {fileID: 11400000, guid: 5306c4b68deedd142976b8317dcc09cc, type: 2}
-  - m_RefCount: 13
+  - m_RefCount: 5
     m_Data: {fileID: 11400000, guid: b0b31cb05b1f9954bbf7f161b507b4a4, type: 2}
   - m_RefCount: 5
     m_Data: {fileID: 11400000, guid: e57e7f3cc7002e34a966712326f22092, type: 2}
@@ -375571,71 +375647,71 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 378bbfcad2ca70d4c966cad6cd6399e8, type: 2}
   - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: c1a747fd0eb0dec4e8e205d8c256823f, type: 2}
-  - m_RefCount: 2
+  - m_RefCount: 19
     m_Data: {fileID: 11400000, guid: 7fd11214dd1b08049b20cdffb938031c, type: 2}
-  - m_RefCount: 4
+  - m_RefCount: 19
     m_Data: {fileID: 11400000, guid: 3873eea8f2e2010408b92a26e65abe8d, type: 2}
-  - m_RefCount: 6
+  - m_RefCount: 16
     m_Data: {fileID: 11400000, guid: 426b82a66d5274d46a25260324118670, type: 2}
-  - m_RefCount: 8
+  - m_RefCount: 16
     m_Data: {fileID: 11400000, guid: 6fa7fd7cd62327345b6e7c0cb99aac72, type: 2}
-  - m_RefCount: 9
+  - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: eeec505dd9ed0dd48a4a25abb3cb5043, type: 2}
-  - m_RefCount: 8
+  - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: 1cfecc93399c0f44ea7fd9341019bb83, type: 2}
   - m_RefCount: 13
     m_Data: {fileID: 11400000, guid: 8b6c6aa16fa91a744b2f17842cd08347, type: 2}
-  - m_RefCount: 9
+  - m_RefCount: 13
     m_Data: {fileID: 11400000, guid: 4f533855027631d469e301596906010f, type: 2}
   - m_RefCount: 11
     m_Data: {fileID: 11400000, guid: 9e07dd8c7c3e4e34aa91c75b6d8e6737, type: 2}
-  - m_RefCount: 14
+  - m_RefCount: 11
     m_Data: {fileID: 11400000, guid: 13a9726b22a425e4fa7a751c1584c8b6, type: 2}
-  - m_RefCount: 19
+  - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: b9ff4f8be7464ec479c55277b6165aca, type: 2}
-  - m_RefCount: 8
+  - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: 4ead554c5924ea64db7280fa81233529, type: 2}
   - m_RefCount: 13
     m_Data: {fileID: 11400000, guid: 45a5c539c8ea6d34c99d6721117f1a36, type: 2}
-  - m_RefCount: 9
+  - m_RefCount: 14
     m_Data: {fileID: 11400000, guid: 2d5e37421001e4b459eed343b5512186, type: 2}
-  - m_RefCount: 13
+  - m_RefCount: 12
     m_Data: {fileID: 11400000, guid: 6fa2f9a87e98fac4bb623f988c6a1a10, type: 2}
-  - m_RefCount: 16
+  - m_RefCount: 12
     m_Data: {fileID: 11400000, guid: f48778f966cb43b47a0afadacdd15d02, type: 2}
-  - m_RefCount: 19
+  - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: 7898074a15781f440a0e36574e9bc974, type: 2}
-  - m_RefCount: 8
+  - m_RefCount: 3
     m_Data: {fileID: 11400000, guid: add4da5ede32c4b4f8186f1378f5afda, type: 2}
   - m_RefCount: 13
     m_Data: {fileID: 11400000, guid: e38c1d262fa8e00469c52e2796998276, type: 2}
-  - m_RefCount: 9
+  - m_RefCount: 14
     m_Data: {fileID: 11400000, guid: fa2586b99d0c20d4db3b0d8fa74e2221, type: 2}
   - m_RefCount: 11
     m_Data: {fileID: 11400000, guid: d1d767f30eefd7e418c9ec7516e83866, type: 2}
-  - m_RefCount: 14
-    m_Data: {fileID: 11400000, guid: 9ae5ee7551e1c7e4d8869a037535a567, type: 2}
-  - m_RefCount: 19
-    m_Data: {fileID: 11400000, guid: 473ea550a849ae546b6db1ec02fc8d69, type: 2}
-  - m_RefCount: 6
-    m_Data: {fileID: 11400000, guid: bb0cccb757e551a4c92b3765540f9df1, type: 2}
   - m_RefCount: 11
-    m_Data: {fileID: 11400000, guid: 3f45edcf3d0d4f7478c1bc8cca393459, type: 2}
+    m_Data: {fileID: 11400000, guid: 9ae5ee7551e1c7e4d8869a037535a567, type: 2}
   - m_RefCount: 3
+    m_Data: {fileID: 11400000, guid: 473ea550a849ae546b6db1ec02fc8d69, type: 2}
+  - m_RefCount: 2
+    m_Data: {fileID: 11400000, guid: bb0cccb757e551a4c92b3765540f9df1, type: 2}
+  - m_RefCount: 13
+    m_Data: {fileID: 11400000, guid: 3f45edcf3d0d4f7478c1bc8cca393459, type: 2}
+  - m_RefCount: 13
     m_Data: {fileID: 11400000, guid: 8cce7c6a37f5a3547805c963915b9b62, type: 2}
-  - m_RefCount: 5
+  - m_RefCount: 11
     m_Data: {fileID: 11400000, guid: 311ba6ca625530847a1986ad5b6160d6, type: 2}
-  - m_RefCount: 4
+  - m_RefCount: 10
     m_Data: {fileID: 11400000, guid: 28a3ee0dfc6d0a143b931784674a35af, type: 2}
-  - m_RefCount: 1
+  - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: affc61896fa11904f874976d181c2773, type: 2}
   - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 0edde7e440537dc409407b5098403a9a, type: 2}
-  - m_RefCount: 10
+  - m_RefCount: 5
     m_Data: {fileID: 11400000, guid: 8ab7fef99128ed0469deb967f9b2a6a0, type: 2}
-  - m_RefCount: 2
-    m_Data: {fileID: 11400000, guid: de931e79cac4b444fb7d2a9d37775546, type: 2}
   - m_RefCount: 4
+    m_Data: {fileID: 11400000, guid: de931e79cac4b444fb7d2a9d37775546, type: 2}
+  - m_RefCount: 7
     m_Data: {fileID: 11400000, guid: eaeeb53e4bba3b84c9bd896d75546782, type: 2}
   - m_RefCount: 8
     m_Data: {fileID: 11400000, guid: 12f4e6fc89c5bd1449389b9b61802b45, type: 2}
@@ -376304,11 +376380,11 @@ Tilemap:
     m_Data: {fileID: 21301264, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 21300402, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 1
+  - m_RefCount: 7
     m_Data: {fileID: 21300400, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 5
+  - m_RefCount: 7
     m_Data: {fileID: 21300398, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 13
+  - m_RefCount: 5
     m_Data: {fileID: 21300396, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 5
     m_Data: {fileID: 21300394, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
@@ -376316,71 +376392,71 @@ Tilemap:
     m_Data: {fileID: 21300392, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 21300466, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 2
+  - m_RefCount: 19
     m_Data: {fileID: 21300464, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 4
+  - m_RefCount: 19
     m_Data: {fileID: 21300462, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 6
+  - m_RefCount: 16
     m_Data: {fileID: 21300460, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 8
+  - m_RefCount: 16
     m_Data: {fileID: 21300458, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 9
+  - m_RefCount: 2
     m_Data: {fileID: 21300456, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 8
+  - m_RefCount: 2
     m_Data: {fileID: 21300530, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 13
     m_Data: {fileID: 21300528, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 9
+  - m_RefCount: 13
     m_Data: {fileID: 21300526, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 11
     m_Data: {fileID: 21300524, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 14
+  - m_RefCount: 11
     m_Data: {fileID: 21300522, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 19
+  - m_RefCount: 2
     m_Data: {fileID: 21300520, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 8
+  - m_RefCount: 2
     m_Data: {fileID: 21300594, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 13
     m_Data: {fileID: 21300592, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 9
+  - m_RefCount: 14
     m_Data: {fileID: 21300590, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 13
+  - m_RefCount: 12
     m_Data: {fileID: 21300588, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 16
+  - m_RefCount: 12
     m_Data: {fileID: 21300586, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 19
+  - m_RefCount: 2
     m_Data: {fileID: 21300584, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 8
+  - m_RefCount: 3
     m_Data: {fileID: 21300658, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 13
     m_Data: {fileID: 21300656, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 9
+  - m_RefCount: 14
     m_Data: {fileID: 21300654, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 11
     m_Data: {fileID: 21300652, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 14
-    m_Data: {fileID: 21300650, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 19
-    m_Data: {fileID: 21300648, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 6
-    m_Data: {fileID: 21300722, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 11
-    m_Data: {fileID: 21300720, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
+    m_Data: {fileID: 21300650, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 3
+    m_Data: {fileID: 21300648, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
+  - m_RefCount: 2
+    m_Data: {fileID: 21300722, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
+  - m_RefCount: 13
+    m_Data: {fileID: 21300720, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
+  - m_RefCount: 13
     m_Data: {fileID: 21300718, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 5
+  - m_RefCount: 11
     m_Data: {fileID: 21300716, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 4
+  - m_RefCount: 10
     m_Data: {fileID: 21300714, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 1
+  - m_RefCount: 2
     m_Data: {fileID: 21300712, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 21300786, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 10
+  - m_RefCount: 5
     m_Data: {fileID: 21300784, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
-  - m_RefCount: 2
-    m_Data: {fileID: 21300782, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 4
+    m_Data: {fileID: 21300782, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
+  - m_RefCount: 7
     m_Data: {fileID: 21300780, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
   - m_RefCount: 8
     m_Data: {fileID: 21300778, guid: 0e700be4cf55bd8439ce051581ff08d0, type: 3}
@@ -378127,6 +378203,78 @@ Transform:
   m_Father: {fileID: 371321359}
   m_RootOrder: 228
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &506939318
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 506939319}
+  - component: {fileID: 506939321}
+  - component: {fileID: 506939320}
+  m_Layer: 5
+  m_Name: miniaturaJ
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &506939319
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 506939318}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 293520283}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -294.08, y: 79.7}
+  m_SizeDelta: {x: 85.11514, y: 85.11514}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &506939320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 506939318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 8bac0a283d90ea448bcd7a8d53a60db8, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+--- !u!222 &506939321
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 506939318}
+  m_CullTransparentMesh: 0
 --- !u!1 &512293545
 GameObject:
   m_ObjectHideFlags: 0
@@ -384117,8 +384265,8 @@ RectTransform:
   - {fileID: 258294474}
   - {fileID: 2142331820}
   - {fileID: 352457155}
-  m_Father: {fileID: 0}
-  m_RootOrder: 14
+  m_Father: {fileID: 1638825570}
+  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -386021,7 +386169,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &929200232
 RectTransform:
   m_ObjectHideFlags: 0
@@ -386049,16 +386197,16 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 929200231}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8378cf8b60af8e946999eb36370ea52f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   textComponent: {fileID: 579195691}
   lines:
-  - "\xA1Mi peluche, \xA1Mi peluche!"
+  - "\xA1Mi peluche! \xA1Mi peluche!"
   - "\xA1Cuack!"
-  textSpeed: 0.06
+  textSpeed: 0.1
   miniaturaJ: {fileID: 1885728019}
   miniaturaN: {fileID: 813387658}
   coll: {fileID: 506929505}
@@ -389622,8 +389770,9 @@ RectTransform:
   m_Children:
   - {fileID: 227521469}
   - {fileID: 929200232}
-  m_Father: {fileID: 0}
-  m_RootOrder: 13
+  - {fileID: 1118351493}
+  m_Father: {fileID: 1638825570}
+  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -389777,6 +389926,67 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1118351492
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1118351493}
+  - component: {fileID: 1118351494}
+  m_Layer: 5
+  m_Name: dialogueBox2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1118351493
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1118351492}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 293520283}
+  m_Father: {fileID: 1100394986}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -3.000122, y: -87.80203}
+  m_SizeDelta: {x: 242.97574, y: 83.71077}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1118351494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1118351492}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee00029468a3e214fac635d0f1cec7f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textComponent: {fileID: 1697504352}
+  lines:
+  - "\xA1Mi peluche! Gracias patito"
+  - "D\xE9jame, ver... Aqu\xED, toma esta galletita"
+  - "Eso le gusta a los patos, \xBFverdad?"
+  - Cuack
+  textSpeed: 0.1
+  miniaturaJ: {fileID: 506939318}
+  miniaturaN: {fileID: 2008819422}
+  coll: {fileID: 421077641}
+  playermove: {fileID: 1588742337}
+  "misi\xF3n": {fileID: 227521468}
 --- !u!1 &1121872240
 GameObject:
   m_ObjectHideFlags: 0
@@ -389834,6 +390044,7 @@ MonoBehaviour:
   "m\xE1quina": {fileID: 0}
   texto: {fileID: 0}
   activando: 0
+  "ni\xF1a": {fileID: 0}
 --- !u!114 &1121872243
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -391141,7 +391352,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1177471016}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 058cba836c1846c3aa1c5fd2e28aea77, type: 3}
   m_Name: 
@@ -392946,6 +393157,78 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1295037358
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1295037359}
+  - component: {fileID: 1295037361}
+  - component: {fileID: 1295037360}
+  m_Layer: 5
+  m_Name: TMP SubMeshUI [Pixelfy SDF Material + LiberationSans SDF Atlas]
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1295037359
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1295037358}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 1697504351}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1295037360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1295037358}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 058cba836c1846c3aa1c5fd2e28aea77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_spriteAsset: {fileID: 0}
+  m_material: {fileID: 0}
+  m_sharedMaterial: {fileID: 0}
+  m_isDefaultMaterial: 0
+  m_padding: 1.25
+  m_canvasRenderer: {fileID: 1295037361}
+  m_TextComponent: {fileID: 1697504352}
+  m_materialReferenceIndex: 1
+--- !u!222 &1295037361
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1295037358}
+  m_CullTransparentMesh: 0
 --- !u!1 &1302773739
 GameObject:
   m_ObjectHideFlags: 0
@@ -395323,7 +395606,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 357.6, y: 159.2}
+  m_AnchoredPosition: {x: 348, y: 87}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1427683946
@@ -396214,7 +396497,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 380.72998, y: 168.30002}
+  m_AnchoredPosition: {x: 371.12994, y: 96.10001}
   m_SizeDelta: {x: 63.986633, y: 100.1993}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1474104335
@@ -398512,6 +398795,39 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1638825569
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1638825570}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1638825570
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1638825569}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -354.1, y: 864.1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 1890255990}
+  - {fileID: 1100394986}
+  - {fileID: 810730131}
+  m_Father: {fileID: 0}
+  m_RootOrder: 12
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1640025529
 GameObject:
   m_ObjectHideFlags: 0
@@ -400267,6 +400583,163 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1697504350
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1697504351}
+  - component: {fileID: 1697504353}
+  - component: {fileID: 1697504352}
+  m_Layer: 5
+  m_Name: Text (TMP)1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1697504351
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1697504350}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 2}
+  m_Children:
+  - {fileID: 1295037359}
+  m_Father: {fileID: 293520283}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -12.899902, y: -1.5000153}
+  m_SizeDelta: {x: -440.34644, y: -171.30566}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1697504352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1697504350}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 1612450e80467d84186c9a90385f44a1, type: 2}
+  m_sharedMaterial: {fileID: 21572838960595740, guid: 1612450e80467d84186c9a90385f44a1,
+    type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_outlineColor:
+    serializedVersion: 2
+    rgba: 4278190080
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_textAlignment: 257
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_firstOverflowCharacterIndex: -1
+  m_linkedTextComponent: {fileID: 0}
+  m_isLinkedTextComponent: 0
+  m_isTextTruncated: 0
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_ignoreRectMaskCulling: 0
+  m_ignoreCulling: 1
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_VertexBufferAutoSizeReduction: 1
+  m_firstVisibleCharacter: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: -6.128869, y: 0, z: -28.526423, w: -3.2610497}
+  m_textInfo:
+    textComponent: {fileID: 1697504352}
+    characterCount: 0
+    spriteCount: 0
+    spaceCount: 0
+    wordCount: 0
+    linkCount: 0
+    lineCount: 0
+    pageCount: 0
+    materialCount: 1
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_spriteAnimator: {fileID: 0}
+  m_hasFontAssetChanged: 0
+  m_subTextObjects:
+  - {fileID: 0}
+  - {fileID: 1295037360}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1697504353
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1697504350}
+  m_CullTransparentMesh: 0
 --- !u!1 &1702283487
 GameObject:
   m_ObjectHideFlags: 0
@@ -400972,7 +401445,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 281.65973, y: 168.3}
+  m_AnchoredPosition: {x: 272.0597, y: 96.1}
   m_SizeDelta: {x: 134.146, y: 100.1993}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1723514449
@@ -403625,6 +404098,7 @@ MonoBehaviour:
   "m\xE1quina": {fileID: 0}
   texto: {fileID: 0}
   activando: 0
+  "ni\xF1a": {fileID: 0}
 --- !u!114 &1876528815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -403798,7 +404272,6 @@ GameObject:
   - component: {fileID: 1890255991}
   - component: {fileID: 1890255987}
   - component: {fileID: 1890255986}
-  - component: {fileID: 1890255993}
   - component: {fileID: 1890255992}
   m_Layer: 0
   m_Name: "Ni\xF1a"
@@ -403821,7 +404294,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   "di\xE1logo": {fileID: 929200231}
   "misi\xF3n": {fileID: 227521468}
-  "di\xE1logo2": {fileID: 1890255993}
+  "cajadi\xE1logo2": {fileID: 1118351492}
+  boton: {fileID: 2142331821}
+  botonActivado: 0
 --- !u!50 &1890255987
 Rigidbody2D:
   serializedVersion: 4
@@ -403917,12 +404392,12 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1890255985}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -354.1, y: 864.1, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
-  m_Father: {fileID: 0}
-  m_RootOrder: 12
+  m_Father: {fileID: 1638825570}
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!60 &1890255991
 PolygonCollider2D:
@@ -403979,20 +404454,6 @@ CircleCollider2D:
   m_Offset: {x: 0, y: -11.177155}
   serializedVersion: 2
   m_Radius: 64.35428
---- !u!114 &1890255993
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1890255985}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ea69ef7ca53029545b4a4f46d3dbff4f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  activo: 0
-  boton: {fileID: 2142331821}
 --- !u!1 &1900042501
 GameObject:
   m_ObjectHideFlags: 0
@@ -406778,6 +407239,78 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &2008819422
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2008819423}
+  - component: {fileID: 2008819425}
+  - component: {fileID: 2008819424}
+  m_Layer: 5
+  m_Name: miniaturaN
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2008819423
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2008819422}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 293520283}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -293.5, y: 102.4}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2008819424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2008819422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -765806418, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 09c07aca6e0fdc94f9a8f9149421e688, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+--- !u!222 &2008819425
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2008819422}
+  m_CullTransparentMesh: 0
 --- !u!1 &2048524970
 GameObject:
   m_ObjectHideFlags: 0
@@ -409131,6 +409664,7 @@ MonoBehaviour:
   "m\xE1quina": {fileID: 1666939083}
   texto: {fileID: 2074288338}
   activando: 0
+  "ni\xF1a": {fileID: 1890255986}
 --- !u!114 &2142331822
 MonoBehaviour:
   m_ObjectHideFlags: 0

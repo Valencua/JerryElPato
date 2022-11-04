@@ -10,6 +10,7 @@ public class Botón : MonoBehaviour
     public Animator máquina;
     public GameObject texto;
     public bool activando;
+    public Rangoniña niña;
     // Start is called before the first frame update
     void Start()
     {
@@ -36,9 +37,11 @@ public class Botón : MonoBehaviour
     }
     public void Intentar()
     {
-        activando = true;
-        Destroy(cartel);
+        Debug.Log("Ejecutando");
+        niña.botonActivado = true;
+        cartel.SetActive(false);
         Destroy(texto);
          máquina.SetBool("Agarrando", true);
+        Destroy(cartel);
     }
 }

@@ -4,14 +4,21 @@ using UnityEngine;
 
 public class DestroyEnemy : MonoBehaviour
 {
-    //public GameObject Ganso;
+    GameManager Enemigo;
 
-    //private void Start()
-    //{
-    //    Ganso = GameObject.Find("Gansochikito");
-    //}
-    //public void Destroy()
-    //{
-    //    Destroy(Ganso);
-    //}
+    private void Start()
+    {
+        if (GameManager.destruir [0] == false)
+        {
+            Destroy(GameObject.Find ("Gansochikito"));
+        }
+        //else if (GameManager.destruir [1] == false)
+        //{
+         
+        //}
+
+    }
+
+    
+
 }

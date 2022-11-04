@@ -1,23 +1,97 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using TMPro;
 
 public class Niña2 : MonoBehaviour
 {
-    public bool activo;
-    public Botón boton;
     // Start is called before the first frame update
+    public TextMeshProUGUI textComponent;
+    public string[] lines;
+    public float textSpeed;
+    public GameObject miniaturaJ;
+    public GameObject miniaturaN;
+    private int index;
+    public GameObject coll;
+    public PlayerControler playermove;
+    public GameObject misión;
+
+
+
     void Start()
     {
-        activo = false;
+        if (this.enabled)
+        {
+            Debug.Log("Sinmovimiento");
+
+            textComponent.text = string.Empty;
+            playermove.enabled = false;
+            InicioDiálogo();
+
+        }
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        if (boton.activando)
+
+        if (Input.GetButtonDown("Fire1"))
         {
-            activo = true;
+            if (textComponent.text == lines[index])
+            {
+                NextLine();
+            }
+            else
+            {
+                StopAllCoroutines();
+                textComponent.text = lines[index];
+            }
+        }
+        if (index <= 2)
+        {
+            miniaturaJ.gameObject.SetActive(false);
+            miniaturaN.gameObject.SetActive(true);
+        }
+        else if (index == 3)
+        {
+            miniaturaJ.gameObject.SetActive(true);
+            miniaturaN.gameObject.SetActive(false);
+        }
+    }
+
+    void InicioDiálogo()
+    {
+        index = 0;
+        StartCoroutine(Line());
+
+    }
+
+    IEnumerator Line()
+    {
+
+        foreach (char c in lines[index].ToCharArray())
+        {
+            textComponent.text += c;
+            yield return new WaitForSeconds(textSpeed);
+        }
+    }
+
+    void NextLine()
+    {
+        if (index < lines.Length - 1)
+        {
+            index++;
+            textComponent.text = string.Empty;
+            StartCoroutine(Line());
+
+        }
+        else
+        {
+            Destroy(coll);
+            Destroy(misión);
+            playermove.enabled = true;
+            Destroy(misión);
+            Destroy(textComponent);
+            Destroy(this.gameObject);
         }
     }
 }

@@ -6,11 +6,17 @@ public class Rangoniña : MonoBehaviour
 {
     public GameObject diálogo;
     public GameObject misión;
-    public Niña2 diálogo2;
+    public GameObject cajadiálogo2;
+    public Botón boton;
+    private bool activo;
+    public bool botonActivado;
+    
     
     // Start is called before the first frame update
     void Start()
     {
+        
+        
         diálogo.GetComponent<Niña>().enabled = false;
         diálogo.SetActive(false);
         misión.SetActive(false);
@@ -19,18 +25,25 @@ public class Rangoniña : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (botonActivado)
+        {
+            Debug.Log("deberíaactivarse");
+            activo = true;
+            
+        }
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        if (collision.CompareTag("Jerry") && activo)
+        {
+            Debug.Log("activado");
+            cajadiálogo2.SetActive(true);
+            cajadiálogo2.GetComponent<Niña2>().enabled = true;
+        }
         if (collision.CompareTag("Jerry"))
         {
             diálogo.GetComponent<Niña>().enabled = true;
             diálogo.SetActive(true);
-        }
-        if (collision.CompareTag("Jerry") && diálogo2.activo)
-        {
-            Debug.Log("activado");
         }
 
     }
@@ -40,6 +53,12 @@ public class Rangoniña : MonoBehaviour
         {
             diálogo.GetComponent<Niña>().enabled = false;
             diálogo.SetActive(false);
+        }
+        else if (collision.CompareTag("Jerry") && activo)
+        {
+            Debug.Log("activado");
+            cajadiálogo2.GetComponent<Niña2>().enabled = true;
+            cajadiálogo2.SetActive(false);
         }
     }
 }

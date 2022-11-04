@@ -7,7 +7,8 @@ public class Megafono : MonoBehaviour
     public Unit playerUnit;
     public Unit enemyUnit;
     public BattleSystem Battle;
-    public BattleHUD enemyHUD;
+    public GameObject enemyHUD;
+    public BattleHUD enemyHUDscript;
     public IsVisible Visible;
     
     // Start is called before the first frame update
@@ -25,7 +26,8 @@ public class Megafono : MonoBehaviour
         Battle = FindObjectOfType<BattleSystem>();
         enemyUnit = Battle.enemyUnit;
         playerUnit = Battle.playerUnit;
-        enemyHUD = FindObjectOfType<BattleHUD>();
+        enemyHUD = GameObject.Find("Enemy Stats");
+        enemyHUDscript = enemyHUD.GetComponent<BattleHUD>();
         //enemyHUD.SetHUD(enemyUnit);
     }
 
@@ -35,7 +37,7 @@ public class Megafono : MonoBehaviour
         Visible.Visible = false;
         Battle.panel1.SetActive(true);
         bool IsDead = enemyUnit.TakeDamage(playerUnit.damage * 4);
-        enemyHUD.SetHP(enemyUnit.CurrentHP);
+        enemyHUDscript.SetHP(enemyUnit.CurrentHP);
         Battle.dialogueText1.text = playerUnit.unitName + " uso el megafono";
         Debug.Log(playerUnit.unitName + " uso el megafono");
         

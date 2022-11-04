@@ -1781,7 +1781,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   unitName: Jerry
   unitLevel: 1
-  damage: 120
+  damage: 10
   MaxHP: 100
   CurrentHP: 100
   MaxVocalCords: 100

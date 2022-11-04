@@ -15,6 +15,7 @@ public class Niña2 : MonoBehaviour
     public GameObject coll;
     public PlayerControler playermove;
     public GameObject misión;
+    public Animator niña;
 
 
 
@@ -48,6 +49,7 @@ public class Niña2 : MonoBehaviour
         }
         if (index <= 2)
         {
+            niña.SetTrigger("Hablando");
             miniaturaJ.gameObject.SetActive(false);
             miniaturaN.gameObject.SetActive(true);
         }
@@ -55,6 +57,7 @@ public class Niña2 : MonoBehaviour
         {
             miniaturaJ.gameObject.SetActive(true);
             miniaturaN.gameObject.SetActive(false);
+            niña.SetBool("Feliz", true);
         }
     }
 

@@ -5,11 +5,11 @@ using UnityEngine.UI;
 
 public class InstantiateInv : MonoBehaviour
 {
-    public GameObject invPrefab;
+    public PlayerPrefs enemigos;
+
     // Start is called before the first frame update
     void Start()
     {
-        Instantiate(invPrefab);
 
     }
 

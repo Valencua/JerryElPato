@@ -3,13 +3,13 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-
 public class Botón : MonoBehaviour
 {
     public int escena;
     public GameObject cartel;
     public Animator máquina;
     public GameObject texto;
+    public bool activando;
     // Start is called before the first frame update
     void Start()
     {
@@ -36,6 +36,7 @@ public class Botón : MonoBehaviour
     }
     public void Intentar()
     {
+        activando = true;
         Destroy(cartel);
         Destroy(texto);
          máquina.SetBool("Agarrando", true);

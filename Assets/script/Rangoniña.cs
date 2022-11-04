@@ -6,6 +6,7 @@ public class Rangoniña : MonoBehaviour
 {
     public GameObject diálogo;
     public GameObject misión;
+    public Niña2 diálogo2;
     
     // Start is called before the first frame update
     void Start()
@@ -27,6 +28,11 @@ public class Rangoniña : MonoBehaviour
             diálogo.GetComponent<Niña>().enabled = true;
             diálogo.SetActive(true);
         }
+        if (collision.CompareTag("Jerry") && diálogo2.activo)
+        {
+            Debug.Log("activado");
+        }
+
     }
     private void OnTriggerExit2D(Collider2D collision)
     {

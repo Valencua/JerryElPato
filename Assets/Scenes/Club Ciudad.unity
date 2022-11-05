@@ -564,7 +564,7 @@ GameObject:
   - component: {fileID: 10235379}
   - component: {fileID: 10235378}
   m_Layer: 0
-  m_Name: GameObject
+  m_Name: destruir enemigo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -594,7 +594,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 15
+  m_RootOrder: 13
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &33125705
 GameObject:
@@ -377540,7 +377540,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &489802095
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -382399,7 +382399,12 @@ PrefabInstance:
     - target: {fileID: 8081766528918290439, guid: 815634b65b1c71140917ec34f465deb3,
         type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.87576884
+      value: 0.31747496
+      objectReference: {fileID: 0}
+    - target: {fileID: 8081766528918290439, guid: 815634b65b1c71140917ec34f465deb3,
+        type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -111
       objectReference: {fileID: 0}
     - target: {fileID: 8081766529784814801, guid: 815634b65b1c71140917ec34f465deb3,
         type: 3}
@@ -382524,7 +382529,7 @@ PrefabInstance:
     - target: {fileID: 8081766529784814807, guid: 815634b65b1c71140917ec34f465deb3,
         type: 3}
       propertyPath: m_UiScaleMode
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 815634b65b1c71140917ec34f465deb3, type: 3}
@@ -384267,7 +384272,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &810730128
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -391796,7 +391801,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1191960251}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 058cba836c1846c3aa1c5fd2e28aea77, type: 3}
   m_Name: 
@@ -398059,6 +398064,8 @@ MonoBehaviour:
   CurrentHP: 100
   MaxVocalCords: 100
   CurrentVocalCords: 100
+  XPValue: 0
+  XPMaxValue: 0
 --- !u!95 &1588742336 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 3045082837756169608, guid: 7d8ba4ff15560554788f2b0a02b8954a,
@@ -404030,7 +404037,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1871798987}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 058cba836c1846c3aa1c5fd2e28aea77, type: 3}
   m_Name: 

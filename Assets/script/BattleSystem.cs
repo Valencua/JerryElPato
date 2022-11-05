@@ -93,6 +93,14 @@ public class BattleSystem : MonoBehaviour
         if (state == BattleState.WON)
         {
             dialogueText1.text = "Ganaste la batalla";
+            if (GameManager.destruir[0] == true)
+            {
+                playerUnit.XPValue += 30;
+            }
+            else
+            {
+                playerUnit.XPValue += enemyUnit.XPValue;
+            }
         }
         else if (state == BattleState.LOST)
         {
@@ -108,11 +116,12 @@ public class BattleSystem : MonoBehaviour
 
         if (state == BattleState.WON)
         {
+            
             if (CanvasInv == true)
             {
                 DontDestroyOnLoad(CanvasInv);
             }
-            DontDestroyOnLoad(playerUnit);
+            DontDestroyOnLoad(playerSpawn);
             GameObject.Find("Gansochikito");
             if (GameObject.Find("Gansochikito") == true)
             {

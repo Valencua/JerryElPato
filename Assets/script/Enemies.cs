@@ -35,7 +35,6 @@ public class Enemies : MonoBehaviour
             if (playercontroler.enabled == true)
             {
                 anim.SetInteger("Dirección", caminando);
-                thisAnim.Play("QuietoFrente");
                 //Iniciar animación
             }
             playercontroler.enabled = false;

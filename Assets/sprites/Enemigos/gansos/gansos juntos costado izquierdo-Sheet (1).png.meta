@@ -1,0 +1,508 @@
+fileFormatVersion: 2
+guid: 27640d172c517b0418e080a536bfa13c
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: gansos juntos costado izquierdo-Sheet (1)_0
+    21300002: gansos juntos costado izquierdo-Sheet (1)_1
+    21300004: gansos juntos costado izquierdo-Sheet (1)_2
+    21300006: gansos juntos costado izquierdo-Sheet (1)_3
+    21300008: gansos juntos costado izquierdo-Sheet (1)_4
+    21300010: gansos juntos costado izquierdo-Sheet (1)_5
+    21300012: gansos juntos costado izquierdo-Sheet (1)_6
+    21300014: gansos juntos costado izquierdo-Sheet (1)_7
+    21300016: gansos juntos costado izquierdo-Sheet (1)_8
+    21300018: gansos juntos costado izquierdo-Sheet (1)_9
+    21300020: gansos juntos costado izquierdo-Sheet (1)_10
+    21300022: gansos juntos costado izquierdo-Sheet (1)_11
+    21300024: gansos juntos costado izquierdo-Sheet (1)_12
+    21300026: gansos juntos costado izquierdo-Sheet (1)_13
+    21300028: gansos juntos costado izquierdo-Sheet (1)_14
+    21300030: gansos juntos costado izquierdo-Sheet (1)_15
+    21300032: gansos juntos costado izquierdo-Sheet (1)_16
+    21300034: gansos juntos costado izquierdo-Sheet (1)_17
+    21300036: gansos juntos costado izquierdo-Sheet (1)_18
+    21300038: gansos juntos costado izquierdo-Sheet (1)_19
+  externalObjects: {}
+  serializedVersion: 9
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b351edc20fa7b8d4c81351b866f0092e
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9691862db8d901f428e2ab5c14fac2ee
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_2
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 4
+        width: 71
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77d053397f18afc4b87a1c9170ab8f3f
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_3
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 162265dd778f2cd469be8bcb6c11e339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_4
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 4
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a7e44a7affa24f45995da79eda2c0fa
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_5
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2b1407fddf24954fa52b2f3a9ee1323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_6
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2a44f350cc5274cb0213065119cd1c
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_7
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 4
+        width: 71
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809dd09a9a486e349bd9e277214b9151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_8
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 4
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b663fbc2986315246b3fd191fb65f5c9
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_9
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 4
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f956d5ca02fd814c8e2211d380fe08d
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_10
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bba5947eeb80bbc48818a77cb7d532db
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_11
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8497097de43ad64f88dc90254ce0ab0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_12
+      rect:
+        serializedVersion: 2
+        x: 1841
+        y: 4
+        width: 71
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d867c19f508a2344b016c1a9c65a776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_13
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f0a9625145e504598b04e363b9a0d5
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_14
+      rect:
+        serializedVersion: 2
+        x: 2142
+        y: 4
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8e4f25c3213cc44496c4830fa4ca1d5
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_15
+      rect:
+        serializedVersion: 2
+        x: 2292
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88dc8d85a9f059041b81799a065ae8dc
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_16
+      rect:
+        serializedVersion: 2
+        x: 2442
+        y: 4
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4819f258f61cf0f49953021b5fa10183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_17
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 4
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa5e8d48e8d00c0438969f665d3c2262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_18
+      rect:
+        serializedVersion: 2
+        x: 2742
+        y: 4
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7daf7a888c0bb004f9cb8706c4e0db20
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gansos juntos costado izquierdo-Sheet (1)_19
+      rect:
+        serializedVersion: 2
+        x: 2892
+        y: 4
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e1353e4a1a05db48ba0dd3d91dc5c23
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 8f34a4718ee436f449d70ad63ed7c1d5
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

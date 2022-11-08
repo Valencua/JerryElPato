@@ -2,30 +2,45 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Unit : MonoBehaviour
+public class PlayerUnit : MonoBehaviour
 {
 
     public string unitName;
     public int unitLevel;
+    public int CurrentLV;
 
     public int damage;
+    public int ExtraDMG;
 
     public int MaxHP;
     public int CurrentHP;
+    public int ExtraHP;
 
     public int MaxVocalCords;
     public int CurrentVocalCords;
+    public int ExtraVC;
 
     public int XPValue;
     public int XPMaxValue;
+    public int ExtraXP;
 
-    GameObject UnitBattle;
-    Unit ThisUnit;
+    BaseStats Stats;
+
 
     private void Start()
     {
-        ThisUnit = this.gameObject.GetComponent<Unit>();
+        SetUnit();
     }
+
+    public void SetUnit()
+    {
+        unitLevel = Stats.LV;
+        damage = Stats.DMG;
+        MaxHP = Stats.HP;
+        MaxVocalCords = Stats.VC;
+        XPMaxValue = Stats.XP;
+    }
+
     public bool TakeDamage(int dmg)
     {
         CurrentHP -= dmg;
@@ -54,19 +69,25 @@ public class Unit : MonoBehaviour
         }
     }
 
-    private void Update()
+    public void Update()
     {
-        UnitBattle = GameObject.Find("Jerry(Clone)");
-
-        ThisUnit = UnitBattle.GetComponent<Unit>();
-
         if (XPValue >= 30 && unitLevel == 1)
         {
             unitLevel = 2;
             GainStats();
         }
+        else if (XPValue >= 50 && unitLevel == 2)
+        {
+            unitLevel = 3;
+            GainStats();
+        }
+        else if (XPValue >= 100 && unitLevel == 3)
+        {
+            unitLevel = 4;
+            GainStats();
+        }
     }
-    
+
     public void GainStats()
     {
         if (unitLevel == 1)
@@ -75,65 +96,65 @@ public class Unit : MonoBehaviour
         }
         else if (unitLevel == 2)
         {
-            MaxHP += 50;
-            MaxVocalCords += 30;
-            damage += 13;
-            XPMaxValue = 50;
+            ExtraHP += 50;
+            ExtraVC += 30;
+            ExtraDMG += 13;
+            ExtraXP = 20;
         }
         else if (unitLevel == 3)
         {
             MaxHP += 30;
-            MaxVocalCords += 35;
-            damage += 5;
-            XPMaxValue = 100;
+            ExtraVC += 35;
+            ExtraDMG += 5;
+            ExtraXP = 70;
         }
         else if (unitLevel == 4)
         {
-            MaxHP += 80;
+            ExtraHP += 80;
             MaxVocalCords += 15;
-            damage += 9;
-            XPMaxValue = 130;
+            ExtraDMG += 9;
+            ExtraXP = 100;
         }
         else if (unitLevel == 5)
         {
-            MaxHP += 40;
-            MaxVocalCords += 25;
-            damage += 16;
-            XPMaxValue = 170;
+            ExtraHP += 40;
+            ExtraVC += 25;
+            ExtraDMG += 16;
+            ExtraXP = 140;
         }
         else if (unitLevel == 6)
         {
-            MaxHP += 120;
-            MaxVocalCords += 55;
-            damage *= 2;
-            XPMaxValue = 230;
+            ExtraHP += 120;
+            ExtraVC += 55;
+            ExtraDMG *= 2;
+            ExtraXP = 200;
         }
         else if (unitLevel == 7)
         {
-            MaxHP += 40;
-            MaxVocalCords += 20;
-            damage += 20;
-            XPMaxValue = 300;
+            ExtraHP += 40;
+            ExtraVC += 20;
+            ExtraDMG += 20;
+            ExtraXP = 270;
         }
         else if (unitLevel == 8)
         {
-            MaxHP += 50;
-            MaxVocalCords += 10;
-            damage += 1;
-            XPMaxValue = 370;
+            ExtraHP += 50;
+            ExtraVC += 10;
+            ExtraDMG += 1;
+            ExtraXP = 340;
         }
         else if (unitLevel == 9)
         {
-            MaxHP += 120;
-            MaxVocalCords += 40;
-            damage += 30;
-            XPMaxValue = 500;
+            ExtraHP += 120;
+            ExtraVC += 40;
+            ExtraDMG += 30;
+            ExtraXP = 470;
         }
         else if (unitLevel == 10)
         {
-            MaxHP += 150;
-            MaxVocalCords += 100;
-            damage += 60;
+            ExtraHP += 150;
+            ExtraVC += 100;
+            ExtraDMG += 60;
         }
     }
 }

@@ -14,8 +14,8 @@ public class BattleSystem : MonoBehaviour
     public Transform playerSpawn;
     public Transform enemySpawn;
 
-    public Unit playerUnit;
-    public Unit enemyUnit;
+    public PlayerUnit playerUnit;
+    public EnemyUnit enemyUnit;
 
     public BattleHUD playerHUD;
     public BattleHUD enemyHUD;
@@ -72,15 +72,15 @@ public class BattleSystem : MonoBehaviour
         GameObject EnemyGO;
 
         PlayerGO = Instantiate(playerPrefab, playerSpawn);
-        playerUnit = PlayerGO.GetComponent<Unit>();
+        playerUnit = PlayerGO.GetComponent<PlayerUnit>();
 
         EnemyGO = Instantiate(enemyPrefab, enemySpawn);
-        enemyUnit = EnemyGO.GetComponent<Unit>();
+        enemyUnit = EnemyGO.GetComponent<EnemyUnit>();
 
         dialogueText1.text = enemyUnit.unitName + " se acerca no sospechosamente";
 
-        playerHUD.SetHUD(playerUnit);
-        enemyHUD.SetHUD(enemyUnit);
+        playerHUD.SetPlayerHUD(playerUnit);
+        enemyHUD.SetEnemyHUD(enemyUnit);
 
         yield return new WaitForSeconds(2f);
 

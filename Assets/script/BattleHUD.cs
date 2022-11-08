@@ -10,7 +10,18 @@ public class BattleHUD : MonoBehaviour
     public Slider VocalCordsSlider;
 
 
-    public void SetHUD(Unit unit)
+    public void SetPlayerHUD(PlayerUnit unit)
+    {
+        nameText.text = unit.unitName;
+        lvlText.text = "Lvl" + unit.unitLevel;
+        HPslider.maxValue = unit.MaxHP;
+        HPslider.value = unit.CurrentHP;
+        VocalCordsSlider.maxValue = unit.MaxVocalCords;
+        VocalCordsSlider.value = unit.CurrentVocalCords;
+
+    }
+
+    public void SetEnemyHUD(EnemyUnit unit)
     {
         nameText.text = unit.unitName;
         lvlText.text = "Lvl" + unit.unitLevel;

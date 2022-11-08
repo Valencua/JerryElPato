@@ -4,8 +4,8 @@ using UnityEngine;
 
 public class Megafono : MonoBehaviour
 {
-    public Unit playerUnit;
-    public Unit enemyUnit;
+    public PlayerUnit playerUnit;
+    public EnemyUnit enemyUnit;
     public BattleSystem Battle;
     public GameObject enemyHUD;
     public BattleHUD enemyHUDscript;
@@ -14,14 +14,15 @@ public class Megafono : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        //var B = FindObjectOfType<BattleSystem>();
-        //if(B)
-        //    Battle = B;
+
     }
 
     // Update is called once per frame
     void Update()
     {
+        var B = FindObjectOfType<BattleSystem>();
+        if (B)
+            Battle = B;
         Visible = FindObjectOfType<IsVisible>();
         Battle = FindObjectOfType<BattleSystem>();
         enemyUnit = Battle.enemyUnit;

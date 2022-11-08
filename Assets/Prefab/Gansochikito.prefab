@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 5230823776318850744}
   - component: {fileID: 6667857393301534887}
   - component: {fileID: 3740975455698202497}
-  - component: {fileID: 114152063389589542}
+  - component: {fileID: 5817504214199641997}
   m_Layer: 0
   m_Name: Gansochikito
   m_TagString: Enemigo
@@ -145,7 +145,7 @@ Animator:
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorControllerStateOnDisable: 0
---- !u!114 &114152063389589542
+--- !u!114 &5817504214199641997
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -154,15 +154,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 6667857393301534893}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d622bcbe172ad9e4f98559390a7d4478, type: 3}
+  m_Script: {fileID: 11500000, guid: a547c6c2ff1f6864693d6b20316eb791, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  unitName: Gansochikito
-  unitLevel: 5
-  damage: 14
+  unitName: Gansitos
+  unitLevel: 2
+  damage: 7
   MaxHP: 120
   CurrentHP: 120
   MaxVocalCords: 0
   CurrentVocalCords: 0
   XPValue: 0
   XPMaxValue: 0
+  BalanceReference: {fileID: 0}
+  Jerry: {fileID: 0}

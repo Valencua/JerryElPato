@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3045082837756169608}
   - component: {fileID: 3045082837756169611}
   - component: {fileID: 6768179416317587572}
+  - component: {fileID: 114585132846330784}
   m_Layer: 0
   m_Name: Jerry
   m_TagString: Jerry
@@ -175,3 +176,29 @@ PolygonCollider2D:
       - {x: 6.93927, y: -7.208084}
       - {x: 5.456909, y: -2.6202087}
       - {x: 1.8754578, y: 3.8095093}
+--- !u!114 &114585132846330784
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3045082837756169716}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d622bcbe172ad9e4f98559390a7d4478, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unitName: Jerry
+  unitLevel: 1
+  CurrentLV: 0
+  damage: 10
+  ExtraDMG: 0
+  MaxHP: 100
+  CurrentHP: 100
+  ExtraHP: 0
+  MaxVocalCords: 100
+  CurrentVocalCords: 100
+  ExtraVC: 0
+  XPValue: 0
+  XPMaxValue: 0
+  ExtraXP: 0

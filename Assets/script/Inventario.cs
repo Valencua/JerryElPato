@@ -18,6 +18,7 @@ public class Inventario : MonoBehaviour
     public GameObject Mega;
     public ItemHolder hold;
     public Colliderinventario collision;
+    bool canInteract = false;
 
 
     public void Start()
@@ -80,7 +81,7 @@ public class Inventario : MonoBehaviour
 
     }
 
-    bool canInteract = false;
+   
 
 
     void Update()

@@ -21,7 +21,7 @@ public class MáquinaGarra : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Agarrar == true)
+        if (Agarrar)
         {
             if (Input.GetButtonDown("E"))
             {

@@ -11,8 +11,10 @@ public class Rangoniña : MonoBehaviour
     private bool activo;
     public bool botonActivado;
     public GameObject Jerry;
-    
-    
+    private bool movimiento = true;
+    public Niña niña;
+    public Niña2 niña2;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -33,19 +35,26 @@ public class Rangoniña : MonoBehaviour
             activo = true;
             
         }
+        if (movimiento == false)
+        {
+            Jerry.GetComponent<PlayerControler>().enabled = false;
+        }
+
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Jerry") && activo)
         {
             Debug.Log("activado");
-            
+            movimiento = false;
             cajadiálogo2.GetComponent<Niña2>().enabled = true;
-                cajadiálogo2.SetActive(true);
+            cajadiálogo2.SetActive(true);
+
             
         }
         if (collision.CompareTag("Jerry"))
         {
+            movimiento = false;
             diálogo.GetComponent<Niña>().enabled = true;
             Jerry.GetComponent<PlayerControler>().enabled = false;
             diálogo.SetActive(true);

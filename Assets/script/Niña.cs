@@ -14,9 +14,9 @@ public class Niña : MonoBehaviour
     public GameObject coll;
     public GameObject misión;
 
+
     void Start()
     {
-
         if (this.enabled)
         { 
             Debug.Log("Sinmovimiento");
@@ -82,7 +82,6 @@ public class Niña : MonoBehaviour
         }
         else
         {
-
             Destroy(coll);
             misión.SetActive(true);
             Destroy(textComponent);

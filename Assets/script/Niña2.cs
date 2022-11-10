@@ -86,7 +86,6 @@ public class Niña2 : MonoBehaviour
         }
         else
         {
-
             Destroy(coll);
             Destroy(misión);
             Destroy(misión);

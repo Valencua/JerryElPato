@@ -478708,6 +478708,8 @@ MonoBehaviour:
   boton: {fileID: 2142331821}
   botonActivado: 0
   Jerry: {fileID: 1588742333}
+  "ni\xF1a": {fileID: 929200233}
+  "ni\xF1a2": {fileID: 1118351494}
 --- !u!50 &1890255987
 Rigidbody2D:
   serializedVersion: 4
@@ -494453,12 +494455,12 @@ PrefabInstance:
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1757
+      value: -373
       objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 436
+      value: 765
       objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}

@@ -33,7 +33,6 @@ public class Diálogo : MonoBehaviour
                 caja.gameObject.SetActive(true);
                 cerrar = true;
                 player.enabled = false;
-                player.enabled = false;
             }
             if (Input.GetButtonDown("Fire1") && cerrar)
             {

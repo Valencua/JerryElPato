@@ -13,10 +13,8 @@ public class Niña2 : MonoBehaviour
     public GameObject miniaturaN;
     private int index;
     public GameObject coll;
-    public PlayerControler playermove;
     public GameObject misión;
     public Animator niña;
-
 
 
     void Start()
@@ -26,7 +24,6 @@ public class Niña2 : MonoBehaviour
             Debug.Log("Sinmovimiento");
 
             textComponent.text = string.Empty;
-            playermove.enabled = false;
             InicioDiálogo();
 
         }
@@ -89,9 +86,9 @@ public class Niña2 : MonoBehaviour
         }
         else
         {
+
             Destroy(coll);
             Destroy(misión);
-            playermove.enabled = true;
             Destroy(misión);
             Destroy(textComponent);
             Destroy(this.gameObject);

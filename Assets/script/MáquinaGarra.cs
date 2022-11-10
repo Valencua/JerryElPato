@@ -10,6 +10,8 @@ public class MáquinaGarra : MonoBehaviour
     private bool Agarrar;
     public GameObject cartel;
     public bool ejecutando;
+    public Botón boton;
+
 
     void Start()
     {
@@ -27,7 +29,6 @@ public class MáquinaGarra : MonoBehaviour
             {
                 cartel.SetActive(true);
                 texto.SetActive(false);
-                
             }
         }
     }

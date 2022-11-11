@@ -8,13 +8,16 @@ public class Colliderinventario : MonoBehaviour
     public Inventario inv;
     public bool inrange;
     public GameObject trigger;
-    public GameObject Mega;
+    public GameObject Item;
     public ItemHolder Hold;
+    public GameObject Megafono;
+
 
     private void Start()
     {
         Hold = FindObjectOfType<ItemHolder>();
         inv = FindObjectOfType<Inventario>();
+        Megafono = GameObject.Find("megafonocopy");
     }
     private void OnTriggerEnter2D(Collider2D coll)
     {
@@ -24,9 +27,21 @@ public class Colliderinventario : MonoBehaviour
         {
             inrange = true;
             trigger = coll.gameObject;
-            Mega = GameObject.Find("megafonocopy");
+            switch (trigger.name)
+            {
+                case "megafono":
+                    Item = GameObject.Find("megafonocopy");
+                    break;
+
+                case "mentita":
+                    Item = GameObject.Find("mentitacopy");
+                    break;
+            }
         }
     }
+
+        
+            
 
     private void Update()
     {

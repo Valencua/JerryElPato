@@ -16,8 +16,11 @@ public class BaseStats : MonoBehaviour
 
     public void Start()
     {
+        DontDestroyOnLoad(this.gameObject);
+
         Jerry = GameObject.Find("Jerry");
         Unit = Jerry.GetComponent<PlayerUnit>();
+
         PlayerPrefs.SetInt("BaseHP", 100);
         PlayerPrefs.SetInt("BaseVC", 100);
         PlayerPrefs.SetInt("BaseMaxXP", 30);

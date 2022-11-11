@@ -15,7 +15,10 @@ public class Inventario : MonoBehaviour
     public Image Slot2;
     public Image Slot3;
     public Image Slot4;
-    public GameObject Mega;
+    public GameObject Item1;
+    public GameObject Item2;
+    public GameObject Item3;
+    public GameObject Item4;
     public ItemHolder hold;
     public Colliderinventario collision;
     bool canInteract = false;
@@ -96,11 +99,11 @@ public class Inventario : MonoBehaviour
                 canInteract = false;
                 if (Slot1 == true)
                 {
-                    
-                    if (Mega == hold.Mega)
+
+                    if (Item1 == GameObject.Find("megafonocopy"))
                     {
                         Debug.Log("uso megafono");
-                        Megafono Megascript = Mega.GetComponent<Megafono>();
+                        Megafono Megascript = Item1.GetComponent<Megafono>();
                         StartCoroutine(Megascript.MegafonoBattle());
 
                     }
@@ -122,14 +125,18 @@ public class Inventario : MonoBehaviour
                 Bag[i].GetComponent<Image>().enabled = true;
                 Bag[i].GetComponent<Image>().sprite = item.GetComponent<SpriteRenderer>().sprite;
                 break;
-
             }
         }
     }
+
     public void InvCombate()
     {
         hold = FindObjectOfType<ItemHolder>();
-        Mega = hold.Mega;
+        Item1 = hold.Item1;
+        Item2 = hold.Item2;
+        Item3 = hold.Item3;
+        Item4 = hold.Item4;
+
         NavegarCombate();
     }
 }

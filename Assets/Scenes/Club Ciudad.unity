@@ -424347,6 +424347,7 @@ MonoBehaviour:
   miniaturaN: {fileID: 813387658}
   coll: {fileID: 506929505}
   "misi\xF3n": {fileID: 227521468}
+  "rangoni\xF1a": {fileID: 1890255986}
 --- !u!1001 &929723908
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -435365,6 +435366,7 @@ MonoBehaviour:
   coll: {fileID: 306490069}
   "misi\xF3n": {fileID: 227521468}
   "ni\xF1a": {fileID: 1890255988}
+  "rangoni\xF1a": {fileID: 1890255986}
 --- !u!1 &1118995024
 GameObject:
   m_ObjectHideFlags: 0
@@ -478708,8 +478710,11 @@ MonoBehaviour:
   boton: {fileID: 2142331821}
   botonActivado: 0
   Jerry: {fileID: 1588742333}
+  movimiento: 1
   "ni\xF1a": {fileID: 929200233}
   "ni\xF1a2": {fileID: 1118351494}
+  "di\xE1logo1": 1
+  "di\xE1logo2": 0
 --- !u!50 &1890255987
 Rigidbody2D:
   serializedVersion: 4

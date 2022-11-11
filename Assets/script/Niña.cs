@@ -13,6 +13,7 @@ public class Niña : MonoBehaviour
     private int index;
     public GameObject coll;
     public GameObject misión;
+    public Rangoniña rangoniña;
 
 
     void Start()
@@ -82,6 +83,8 @@ public class Niña : MonoBehaviour
         }
         else
         {
+            rangoniña.movimiento = true;
+            rangoniña.diálogo1 = false;
             Destroy(coll);
             misión.SetActive(true);
             Destroy(textComponent);

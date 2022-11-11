@@ -11,9 +11,11 @@ public class Rangoniña : MonoBehaviour
     private bool activo;
     public bool botonActivado;
     public GameObject Jerry;
-    private bool movimiento = true;
+    public bool movimiento = true;
     public Niña niña;
     public Niña2 niña2;
+    public bool diálogo1 = true;
+    public bool diálogo2 = false;
 
     // Start is called before the first frame update
     void Start()
@@ -35,9 +37,13 @@ public class Rangoniña : MonoBehaviour
             activo = true;
             
         }
-        if (movimiento == false)
+        if (movimiento == false && diálogo == true || diálogo2 == true)
         {
             Jerry.GetComponent<PlayerControler>().enabled = false;
+        }
+        else if (movimiento == true)
+        {
+            Jerry.GetComponent<PlayerControler>().enabled = true;
         }
 
     }
@@ -45,6 +51,7 @@ public class Rangoniña : MonoBehaviour
     {
         if (collision.CompareTag("Jerry") && activo)
         {
+            diálogo2 = true;
             Debug.Log("activado");
             movimiento = false;
             cajadiálogo2.GetComponent<Niña2>().enabled = true;

@@ -15,6 +15,7 @@ public class Niña2 : MonoBehaviour
     public GameObject coll;
     public GameObject misión;
     public Animator niña;
+    public Rangoniña rangoniña;
 
 
     void Start()
@@ -86,6 +87,9 @@ public class Niña2 : MonoBehaviour
         }
         else
         {
+            rangoniña.movimiento = true;
+            rangoniña.diálogo2 = true;
+            Destroy(rangoniña);
             Destroy(coll);
             Destroy(misión);
             Destroy(misión);

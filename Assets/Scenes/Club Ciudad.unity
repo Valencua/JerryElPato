@@ -12791,14 +12791,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b6da79b3b4b88c46807b91ae0631306, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playermove: {fileID: 1588742337}
-  bully: {fileID: 1475994492}
-  canvas: {fileID: 1451108308}
-  rango: {fileID: 1420411518}
-  collarriba: {fileID: 278978343}
-  collabajo: {fileID: 278978342}
-  collderecha: {fileID: 278978344}
-  "direcci\xF3n": 0
 --- !u!61 &278978342
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -399880,8 +399872,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 497508759}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -287.62, y: 47.5, z: 0}
-  m_LocalScale: {x: 0.57591224, y: 0.57591224, z: 0.57591224}
+  m_LocalPosition: {x: -286.7, y: 61.7, z: 0}
+  m_LocalScale: {x: 0.3240111, y: 0.3240111, z: 0.3240111}
   m_Children: []
   m_Father: {fileID: 732504068}
   m_RootOrder: 1
@@ -414324,7 +414316,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -53.6, y: -79.5}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &734214370
@@ -424347,7 +424339,6 @@ MonoBehaviour:
   miniaturaN: {fileID: 813387658}
   coll: {fileID: 506929505}
   "misi\xF3n": {fileID: 227521468}
-  "rangoni\xF1a": {fileID: 1890255986}
 --- !u!1001 &929723908
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -429823,8 +429814,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1022247724}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -298.01, y: 57.21, z: 0}
-  m_LocalScale: {x: 1.1673927, y: 1.1673927, z: 1.1673927}
+  m_LocalPosition: {x: -292.54, y: 67.16998, z: 0}
+  m_LocalScale: {x: 0.65678096, y: 0.65678096, z: 0.65678096}
   m_Children: []
   m_Father: {fileID: 732504068}
   m_RootOrder: 0
@@ -435366,7 +435357,6 @@ MonoBehaviour:
   coll: {fileID: 306490069}
   "misi\xF3n": {fileID: 227521468}
   "ni\xF1a": {fileID: 1890255988}
-  "rangoni\xF1a": {fileID: 1890255986}
 --- !u!1 &1118995024
 GameObject:
   m_ObjectHideFlags: 0
@@ -478710,11 +478700,6 @@ MonoBehaviour:
   boton: {fileID: 2142331821}
   botonActivado: 0
   Jerry: {fileID: 1588742333}
-  movimiento: 1
-  "ni\xF1a": {fileID: 929200233}
-  "ni\xF1a2": {fileID: 1118351494}
-  "di\xE1logo1": 1
-  "di\xE1logo2": 0
 --- !u!50 &1890255987
 Rigidbody2D:
   serializedVersion: 4

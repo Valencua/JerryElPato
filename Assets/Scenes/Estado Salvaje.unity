@@ -33783,8 +33783,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 11.799957, y: -21.00003}
-  m_SizeDelta: {x: 1044.3842, y: 478.8805}
+  m_AnchoredPosition: {x: 67.1, y: 60.7}
+  m_SizeDelta: {x: 1154.9288, y: 642.2943}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1239192273
 MonoBehaviour:
@@ -33938,6 +33938,7 @@ GameObject:
   - component: {fileID: 1266022247}
   - component: {fileID: 1266022246}
   - component: {fileID: 1266022249}
+  - component: {fileID: 1266022250}
   m_Layer: 0
   m_Name: EventSystem
   m_TagString: Untagged
@@ -34009,6 +34010,20 @@ MonoBehaviour:
   playercontroler: {fileID: 6642545494936851653, guid: e50128091aa5a4044a120b6eda949e7e,
     type: 3}
   invscript: {fileID: 0}
+--- !u!114 &1266022250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1266022245}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792cc196a67ca5e46960157f08b9f6aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playercontroler: {fileID: 3045082837756169719, guid: 7d8ba4ff15560554788f2b0a02b8954a,
+    type: 3}
 --- !u!1 &1337168089
 GameObject:
   m_ObjectHideFlags: 0
@@ -34684,6 +34699,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   escena: 0
+  cartel: {fileID: 0}
+  "m\xE1quina": {fileID: 0}
+  texto: {fileID: 0}
+  activando: 0
+  "ni\xF1a": {fileID: 0}
+  moneda: {fileID: 0}
+  monedacanje: {fileID: 0}
+  maquinadegarra: {fileID: 0}
+  cartel2: {fileID: 0}
+  textos: {fileID: 0}
+  oveja: {fileID: 0}
+  imagen: {fileID: 0}
 --- !u!114 &1487624206
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35967,6 +35994,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   escena: 5
+  cartel: {fileID: 0}
+  "m\xE1quina": {fileID: 0}
+  texto: {fileID: 0}
+  activando: 0
+  "ni\xF1a": {fileID: 0}
+  moneda: {fileID: 0}
+  monedacanje: {fileID: 0}
+  maquinadegarra: {fileID: 0}
+  cartel2: {fileID: 0}
+  textos: {fileID: 0}
+  oveja: {fileID: 0}
+  imagen: {fileID: 0}
 --- !u!114 &1606071758
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -58,14 +58,7 @@ public class PlayerControler : MonoBehaviour
             UpdateAnimation(heading);
 
         }
-        void OnTriggerEnter2D(Collider2D collision)
-        {
-            if (collision.CompareTag("Agua"))
-            {
-                thisAnim.Play("Chapoteando");
-            }
-
-        }
+       
         void UpdateAnimation(Vector3 dir)
         {
             if (dir.x == 0f && dir.y == 0f)
@@ -84,6 +77,14 @@ public class PlayerControler : MonoBehaviour
             thisAnim.SetFloat("DirX", dir.x);
             thisAnim.SetFloat("DirY", dir.y);
         }
+    }
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Agua"))
+        {
+            thisAnim.Play("Chapoteando");
+        }
+
     }
 }
     

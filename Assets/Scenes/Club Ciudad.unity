@@ -12791,6 +12791,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b6da79b3b4b88c46807b91ae0631306, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playermove: {fileID: 0}
+  bully: {fileID: 0}
+  canvas: {fileID: 0}
+  rango: {fileID: 0}
+  collarriba: {fileID: 0}
+  collabajo: {fileID: 0}
+  collderecha: {fileID: 0}
+  "direcci\xF3n": 0
 --- !u!61 &278978342
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -399872,8 +399880,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 497508759}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -286.7, y: 61.7, z: 0}
-  m_LocalScale: {x: 0.3240111, y: 0.3240111, z: 0.3240111}
+  m_LocalPosition: {x: -277.51, y: 64.26, z: 0}
+  m_LocalScale: {x: 0.5463206, y: 0.5463206, z: 0.5463206}
   m_Children: []
   m_Father: {fileID: 732504068}
   m_RootOrder: 1
@@ -414316,8 +414324,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -53.6, y: -79.5}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: -51.8, y: -44.4}
+  m_SizeDelta: {x: 663.8562, y: 303.66724}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &734214370
 GameObject:
@@ -424339,6 +424347,7 @@ MonoBehaviour:
   miniaturaN: {fileID: 813387658}
   coll: {fileID: 506929505}
   "misi\xF3n": {fileID: 227521468}
+  "rangoni\xF1a": {fileID: 1890255986}
 --- !u!1001 &929723908
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -429802,7 +429811,7 @@ GameObject:
   m_Layer: 0
   m_Name: Brillo
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -429814,8 +429823,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1022247724}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -292.54, y: 67.16998, z: 0}
-  m_LocalScale: {x: 0.65678096, y: 0.65678096, z: 0.65678096}
+  m_LocalPosition: {x: -287.36, y: 73.48, z: 0}
+  m_LocalScale: {x: 1.1074096, y: 1.1074096, z: 1.1074096}
   m_Children: []
   m_Father: {fileID: 732504068}
   m_RootOrder: 0
@@ -435357,6 +435366,7 @@ MonoBehaviour:
   coll: {fileID: 306490069}
   "misi\xF3n": {fileID: 227521468}
   "ni\xF1a": {fileID: 1890255988}
+  "rangoni\xF1a": {fileID: 1890255986}
 --- !u!1 &1118995024
 GameObject:
   m_ObjectHideFlags: 0
@@ -462484,8 +462494,9 @@ MonoBehaviour:
   inv: {fileID: 0}
   inrange: 0
   trigger: {fileID: 0}
-  Mega: {fileID: 0}
+  Item: {fileID: 0}
   Hold: {fileID: 0}
+  Megafono: {fileID: 0}
 --- !u!114 &1588742335
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -478700,6 +478711,11 @@ MonoBehaviour:
   boton: {fileID: 2142331821}
   botonActivado: 0
   Jerry: {fileID: 1588742333}
+  movimiento: 1
+  "ni\xF1a": {fileID: 929200233}
+  "ni\xF1a2": {fileID: 1118351494}
+  "di\xE1logo1": 1
+  "di\xE1logo2": 0
 --- !u!50 &1890255987
 Rigidbody2D:
   serializedVersion: 4
@@ -494445,12 +494461,12 @@ PrefabInstance:
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: -373
+      value: 80
       objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 765
+      value: 612
       objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}

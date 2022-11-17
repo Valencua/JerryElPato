@@ -114,7 +114,8 @@ public class Bully : MonoBehaviour
     }
     void InicioDiálogo()
     {
-        index = 0;
+        Debug.Log("#funcionamiento")
+;        index = 0;
         StartCoroutine(Line());
 
     }

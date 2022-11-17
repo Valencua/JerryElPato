@@ -41,11 +41,13 @@ public class Coipo : MonoBehaviour
                     }
                     else if (collabajo.CompareTag("Jerry"))
                     {
+                Debug.Log("Abajo");
                         dirección = 2;
                     }
                     else if (collderecha.CompareTag("Jerry"))
                     {
-                        dirección = 1;
+                Debug.Log("Derecha");
+                dirección = 1;
                     }
             bully.enabled = true;
             canvas.SetActive(true);

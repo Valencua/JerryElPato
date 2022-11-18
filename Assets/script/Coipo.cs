@@ -10,9 +10,6 @@ public class Coipo : MonoBehaviour
     private bool movimiento = true;
     public CircleCollider2D rango;
     public Collider2D collarriba;
-    public Collider2D collabajo;
-    public Collider2D collderecha;
-    public int dirección;
     // Start is called before the first frame update
     void Start()
     {
@@ -33,25 +30,8 @@ public class Coipo : MonoBehaviour
         if (collision.CompareTag("Jerry"))
         {
             movimiento = false;
-            Debug.Log("Dentro");
-                    if (collarriba.CompareTag("Jerry"))
-                    {
-                        Debug.Log("Arriba");
-                        dirección = 0;
-                    }
-                    else if (collabajo.CompareTag("Jerry"))
-                    {
-                        dirección = 2;
-                    }
-                    else if (collderecha.CompareTag("Jerry"))
-                    {
-                        dirección = 1;
-                    }
             bully.enabled = true;
             canvas.SetActive(true);
-        }
-            
-            
-
-        }
+        }        
     }
+}

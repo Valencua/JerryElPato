@@ -1,6 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.SceneManagement;
 using TMPro;
 using UnityEngine.UI;
@@ -19,6 +20,7 @@ public class Botón : MonoBehaviour
     public GameObject textos;
     public Sprite oveja;
     public Image imagen;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -28,10 +30,10 @@ public class Botón : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
     }
     public void Play()
     {
+        
         SceneManager.LoadScene(escena);
     }
     public void Quit()

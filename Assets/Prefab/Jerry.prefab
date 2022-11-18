@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 3045082837756169611}
   - component: {fileID: 6768179416317587572}
   - component: {fileID: 114585132846330784}
+  - component: {fileID: 60445212102523218}
   m_Layer: 0
   m_Name: Jerry
   m_TagString: Jerry
@@ -91,7 +92,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3045082837756169716}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 36139d6c1cb78bd4f89db3c52de11ec4, type: 3}
   m_Name: 
@@ -150,7 +151,7 @@ PolygonCollider2D:
   m_Enabled: 1
   m_Density: 1
   m_Material: {fileID: 0}
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
@@ -202,3 +203,39 @@ MonoBehaviour:
   XPValue: 0
   XPMaxValue: 0
   ExtraXP: 0
+--- !u!60 &60445212102523218
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3045082837756169716}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 62, y: 64}
+    newSize: {x: 0.62, y: 0.64}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: -5.4542236, y: 4.4542084}
+      - {x: -8.611084, y: 1.1519165}
+      - {x: -11.848999, y: -10.511353}
+      - {x: -11.052704, y: -14.056381}
+      - {x: -7.261383, y: -17.089233}
+      - {x: 4.0386047, y: -17.175781}
+      - {x: 5.652008, y: -16.644684}
+      - {x: 7.5254517, y: -11.193787}
+      - {x: 6.93927, y: -7.208084}
+      - {x: 5.456909, y: -2.6202087}
+      - {x: 1.8754578, y: 3.8095093}

@@ -70,6 +70,9 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator SetupBattle()
     {
+        playerPrefab = GameObject.Find("Jerry");
+        enemyPrefab = GameObject.FindGameObjectWithTag("Enemigo");
+
         GameObject PlayerGO;
         GameObject EnemyGO;
 

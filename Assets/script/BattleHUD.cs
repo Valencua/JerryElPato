@@ -16,8 +16,8 @@ public class BattleHUD : MonoBehaviour
         lvlText.text = "Lvl" + unit.unitLevel;
         HPslider.maxValue = unit.MaxHP;
         HPslider.value = unit.CurrentHP;
-        VocalCordsSlider.maxValue = unit.MaxVocalCords;
-        VocalCordsSlider.value = unit.CurrentVocalCords;
+        VocalCordsSlider.maxValue = unit.MaxVC;
+        VocalCordsSlider.value = unit.CurrentVC;
 
     }
 

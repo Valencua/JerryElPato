@@ -37,7 +37,7 @@ public class Megafono : MonoBehaviour
         Visible.inv.gameObject.SetActive(false);
         Visible.Visible = false;
         Battle.panel1.SetActive(true);
-        bool IsDead = enemyUnit.TakeDamage(playerUnit.damage * 4);
+        bool IsDead = enemyUnit.TakeDamage(playerUnit.DMG * 4);
         enemyHUDscript.SetHP(enemyUnit.CurrentHP);
         Battle.dialogueText1.text = playerUnit.unitName + " uso el megafono";
         Debug.Log(playerUnit.unitName + " uso el megafono");

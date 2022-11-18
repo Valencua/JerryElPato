@@ -49,6 +49,8 @@ public class Enemies : MonoBehaviour
             }
             else
             {
+                DontDestroyOnLoad(GameObject.Find("Jerry"));
+                DontDestroyOnLoad(gameObject);
                 SceneManager.LoadScene(escena);
             }
         }

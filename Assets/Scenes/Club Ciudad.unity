@@ -8443,12 +8443,12 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 169152437}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 431.2882, y: 1000.5362, z: 1}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 124.36256, y: 991.5333, z: 1.2158054}
+  m_LocalScale: {x: 1.2158054, y: 1.2158054, z: 1.2158054}
   m_Children: []
-  m_Father: {fileID: 0}
-  m_RootOrder: 26
+  m_Father: {fileID: 702367835}
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &175133716
 GameObject:
@@ -411285,6 +411285,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 61d1f6fed6b7b2b44b94617ec2ae168d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!224 &702367835 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 8081766529784814801, guid: 815634b65b1c71140917ec34f465deb3,
+    type: 3}
+  m_PrefabInstance: {fileID: 702367829}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &702857958
 GameObject:
   m_ObjectHideFlags: 0
@@ -463669,32 +463675,6 @@ MonoBehaviour:
   Item: {fileID: 0}
   Hold: {fileID: 0}
   Megafono: {fileID: 0}
---- !u!114 &1588742335
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1588742333}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d622bcbe172ad9e4f98559390a7d4478, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  unitName: Jerry
-  unitLevel: 1
-  CurrentLV: 0
-  damage: 10
-  ExtraDMG: 0
-  MaxHP: 100
-  CurrentHP: 100
-  ExtraHP: 0
-  MaxVocalCords: 100
-  CurrentVocalCords: 100
-  ExtraVC: 0
-  XPValue: 0
-  XPMaxValue: 0
-  ExtraXP: 0
 --- !u!95 &1588742336 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 3045082837756169608, guid: 7d8ba4ff15560554788f2b0a02b8954a,
@@ -477111,7 +477091,7 @@ Transform:
   - {fileID: 985775627}
   - {fileID: 1199183083}
   m_Father: {fileID: 0}
-  m_RootOrder: 28
+  m_RootOrder: 27
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1816953324
 GameObject:
@@ -477330,7 +477310,7 @@ Transform:
   m_LocalScale: {x: 0.08938074, y: 0.08938074, z: 0.08938074}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 27
+  m_RootOrder: 26
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1822661043
 PrefabInstance:

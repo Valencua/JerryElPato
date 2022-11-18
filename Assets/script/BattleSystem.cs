@@ -37,6 +37,8 @@ public class BattleSystem : MonoBehaviour
     public int escenaCiudad;
     public int EscenaLoss;
 
+    BaseStats Base;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -95,11 +97,11 @@ public class BattleSystem : MonoBehaviour
             dialogueText1.text = "Ganaste la batalla";
             if (GameManager.destruir[0] == true)
             {
-                playerUnit.XPValue += 30;
+                Base.AddXP(30);
             }
             else
             {
-                playerUnit.XPValue += enemyUnit.XPValue;
+                Base.AddXP(enemyUnit.XPValue);
             }
         }
         else if (state == BattleState.LOST)
@@ -116,12 +118,11 @@ public class BattleSystem : MonoBehaviour
 
         if (state == BattleState.WON)
         {
-            
+
             if (CanvasInv == true)
             {
                 DontDestroyOnLoad(CanvasInv);
             }
-            DontDestroyOnLoad(playerSpawn);
             GameObject.Find("Gansochikito");
             if (GameObject.Find("Gansochikito") == true)
             {
@@ -140,7 +141,6 @@ public class BattleSystem : MonoBehaviour
             {
                 DontDestroyOnLoad(CanvasInv);
             }
-            DontDestroyOnLoad(playerUnit);
             SceneManager.LoadScene(escenaCiudad);
         }
     }
@@ -171,10 +171,10 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerHeal()
     {
-        playerUnit.Heal(playerUnit.damage + playerUnit.unitLevel);
-        enemyUnit.TakeDamage(playerUnit.MaxVocalCords / 20);
+        playerUnit.Heal(playerUnit.DMG + playerUnit.unitLevel);
+        enemyUnit.TakeDamage(playerUnit.MaxVC / 20);
 
-        playerHUD.SetVC(playerUnit.CurrentVocalCords);
+        playerHUD.SetVC(playerUnit.CurrentVC);
         enemyHUD.SetHP(enemyUnit.CurrentHP);
 
         if (enemyUnit.CurrentHP <= 0)
@@ -195,15 +195,15 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerAttack1()
     {
-        if (playerUnit.CurrentVocalCords >= 10)
+        if (playerUnit.CurrentVC >= 10)
         {
             panel1.SetActive(true);
             panel3.SetActive(false);
-            bool isDead = enemyUnit.TakeDamage(playerUnit.damage);
+            bool isDead = enemyUnit.TakeDamage(playerUnit.DMG);
 
             enemyHUD.SetHP(enemyUnit.CurrentHP);
             playerUnit.VocalCords(10);
-            playerHUD.SetVC(playerUnit.CurrentVocalCords);
+            playerHUD.SetVC(playerUnit.CurrentVC);
 
             dialogueText1.text = "El ataque fue exitoso";
 
@@ -243,15 +243,15 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerAttack2()
     {
-        if (playerUnit.CurrentVocalCords >= 7)
+        if (playerUnit.CurrentVC >= 7)
         {
             panel1.SetActive(true);
             panel3.SetActive(false);
-            bool isDead = enemyUnit.TakeDamage(playerUnit.damage - 9);
+            bool isDead = enemyUnit.TakeDamage(playerUnit.DMG - 9);
 
             enemyHUD.SetHP(enemyUnit.CurrentHP);
             playerUnit.VocalCords(7);
-            playerHUD.SetVC(playerUnit.CurrentVocalCords);
+            playerHUD.SetVC(playerUnit.CurrentVC);
 
             dialogueText1.text = "El ataque fue exitoso";
 
@@ -291,15 +291,15 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerAttack3()
     {
-        if (playerUnit.CurrentVocalCords >= 18)
+        if (playerUnit.CurrentVC >= 18)
         {
             panel1.SetActive(true);
             panel3.SetActive(false);
-            bool isDead = enemyUnit.TakeDamage(playerUnit.damage + 15);
+            bool isDead = enemyUnit.TakeDamage(playerUnit.DMG + 15);
 
             enemyHUD.SetHP(enemyUnit.CurrentHP);
             playerUnit.VocalCords(18);
-            playerHUD.SetVC(playerUnit.CurrentVocalCords);
+            playerHUD.SetVC(playerUnit.CurrentVC);
 
             dialogueText1.text = "El ataque fue exitoso";
 
@@ -339,15 +339,15 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerAttack4()
     {
-        if (playerUnit.CurrentVocalCords >= 25)
+        if (playerUnit.CurrentVC >= 25)
         {
             panel1.SetActive(true);
             panel3.SetActive(false);
-            bool isDead = enemyUnit.TakeDamage(playerUnit.damage + 30);
+            bool isDead = enemyUnit.TakeDamage(playerUnit.DMG + 30);
 
             enemyHUD.SetHP(enemyUnit.CurrentHP);
             playerUnit.VocalCords(25);
-            playerHUD.SetVC(playerUnit.CurrentVocalCords);
+            playerHUD.SetVC(playerUnit.CurrentVC);
 
             dialogueText1.text = "El ataque fue exitoso";
 

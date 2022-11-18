@@ -22,11 +22,24 @@ public class Inventario : MonoBehaviour
     public ItemHolder hold;
     public Colliderinventario collision;
     bool canInteract = false;
+    public static Inventario instance;
 
 
     public void Start()
     {
         //Battle = FindObjectOfType<BattleSystem>(); 
+    }
+    private void Awake()
+    {
+        DontDestroyOnLoad(gameObject);
+        if (instance == null)
+        {
+            instance = this;
+        }
+        else
+        {
+            Destroy(instance.gameObject);
+        }
     }
 
     public void Navegar()

@@ -49,12 +49,6 @@ public class Enemies : MonoBehaviour
             }
             else
             {
-                DontDestroyOnLoad(inv);
-                if (Hold.Item1 == true)
-                {
-                    DontDestroyOnLoad(Hold.Item1);
-                }
-                
                 SceneManager.LoadScene(escena);
             }
         }

@@ -38,7 +38,7 @@ public class ItemHolder : MonoBehaviour
         }
         else if (Item4 == false && Item3 == true)
         {
-            Item4 == collision.Item;
+            Item4 = collision.Item;
         }
     }
 }

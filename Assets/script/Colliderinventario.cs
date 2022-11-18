@@ -19,6 +19,7 @@ public class Colliderinventario : MonoBehaviour
         inv = FindObjectOfType<Inventario>();
         Megafono = GameObject.Find("megafonocopy");
     }
+
     private void OnTriggerEnter2D(Collider2D coll)
     {
         Debug.Log(coll);

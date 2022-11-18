@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 86455f2858b63e9469e4b3173ddb61d5
+guid: 0c4797e0cdfc859448ce4d31caa178ff
 TextureImporter:
   fileIDToRecycleName:
     21300000: Boton desconcentracion_0
@@ -46,7 +46,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -77,10 +77,10 @@ TextureImporter:
       name: Boton desconcentracion_0
       rect:
         serializedVersion: 2
-        x: 69
-        y: 41
-        width: 118
-        height: 46
+        x: 19
+        y: 7
+        width: 80
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -88,7 +88,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 74f41f237a48ab74f80d9ee7ab5badf9
+      spriteID: 958e8785c508e8145a4b03d5b7acd52a
       vertices: []
       indices: 
       edges: []
@@ -96,7 +96,7 @@ TextureImporter:
     outline: []
     physicsShape: []
     bones: []
-    spriteID: 9a029c1029274ff4786163388cf882d1
+    spriteID: 6acf9a4d8c97d5243b820888c9d6d269
     vertices: []
     indices: 
     edges: []

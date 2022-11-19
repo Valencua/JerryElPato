@@ -31,6 +31,7 @@ public class Huevo : MonoBehaviour
             }
             else
             {
+                
                 Instantiate(jerry, this.transform.position, Quaternion.identity);
                 huevito.gravityScale = 7;
                 Destroy(click);

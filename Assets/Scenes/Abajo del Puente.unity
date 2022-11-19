@@ -586,8 +586,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pausa: {fileID: 324766156}
+  SeVe: 0
   playercontroler: {fileID: 621015317}
   invscript: {fileID: 0}
+  clickeando: 0
+  "men\xFA": 0
 --- !u!1 &223207959
 GameObject:
   m_ObjectHideFlags: 0
@@ -1028,6 +1031,7 @@ MonoBehaviour:
   textos: {fileID: 0}
   oveja: {fileID: 0}
   imagen: {fileID: 0}
+  pausa: {fileID: 0}
 --- !u!114 &473836467
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8800,7 +8804,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1557464770
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9066,6 +9070,7 @@ MonoBehaviour:
   textos: {fileID: 0}
   oveja: {fileID: 0}
   imagen: {fileID: 0}
+  pausa: {fileID: 0}
 --- !u!114 &1699698278
 MonoBehaviour:
   m_ObjectHideFlags: 0

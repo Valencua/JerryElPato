@@ -20,6 +20,7 @@ public class Botón : MonoBehaviour
     public GameObject textos;
     public Sprite oveja;
     public Image imagen;
+    public Pause pausa;
 
     // Start is called before the first frame update
     void Start()
@@ -30,6 +31,16 @@ public class Botón : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+    }
+    public void Flechita ()
+    {
+        pausa.clickeando = false;
+        pausa.SeVe = !pausa.SeVe;
+        
+    }
+    public void Ajustes ()
+    {
+        pausa.clickeando = true;
     }
     public void Play()
     {

@@ -5,9 +5,11 @@ using UnityEngine;
 public class Pause : MonoBehaviour
 {
     public GameObject pausa;
-    private bool SeVe;
+    public bool SeVe;
     public PlayerControler playercontroler;
     public GameObject invscript;
+    public bool clickeando;
+    public bool menú = false;
     // Start is called before the first frame update
     void Start()
     {
@@ -16,25 +18,35 @@ public class Pause : MonoBehaviour
     }
 
     // Update is called once per frame
+   
     void Update()
     {
-        if (Input.GetButtonDown("Cancel"))
+        if (clickeando == true  && menú == true)
+        {
+            SeVe = true;
+        }
+        else
+        {
+            SeVe = false;
+        }
+        if (Input.GetButtonDown("Cancel") && menú == false)
         {
             SeVe = !SeVe;
-            if (SeVe == true)
-            {
-                
-                pausa.SetActive(true);
-                playercontroler.enabled = false;
-                invscript.SetActive(false);
-            }
-            else
-            {
-                
-                pausa.SetActive(false);
-                playercontroler.enabled = true;
-                invscript.SetActive(true);
-            }
+            
+        }
+        if (SeVe == true)
+        {
+
+            pausa.SetActive(true);
+            playercontroler.enabled = false;
+            invscript.SetActive(false);
+        }
+        else
+        {
+
+            pausa.SetActive(false);
+            playercontroler.enabled = true;
+            invscript.SetActive(true);
         }
     }
 }

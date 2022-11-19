@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 6667857393301534888}
   - component: {fileID: 6667857393301534889}
   - component: {fileID: 5230823776318850744}
+  - component: {fileID: 1917266016360418421}
   - component: {fileID: 6667857393301534887}
   - component: {fileID: 3740975455698202497}
   - component: {fileID: 5817504214199641997}
@@ -105,6 +106,39 @@ MonoBehaviour:
   caminando: 0
   inv: {fileID: 0}
   Hold: {fileID: 0}
+--- !u!114 &1917266016360418421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6667857393301534893}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85a806e6e07239d488f68789ad0bc850, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playermove: {fileID: 0}
+  gansos: {fileID: 0}
+  textComponent: {fileID: 0}
+  lines:
+  - "Jefe jefe, \xA1mire! un nuevo extranjero"
+  - "S\xED s\xED, ya lo v\xED, ahora c\xE1llate"
+  - "\xA1Como usted diga jefe!"
+  - "Ahora s\xED, preparate para pelear contra-"
+  - "Ah, ni hab\xEDa notado la presencia de aquel pato, \xBFes un nuevo integrante?"
+  - '...'
+  - "Estoy equivocado, \xBFverdad?"
+  - "Como sea. \xA1A pelear!"
+  textSpeed: 0.1
+  miniaturaJ: {fileID: 0}
+  miniaturaGl: {fileID: 0}
+  miniaturaGc: {fileID: 0}
+  miniaturaGb: {fileID: 0}
+  arbustos: {fileID: 0}
+  enemies: {fileID: 0}
+  canvas: {fileID: 0}
+  jerry: {fileID: 0}
 --- !u!50 &6667857393301534887
 Rigidbody2D:
   serializedVersion: 4

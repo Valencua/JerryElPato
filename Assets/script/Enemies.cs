@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
+
 public class Enemies : MonoBehaviour
 
 {
@@ -42,13 +43,14 @@ public class Enemies : MonoBehaviour
 
             if (target && distanceBtwPlayer > maxDistance)
             {
-
+                Debug.Log("Aún no");
                 movement = transform.position = Vector2.MoveTowards(transform.position, target.position, Time.deltaTime * speed);
 
 
             }
             else
             {
+                Debug.Log("Ya");
                 DontDestroyOnLoad(GameObject.Find("Jerry"));
                 DontDestroyOnLoad(gameObject);
                 SceneManager.LoadScene(escena);

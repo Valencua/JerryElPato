@@ -21,7 +21,6 @@ public class Bully : MonoBehaviour
     public Sprite mirandoderecha;
     public Enemies enemies;
     public CircleCollider2D rango;
-    public Coipo coipo;
     public BoxCollider2D patas;
     public GameObject arbustos;
     public collderecha collderecha;
@@ -85,17 +84,17 @@ public class Bully : MonoBehaviour
         {
             miniaturaJ.SetActive(false);
             miniaturaGb.SetActive(true);
-            if (collarriba.dirección == 0)
+            if (collarriba.dirección)
             {
                 Debug.Log("arriba");
                 spriteRenderer.sprite = mirandoarriba;
             }
-            else if (collabajo.dirección == 2)
+            else if (collabajo.dirección)
             {
                 Debug.Log("abajo");
                 spriteRenderer.sprite = mirandoabajo;   
             }
-            else if (collderecha.dirección == 1)
+            else if (collderecha.dirección)
             {
                 Debug.Log("derecha");
                 spriteRenderer.sprite = mirandoderecha;
@@ -119,7 +118,7 @@ public class Bully : MonoBehaviour
         {
             miniaturaGc.SetActive(false);
             miniaturaGl.SetActive(true);
-            textSpeed = 1;
+            textSpeed = 0.3f;
         }
         
     }

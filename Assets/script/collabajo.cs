@@ -4,23 +4,36 @@ using UnityEngine;
 
 public class collabajo : MonoBehaviour
 {
-    public int dirección;
+    public bool dirección;
+    public PlayerControler playermove;
+    public Bully bully;
+    public GameObject canvas;
+    private bool movimiento = true;
+    public CircleCollider2D rango;
     // Start is called before the first frame update
     void Start()
     {
-        
+        bully.enabled = false;
+        rango.enabled = false;
+        dirección = false;
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        if (movimiento == false)
+        {
+            playermove.enabled = false;
+        }
     }
-    private void OnTriggerEnter2D(Collider2D collision)
+    private void OnTriggerStay2D(Collider2D collision)
     {
         if (collision.CompareTag("Jerry"))
         {
-            dirección = 2;
+            movimiento = false;
+            bully.enabled = true;
+            canvas.SetActive(true);
+            dirección = true;
         }
     }
 }

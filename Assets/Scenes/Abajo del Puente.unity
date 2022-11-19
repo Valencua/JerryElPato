@@ -1405,8 +1405,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: 5}
-  m_SizeDelta: {x: 1097.9468, y: 242.32895}
+  m_AnchoredPosition: {x: 6.7105, y: -58.082}
+  m_SizeDelta: {x: 693.7793, y: 116.16446}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &606626138
 MonoBehaviour:
@@ -2672,6 +2672,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Jerry
+      objectReference: {fileID: 0}
+    - target: {fileID: 3045082837756169719, guid: 7d8ba4ff15560554788f2b0a02b8954a,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7d8ba4ff15560554788f2b0a02b8954a, type: 3}
@@ -9613,7 +9618,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -6.899994, y: 3.5}
+  m_AnchoredPosition: {x: 24.8, y: -46.6}
   m_SizeDelta: {x: 414.62463, y: -12.687477}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1953314242
@@ -9634,7 +9639,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '-'
+  m_text: asd
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1612450e80467d84186c9a90385f44a1, type: 2}
   m_sharedMaterial: {fileID: 21572838960595740, guid: 1612450e80467d84186c9a90385f44a1,
@@ -9701,10 +9706,10 @@ MonoBehaviour:
   m_firstVisibleCharacter: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -28.526423, w: -3.2610497}
+  m_margin: {x: 0, y: 0, z: 34.187973, w: -3.2610497}
   m_textInfo:
     textComponent: {fileID: 1953314242}
-    characterCount: 1
+    characterCount: 3
     spriteCount: 0
     spaceCount: 0
     wordCount: 1

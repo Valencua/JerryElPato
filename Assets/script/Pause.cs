@@ -29,7 +29,7 @@ public class Pause : MonoBehaviour
         {
             SeVe = false;
         }
-        if (Input.GetButtonDown("Cancel") && menú == false)
+        if (Input.GetButton("Cancel") && menú == false)
         {
             SeVe = !SeVe;
             

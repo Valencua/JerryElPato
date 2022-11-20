@@ -10,8 +10,9 @@ public class PlayerControler : MonoBehaviour
     public bool tambaleandose;
     public bool cayendoAlAgua;
     public bool estaEnElAgua;
-    
-    
+    public AudioClip audio;
+    public AudioSource source;
+
 
     Animator thisAnim;
     float LastX, LastY;
@@ -82,6 +83,7 @@ public class PlayerControler : MonoBehaviour
     {
         if (collision.CompareTag("Agua"))
         {
+            source.PlayOneShot(audio);
             thisAnim.Play("Chapoteando");
         }
 

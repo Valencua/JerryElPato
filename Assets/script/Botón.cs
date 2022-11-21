@@ -21,7 +21,8 @@ public class Botón : MonoBehaviour
     public Sprite oveja;
     public Image imagen;
     public Pause pausa;
-
+    private bool info = false;
+    private bool ajustes = false;
     // Start is called before the first frame update
     void Start()
     {
@@ -34,12 +35,23 @@ public class Botón : MonoBehaviour
     }
     public void Flechita ()
     {
-        pausa.clickeando = false;
-        pausa.SeVe = !pausa.SeVe;
+
+            pausa.clickeando = false;
+            pausa.SeVe = false;
+            ajustes = false;
+            pausa.SeVe2 = false;
+            pausa.clickeando2 = false;
+            info = false;
         
+    }
+    public void Info ()
+    {
+        info = true;
+        pausa.clickeando2 = true;
     }
     public void Ajustes ()
     {
+        ajustes = true;
         pausa.clickeando = true;
     }
     public void Play()

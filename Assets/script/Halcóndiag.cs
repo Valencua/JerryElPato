@@ -60,7 +60,7 @@ public class Halcóndiag : MonoBehaviour
             miniaturaH.SetActive(true);
             //¡Menos charla y más acción!
             //Tendrás que pasar por encima de mi antes de poder salir
-
+            //combate
         }
         
     }

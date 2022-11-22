@@ -402765,10 +402765,10 @@ RectTransform:
   m_Father: {fileID: 32059380}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -65, y: -182}
-  m_SizeDelta: {x: -466.93677, y: -449.25162}
+  m_AnchorMin: {x: 0.19938992, y: 0.15728302}
+  m_AnchorMax: {x: 0.772, y: 0.28457236}
+  m_AnchoredPosition: {x: -49, y: 1.7700195}
+  m_SizeDelta: {x: 7.0632324, y: 19.29541}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &442773607
 MonoBehaviour:
@@ -402817,8 +402817,8 @@ MonoBehaviour:
   m_outlineColor:
     serializedVersion: 2
     rgba: 4278190080
-  m_fontSize: 40
-  m_fontSizeBase: 40
+  m_fontSize: 34
+  m_fontSizeBase: 34
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -402855,7 +402855,7 @@ MonoBehaviour:
   m_firstVisibleCharacter: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -6.128869, y: 0, z: -125.892525, w: 6.2381015}
+  m_margin: {x: -6.128869, y: -8.096371, z: -125.892525, w: 6.160697}
   m_textInfo:
     textComponent: {fileID: 442773607}
     characterCount: 0
@@ -809678,7 +809678,7 @@ MonoBehaviour:
   m_firstVisibleCharacter: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -222.75511, y: 18.63013, z: 120.56013, w: 5.184198}
+  m_margin: {x: -222.75511, y: 70.017265, z: 120.56013, w: -0.08628036}
   m_textInfo:
     textComponent: {fileID: 1013794510}
     characterCount: 0
@@ -809719,10 +809719,10 @@ RectTransform:
   m_Father: {fileID: 1475994488}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 122, y: -171}
-  m_SizeDelta: {x: -466.93677, y: -449.25162}
+  m_AnchorMin: {x: 0.20961012, y: 0.09914465}
+  m_AnchorMax: {x: 0.7533899, y: 0.27214468}
+  m_AnchoredPosition: {x: 142.5, y: 29}
+  m_SizeDelta: {x: 38.063232, y: 76.74838}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1013794512
 CanvasRenderer:
@@ -838984,7 +838984,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1475994488
 RectTransform:
   m_ObjectHideFlags: 0
@@ -853112,7 +853112,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1722708601}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 058cba836c1846c3aa1c5fd2e28aea77, type: 3}
   m_Name: 

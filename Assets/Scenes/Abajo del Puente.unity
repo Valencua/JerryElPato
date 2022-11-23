@@ -594,6 +594,7 @@ MonoBehaviour:
   clickeando2: 0
   SeVe2: 0
   infoint: {fileID: 463940379}
+  halcon: {fileID: 463940381}
 --- !u!1 &223207959
 GameObject:
   m_ObjectHideFlags: 0
@@ -1106,6 +1107,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 463940380}
+  - component: {fileID: 463940381}
   m_Layer: 0
   m_Name: nada
   m_TagString: Untagged
@@ -1127,6 +1129,24 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 18
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &463940381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 463940379}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 016bf90b7e7b6d64fb3dc92259d6a134, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player: {fileID: 0}
+  playermove: {fileID: 0}
+  "di\xE1logo": {fileID: 0}
+  halcon: {fileID: 0}
+  canvas: {fileID: 0}
+  dentro: 0
 --- !u!1 &473836464
 GameObject:
   m_ObjectHideFlags: 0
@@ -2741,6 +2761,11 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3045082837756169719, guid: 7d8ba4ff15560554788f2b0a02b8954a,
+        type: 3}
+      propertyPath: halcon
+      value: 
+      objectReference: {fileID: 463940381}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7d8ba4ff15560554788f2b0a02b8954a, type: 3}
 --- !u!1 &999686075

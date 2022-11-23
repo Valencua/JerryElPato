@@ -9,6 +9,7 @@ public class halcón : MonoBehaviour
     public Halcóndiag diálogo;
     public Animator halcon;
     public GameObject canvas;
+    public bool dentro;
     // Start is called before the first frame update
     void Start()
     {
@@ -25,7 +26,7 @@ public class halcón : MonoBehaviour
         if (collision.CompareTag("Jerry"))
         {
             canvas.SetActive(true);
-            playermove.enabled = false;
+            dentro = true;
             player.enabled = false;
             diálogo.enabled = true;
             halcon.SetTrigger("viendo");

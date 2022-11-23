@@ -918,22 +918,22 @@ PrefabInstance:
     - target: {fileID: 6333324770096288930, guid: 7527ede4b84a4ea41b4cb65058ddb67c,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0.5999985
+      value: 5.9682
       objectReference: {fileID: 0}
     - target: {fileID: 6333324770096288930, guid: 7527ede4b84a4ea41b4cb65058ddb67c,
         type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0.30000305
+      value: 2.6604
       objectReference: {fileID: 0}
     - target: {fileID: 6333324770096288930, guid: 7527ede4b84a4ea41b4cb65058ddb67c,
         type: 3}
       propertyPath: m_SizeDelta.x
-      value: -3
+      value: 11.936356
       objectReference: {fileID: 0}
     - target: {fileID: 6333324770096288930, guid: 7527ede4b84a4ea41b4cb65058ddb67c,
         type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: 5.320711
       objectReference: {fileID: 0}
     - target: {fileID: 6333324770096288930, guid: 7527ede4b84a4ea41b4cb65058ddb67c,
         type: 3}
@@ -943,17 +943,17 @@ PrefabInstance:
     - target: {fileID: 6333324770096288930, guid: 7527ede4b84a4ea41b4cb65058ddb67c,
         type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0.23750001
+      value: 0.1975
       objectReference: {fileID: 0}
     - target: {fileID: 6333324770096288930, guid: 7527ede4b84a4ea41b4cb65058ddb67c,
         type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0.6025001
+      value: 0.59749997
       objectReference: {fileID: 0}
     - target: {fileID: 6333324770096288930, guid: 7527ede4b84a4ea41b4cb65058ddb67c,
         type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0.28750002
+      value: 0.23217767
       objectReference: {fileID: 0}
     - target: {fileID: 6333324770096288930, guid: 7527ede4b84a4ea41b4cb65058ddb67c,
         type: 3}
@@ -1051,10 +1051,10 @@ RectTransform:
   m_Father: {fileID: 325913598}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.37625003, y: 0.1975}
-  m_AnchorMax: {x: 0.6237501, y: 0.8025}
-  m_AnchoredPosition: {x: 0.000015258789, y: 0}
-  m_SizeDelta: {x: -0.31118774, y: -0.32565308}
+  m_AnchorMin: {x: 0.37750003, y: 0.119223535}
+  m_AnchorMax: {x: 0.6475001, y: 0.79782236}
+  m_AnchoredPosition: {x: -0.42222595, y: 0}
+  m_SizeDelta: {x: 0.84439087, y: -0.000030517578}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &556750602
 MonoBehaviour:
@@ -1655,6 +1655,7 @@ MonoBehaviour:
   "di\xE1logo": {fileID: 408547087}
   halcon: {fileID: 317452630}
   canvas: {fileID: 408547086}
+  dentro: 0
 --- !u!1 &747514081
 GameObject:
   m_ObjectHideFlags: 0
@@ -2172,6 +2173,7 @@ MonoBehaviour:
   clickeando2: 0
   SeVe2: 0
   infoint: {fileID: 1898612769}
+  halcon: {fileID: 1898612771}
 --- !u!1 &833127055
 GameObject:
   m_ObjectHideFlags: 0
@@ -2802,7 +2804,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 67.100006, y: 60.699997}
+  m_AnchoredPosition: {x: 67.100006, y: 60.69995}
   m_SizeDelta: {x: 354.92883, y: 242.29431}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &988804051
@@ -7494,20 +7496,15 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 114585132846330784, guid: 7d8ba4ff15560554788f2b0a02b8954a,
-        type: 3}
-      propertyPath: CurrentHP
-      value: 100
-      objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 56.96
+      value: 33
       objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: -957.68
+      value: -971
       objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
@@ -7579,6 +7576,11 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3045082837756169719, guid: 7d8ba4ff15560554788f2b0a02b8954a,
+        type: 3}
+      propertyPath: halcon
+      value: 
+      objectReference: {fileID: 721801114}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7d8ba4ff15560554788f2b0a02b8954a, type: 3}
 --- !u!1 &1119861849
@@ -9521,6 +9523,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1898612770}
+  - component: {fileID: 1898612771}
   m_Layer: 0
   m_Name: nada
   m_TagString: Untagged
@@ -9542,6 +9545,24 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 16
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1898612771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1898612769}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 016bf90b7e7b6d64fb3dc92259d6a134, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player: {fileID: 0}
+  playermove: {fileID: 0}
+  "di\xE1logo": {fileID: 0}
+  halcon: {fileID: 0}
+  canvas: {fileID: 0}
+  dentro: 0
 --- !u!1 &2003052263
 GameObject:
   m_ObjectHideFlags: 0
@@ -9914,31 +9935,7 @@ PrefabInstance:
     - target: {fileID: 3013380708154577932, guid: 372ce5c17eaab8b478574190280eb9fa,
         type: 3}
       propertyPath: m_Name
-      value: Halcon prototipo
+      value: alcon prototipo
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 372ce5c17eaab8b478574190280eb9fa, type: 3}
---- !u!1 &3013380707851068768 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3013380708154577932, guid: 372ce5c17eaab8b478574190280eb9fa,
-    type: 3}
-  m_PrefabInstance: {fileID: 3013380707851068767}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &3013380707851068769
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3013380707851068768}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d622bcbe172ad9e4f98559390a7d4478, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  unitName: Halcon
-  DMG: 15
-  MaxHP: 200
-  CurrentHP: 200
-  MaxVC: 0
-  CurrentVC: 0

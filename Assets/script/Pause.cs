@@ -13,6 +13,7 @@ public class Pause : MonoBehaviour
     public bool clickeando2;
     public bool SeVe2;
     public GameObject infoint;
+    public halcón halcon;
     // Start is called before the first frame update
     void Start()
     {
@@ -67,7 +68,7 @@ public class Pause : MonoBehaviour
             Debug.Log("Nosedeberíaver");
             infoint.SetActive(false);
         }
-        if (SeVe == false)
+        if (SeVe == false && halcon.dentro == false)
         {
 
             pausa.SetActive(false);

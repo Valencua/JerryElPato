@@ -12,6 +12,7 @@ public class PlayerControler : MonoBehaviour
     public bool estaEnElAgua;
     public AudioClip audio;
     public AudioSource source;
+    public halcón halcon;
 
 
     Animator thisAnim;
@@ -26,7 +27,10 @@ public class PlayerControler : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
+        if (halcon.dentro)
+        {
+            this.gameObject.GetComponent<PlayerControler>().enabled = false;
+        }
         if (!tambaleandose)
         {
             Move();

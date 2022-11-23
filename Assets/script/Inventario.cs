@@ -120,9 +120,20 @@ public class Inventario : MonoBehaviour
                         StartCoroutine(Megascript.MegafonoBattle());
 
                     }
+                    else if (Item1 == GameObject.Find("Hojaconjarabecopy"))
+                    {
+                        HojaConJarabe Hojascript = Item1.GetComponent<HojaConJarabe>();
+                        StartCoroutine(Hojascript.HojaConJarabeCura());
+                    }
                 }
 
 
+            }
+            else if (Input.GetKeyDown(KeyCode.X))
+            {
+                InvVisible.inv.gameObject.SetActive(false);
+                InvVisible.Visible = false;
+                Battle.PlayerTurn();
             }
         }
     }

@@ -127,7 +127,6 @@ public class Bully1 : MonoBehaviour
             playermove.enabled = true;
             jerry.enabled = true;
             enemies.enabled = true;
-            Destroy(arbustos);
             Destroy(canvas);
             textComponent.gameObject.SetActive(false);
             bully1.enabled = false;

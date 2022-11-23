@@ -4,12 +4,13 @@ using UnityEngine;
 
 public class Megafono : MonoBehaviour
 {
-    public PlayerUnit playerUnit;
-    public EnemyUnit enemyUnit;
+    public Unit playerUnit;
+    public Unit enemyUnit;
     public BattleSystem Battle;
     public GameObject enemyHUD;
     public BattleHUD enemyHUDscript;
     public IsVisible Visible;
+    public ItemHolder Hold;
     
     // Start is called before the first frame update
     void Start()
@@ -24,11 +25,11 @@ public class Megafono : MonoBehaviour
         if (B)
             Battle = B;
         Visible = FindObjectOfType<IsVisible>();
-        Battle = FindObjectOfType<BattleSystem>();
         enemyUnit = Battle.enemyUnit;
         playerUnit = Battle.playerUnit;
         enemyHUD = GameObject.Find("Enemy Stats");
         enemyHUDscript = enemyHUD.GetComponent<BattleHUD>();
+        Hold = FindObjectOfType<ItemHolder>();
         //enemyHUD.SetHUD(enemyUnit);
     }
 
@@ -41,9 +42,29 @@ public class Megafono : MonoBehaviour
         enemyHUDscript.SetHP(enemyUnit.CurrentHP);
         Battle.dialogueText1.text = playerUnit.unitName + " uso el megafono";
         Debug.Log(playerUnit.unitName + " uso el megafono");
-        
-        if (IsDead)
+        if (Hold.Item1 == this.gameObject)
         {
+            Destroy(Hold.Item1);
+            Hold.Item1 = null;
+        }
+        else if (Hold.Item2 == this.gameObject)
+        {
+            Destroy(Hold.Item2);
+            Hold.Item2 = null;
+        }
+        else if (Hold.Item3 == this.gameObject)
+        {
+            Destroy(Hold.Item3);
+            Hold.Item3 = null;
+        }
+        else if (Hold.Item4 == this.gameObject)
+        {
+            Destroy(Hold.Item4);
+            Hold.Item4 = null;
+        }
+
+        if (IsDead)
+        {   
             Battle.state = BattleState.WON;
         }
         else

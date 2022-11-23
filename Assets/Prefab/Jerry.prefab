@@ -93,7 +93,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3045082837756169716}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 36139d6c1cb78bd4f89db3c52de11ec4, type: 3}
   m_Name: 
@@ -104,6 +104,7 @@ MonoBehaviour:
   estaEnElAgua: 0
   audio: {fileID: 8300000, guid: 4ae84905475747c4e8c8192a2b7a118a, type: 3}
   source: {fileID: 9049268738769556897}
+  halcon: {fileID: 6882853274265476954, guid: 2aae95db39c8c7541ae9ddffc20605c5, type: 3}
 --- !u!95 &3045082837756169608
 Animator:
   serializedVersion: 3
@@ -193,14 +194,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   unitName: Jerry
-  unitLevel: 1
   DMG: 0
   MaxHP: 100
   CurrentHP: 100
   MaxVC: 0
   CurrentVC: 0
-  XPValue: 0
-  XPMaxValue: 0
 --- !u!60 &60445212102523218
 PolygonCollider2D:
   m_ObjectHideFlags: 0

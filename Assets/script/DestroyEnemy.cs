@@ -11,6 +11,7 @@ public class DestroyEnemy : MonoBehaviour
         if (GameManager.destruir [0] == false)
         {
             Destroy(GameObject.Find ("Gansochikito"));
+            Destroy(GameObject.Find("Arbustos inicio"));
         }
         //else if (GameManager.destruir [1] == false)
         //{

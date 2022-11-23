@@ -34,8 +34,8 @@ public class Colliderinventario : MonoBehaviour
                     Item = GameObject.Find("megafonocopy");
                     break;
 
-                case "mentita":
-                    Item = GameObject.Find("mentitacopy");
+                case "Hoja con jarabee":
+                    Item = GameObject.Find("Hojaconjarabecopy");
                     break;
             }
         }

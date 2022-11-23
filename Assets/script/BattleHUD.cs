@@ -2,33 +2,21 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 public class BattleHUD : MonoBehaviour
 {
-    public Text nameText;
-    public Text lvlText;
+    public TextMeshProUGUI nameText;
     public Slider HPslider;
     public Slider VocalCordsSlider;
 
 
-    public void SetPlayerHUD(PlayerUnit unit)
+    public void SetHUD(Unit unit)
     {
         nameText.text = unit.unitName;
-        lvlText.text = "Lvl" + unit.unitLevel;
         HPslider.maxValue = unit.MaxHP;
         HPslider.value = unit.CurrentHP;
         VocalCordsSlider.maxValue = unit.MaxVC;
         VocalCordsSlider.value = unit.CurrentVC;
-
-    }
-
-    public void SetEnemyHUD(EnemyUnit unit)
-    {
-        nameText.text = unit.unitName;
-        lvlText.text = "Lvl" + unit.unitLevel;
-        HPslider.maxValue = unit.MaxHP;
-        HPslider.value = unit.CurrentHP;
-        VocalCordsSlider.maxValue = unit.MaxVocalCords;
-        VocalCordsSlider.value = unit.CurrentVocalCords;
 
     }
 

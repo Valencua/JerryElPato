@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 8151771684967972319}
   - component: {fileID: 8151771684967972318}
   - component: {fileID: 8151771684967972305}
+  - component: {fileID: 2682552110666695867}
   m_Layer: 0
   m_Name: rata
   m_TagString: Untagged
@@ -99,7 +100,7 @@ MonoBehaviour:
   playercontroler: {fileID: 0}
   thisAnim: {fileID: 0}
   anim: {fileID: 8151771684967972318}
-  escena: 4
+  escena: 14
   movement: {x: 0, y: 0, z: 0}
   caminando: 1
   inv: {fileID: 0}
@@ -149,3 +150,21 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 183.10922, y: 36}
   m_EdgeRadius: 0
+--- !u!114 &2682552110666695867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8151771684967972307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d622bcbe172ad9e4f98559390a7d4478, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unitName: Ratita
+  DMG: 2
+  MaxHP: 60
+  CurrentHP: 60
+  MaxVC: 0
+  CurrentVC: 0

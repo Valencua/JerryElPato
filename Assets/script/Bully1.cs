@@ -25,7 +25,7 @@ public class Bully1 : MonoBehaviour
     void Start()
     {
         playermove.enabled = false;
-        textComponent.text = string.Empty;
+        if(textComponent) textComponent.text = string.Empty;
         InicioDiálogo();
     }
 

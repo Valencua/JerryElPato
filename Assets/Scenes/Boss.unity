@@ -1053,7 +1053,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.37625003, y: 0.1975}
   m_AnchorMax: {x: 0.6237501, y: 0.8025}
-  m_AnchoredPosition: {x: 0.000011444092, y: -0.0000038146973}
+  m_AnchoredPosition: {x: 0.000015258789, y: 0}
   m_SizeDelta: {x: -0.31118774, y: -0.32565308}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &556750602
@@ -7494,6 +7494,11 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 114585132846330784, guid: 7d8ba4ff15560554788f2b0a02b8954a,
+        type: 3}
+      propertyPath: CurrentHP
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -9909,7 +9914,31 @@ PrefabInstance:
     - target: {fileID: 3013380708154577932, guid: 372ce5c17eaab8b478574190280eb9fa,
         type: 3}
       propertyPath: m_Name
-      value: alcon prototipo
+      value: Halcon prototipo
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 372ce5c17eaab8b478574190280eb9fa, type: 3}
+--- !u!1 &3013380707851068768 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3013380708154577932, guid: 372ce5c17eaab8b478574190280eb9fa,
+    type: 3}
+  m_PrefabInstance: {fileID: 3013380707851068767}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3013380707851068769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3013380707851068768}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d622bcbe172ad9e4f98559390a7d4478, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unitName: Halcon
+  DMG: 15
+  MaxHP: 200
+  CurrentHP: 200
+  MaxVC: 0
+  CurrentVC: 0

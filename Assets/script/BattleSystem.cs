@@ -11,11 +11,8 @@ public class BattleSystem : MonoBehaviour
     public GameObject playerPrefab;
     public GameObject enemyPrefab;
 
-    public Transform playerSpawn;
-    public Transform enemySpawn;
-
-    public PlayerUnit playerUnit;
-    public EnemyUnit enemyUnit;
+    public Unit playerUnit;
+    public Unit enemyUnit;
 
     public BattleHUD playerHUD;
     public BattleHUD enemyHUD;
@@ -37,12 +34,11 @@ public class BattleSystem : MonoBehaviour
     public int escenaCiudad;
     public int EscenaLoss;
 
-    BaseStats Base;
+    public bool interactable;
 
     // Start is called before the first frame update
     void Start()
     {
-
         var C = FindObjectOfType<CanvasInv>();
         if (C)
         {
@@ -70,22 +66,16 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator SetupBattle()
     {
-        playerPrefab = GameObject.Find("Jerry");
-        enemyPrefab = GameObject.FindGameObjectWithTag("Enemigo");
 
-        GameObject PlayerGO;
-        GameObject EnemyGO;
+        playerUnit = playerPrefab.GetComponent<Unit>();
 
-        PlayerGO = Instantiate(playerPrefab, playerSpawn);
-        playerUnit = PlayerGO.GetComponent<PlayerUnit>();
-
-        EnemyGO = Instantiate(enemyPrefab, enemySpawn);
-        enemyUnit = EnemyGO.GetComponent<EnemyUnit>();
+        enemyUnit = enemyPrefab.GetComponent<Unit>();
 
         dialogueText1.text = enemyUnit.unitName + " se acerca no sospechosamente";
+        Debug.Log("Llegó");
 
-        playerHUD.SetPlayerHUD(playerUnit);
-        enemyHUD.SetEnemyHUD(enemyUnit);
+        playerHUD.SetHUD(playerUnit);
+        enemyHUD.SetHUD(enemyUnit);
 
         yield return new WaitForSeconds(2f);
 
@@ -98,14 +88,6 @@ public class BattleSystem : MonoBehaviour
         if (state == BattleState.WON)
         {
             dialogueText1.text = "Ganaste la batalla";
-            if (GameManager.destruir[0] == true)
-            {
-                Base.AddXP(30);
-            }
-            else
-            {
-                Base.AddXP(enemyUnit.XPValue);
-            }
         }
         else if (state == BattleState.LOST)
         {
@@ -154,7 +136,7 @@ public class BattleSystem : MonoBehaviour
 
         yield return new WaitForSeconds(1f);
 
-        bool isDead = playerUnit.TakeDamage(enemyUnit.damage);
+        bool isDead = playerUnit.TakeDamage(enemyUnit.DMG);
 
         playerHUD.SetHP(playerUnit.CurrentHP);
 
@@ -174,7 +156,7 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerHeal()
     {
-        playerUnit.Heal(playerUnit.DMG + playerUnit.unitLevel);
+        playerUnit.Heal(playerUnit.DMG + 30);
         enemyUnit.TakeDamage(playerUnit.MaxVC / 20);
 
         playerHUD.SetVC(playerUnit.CurrentVC);
@@ -398,10 +380,11 @@ public class BattleSystem : MonoBehaviour
         StartCoroutine(EnemyTurn());
     }
 
-    void PlayerTurn()
+    public void PlayerTurn()
     {
         panel1.SetActive(false);
         panel2.SetActive(true);
+        panel3.SetActive(false);
         dialogueText2.text = "Qué hará " + playerUnit.unitName;
     }
 
@@ -412,6 +395,7 @@ public class BattleSystem : MonoBehaviour
         panel2.SetActive(false);
         panel3.SetActive(true);
         dialogueText3.text = "Qué hará " + playerUnit.unitName;
+        interactable = true;
     }
 
     public void OnHealButton()
@@ -472,6 +456,18 @@ public class BattleSystem : MonoBehaviour
             Visible.Visible = true;
             panel2.SetActive(false);
             Inv.InvCombate();
+        }
+    }
+
+    private void Update()
+    {
+        if (interactable == true)
+        {
+            if(Input.GetKeyDown(KeyCode.X))
+            {
+                PlayerTurn();
+                interactable = false;
+            }
         }
     }
 

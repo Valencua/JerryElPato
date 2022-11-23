@@ -8876,11 +8876,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc2db175d8da0d94d89606ee761d6593, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  HP: 0
-  VC: 0
+  HP: 100
+  VC: 120
   XP: 0
-  DMG: 0
-  LV: 0
+  DMG: 10
+  LV: 1
   CurrentXP: 0
 --- !u!4 &169152439
 Transform:
@@ -783540,7 +783540,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &549790815
 Transform:
   m_ObjectHideFlags: 0
@@ -798615,6 +798615,7 @@ MonoBehaviour:
   enemyHUD: {fileID: 0}
   enemyHUDscript: {fileID: 0}
   Visible: {fileID: 0}
+  Hold: {fileID: 0}
 --- !u!58 &808891590
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -822814,8 +822815,8 @@ GameObject:
   - component: {fileID: 1217662547}
   - component: {fileID: 1217662546}
   m_Layer: 0
-  m_Name: Hoja con jarabee (1)
-  m_TagString: Untagged
+  m_Name: Hoja con jarabee
+  m_TagString: Item
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -828211,7 +828212,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1323349256
 Transform:
   m_ObjectHideFlags: 0
@@ -829984,12 +829985,12 @@ PrefabInstance:
     - target: {fileID: 8151771684967972305, guid: 17058e1c82965764ba5fd1dd94793e6a,
         type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 64
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 8151771684967972305, guid: 17058e1c82965764ba5fd1dd94793e6a,
         type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 36
+      value: 70
       objectReference: {fileID: 0}
     - target: {fileID: 8151771684967972307, guid: 17058e1c82965764ba5fd1dd94793e6a,
         type: 3}
@@ -840153,9 +840154,10 @@ GameObject:
   - component: {fileID: 1487054847}
   - component: {fileID: 1487054846}
   - component: {fileID: 1487054845}
+  - component: {fileID: 1487054848}
   m_Layer: 0
   m_Name: Hojaconjarabecopy
-  m_TagString: Untagged
+  m_TagString: Item
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -840238,6 +840240,24 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1487054848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1487054844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b203d20d5266bac468d864e6ffcf2174, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerUnit: {fileID: 0}
+  Battle: {fileID: 0}
+  Visible: {fileID: 0}
+  Hold: {fileID: 0}
+  playerHUD: {fileID: 0}
+  playerHUDscript: {fileID: 0}
 --- !u!1 &1492197948
 GameObject:
   m_ObjectHideFlags: 0
@@ -841362,12 +841382,12 @@ PrefabInstance:
     - target: {fileID: 8151771684967972305, guid: 17058e1c82965764ba5fd1dd94793e6a,
         type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 64
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 8151771684967972305, guid: 17058e1c82965764ba5fd1dd94793e6a,
         type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 36
+      value: 70
       objectReference: {fileID: 0}
     - target: {fileID: 8151771684967972307, guid: 17058e1c82965764ba5fd1dd94793e6a,
         type: 3}
@@ -842292,7 +842312,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1532411905
 Transform:
   m_ObjectHideFlags: 0
@@ -851872,7 +851892,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1702283488
 Transform:
   m_ObjectHideFlags: 0
@@ -859522,6 +859542,7 @@ MonoBehaviour:
   enemyHUD: {fileID: 0}
   enemyHUDscript: {fileID: 0}
   Visible: {fileID: 0}
+  Hold: {fileID: 0}
 --- !u!114 &1825966508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -878008,12 +878029,12 @@ PrefabInstance:
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 699
+      value: 1893
       objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 992
+      value: 813
       objectReference: {fileID: 0}
     - target: {fileID: 3045082837756169609, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}

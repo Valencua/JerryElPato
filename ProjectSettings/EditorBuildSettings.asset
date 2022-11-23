@@ -18,7 +18,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Perdiste.unity
     guid: f40557fd610a0b040bdbdf1c5784f6bb
   - enabled: 1
-    path: Assets/Scenes/Combate.unity
+    path: Assets/Scenes/Combate gansitos 1.unity
     guid: 2a4b4af0648e0484ab5867d2c20358b5
   - enabled: 1
     path: "Assets/Scenes/Men\xFA.unity"
@@ -42,9 +42,12 @@ EditorBuildSettings:
     path: Assets/Scenes/Boss.unity
     guid: 1fc9e814bba36504fa90f66de38d4131
   - enabled: 1
+    path: Assets/Scenes/Final 1.unity
+    guid: c61cf26e25533884ea96cbdda863eb05
+  - enabled: 1
     path: Assets/Scenes/Final 2.unity
     guid: c06f3a5ede0ac264092ef689d4e3a978
   - enabled: 1
-    path: Assets/Scenes/Final 1.unity
-    guid: c61cf26e25533884ea96cbdda863eb05
+    path: Assets/Scenes/Combate rata.unity
+    guid: 20d94041360527b438478a6b2115eb7c
   m_configObjects: {}

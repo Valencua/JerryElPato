@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 611265624583653904}
   - component: {fileID: 7098429572323049166}
   - component: {fileID: 6303739845325323158}
+  - component: {fileID: 114246799441114582}
   m_Layer: 0
   m_Name: Cotorra
   m_TagString: Untagged
@@ -151,3 +152,21 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 22, y: 153.4049}
   m_EdgeRadius: 0
+--- !u!114 &114246799441114582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 336074017721334940}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d622bcbe172ad9e4f98559390a7d4478, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  unitName: Cotorra
+  DMG: 6
+  MaxHP: 100
+  CurrentHP: 100
+  MaxVC: 0
+  CurrentVC: 0

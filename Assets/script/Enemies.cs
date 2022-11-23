@@ -51,8 +51,23 @@ public class Enemies : MonoBehaviour
             else
             {
                 Debug.Log("Ya");
-                DontDestroyOnLoad(GameObject.Find("Jerry"));
-                DontDestroyOnLoad(gameObject);
+                DontDestroyOnLoad(GameObject.Find("CanvasInv"));
+                if (Hold.Item1 == true)
+                {
+                    DontDestroyOnLoad(Hold.Item1);
+                    if (Hold.Item2 == true)
+                    {
+                        DontDestroyOnLoad(Hold.Item2);
+                        if (Hold.Item3 == true)
+                        {
+                            DontDestroyOnLoad(Hold.Item3);
+                            if (Hold.Item4 == true)
+                            {
+                                DontDestroyOnLoad(Hold.Item4);
+                            }
+                        }
+                    }
+                }
                 SceneManager.LoadScene(escena);
             }
         }

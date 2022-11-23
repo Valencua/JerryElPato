@@ -93,7 +93,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3045082837756169716}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 36139d6c1cb78bd4f89db3c52de11ec4, type: 3}
   m_Name: 
@@ -193,14 +193,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   unitName: Jerry
-  unitLevel: 1
   DMG: 0
   MaxHP: 100
   CurrentHP: 100
   MaxVC: 0
   CurrentVC: 0
-  XPValue: 0
-  XPMaxValue: 0
 --- !u!60 &60445212102523218
 PolygonCollider2D:
   m_ObjectHideFlags: 0

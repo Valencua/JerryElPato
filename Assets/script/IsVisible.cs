@@ -23,15 +23,22 @@ public class IsVisible : MonoBehaviour
         {
             inv.gameObject.SetActive(!inv.gameObject.activeInHierarchy);
             Visible = !Visible;
+            Movement();
         }
-        if (Visible == true)
-        {
-            Stop.enabled = false;
-        }
-        else if (Visible == false)
-        {
-            Stop.enabled = true;
-        }
+    }
 
+    void Movement()
+    {
+        if(Stop == true)
+        {
+            if (Visible == true)
+            {
+                Stop.enabled = false;
+            }
+            else if (Visible == false)
+            {
+                Stop.enabled = true;
+            }
+        }
     }
 }

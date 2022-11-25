@@ -197,7 +197,7 @@ MonoBehaviour:
   DMG: 0
   MaxHP: 100
   CurrentHP: 100
-  MaxVC: 0
+  MaxVC: 120
   CurrentVC: 0
 --- !u!60 &60445212102523218
 PolygonCollider2D:

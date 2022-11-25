@@ -20,6 +20,8 @@ public class Enemies : MonoBehaviour
     public int caminando;
     public CanvasInv inv;
     public ItemHolder Hold;
+    public LastLocation posicion;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -68,6 +70,7 @@ public class Enemies : MonoBehaviour
                         }
                     }
                 }
+                posicion.Locate();
                 SceneManager.LoadScene(escena);
             }
         }

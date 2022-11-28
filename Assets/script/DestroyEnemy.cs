@@ -5,15 +5,16 @@ using UnityEngine;
 public class DestroyEnemy : MonoBehaviour
 {
     GameManager Enemigo;
-    Enemies ganso;
+    Gansos ganso;
+
 
     private void Start()
     {
-        ganso = GameObject.Find("Gansochikito").GetComponent<Enemies>();
+        ganso = GameObject.Find("EventSystem").GetComponent<Gansos>();
 
         if (GameManager.destruir [0] == false)
         {
-            Destroy(ganso);
+            //ganso.movimiento = true;
             Destroy(GameObject.Find ("Gansochikito"));
             Destroy(GameObject.Find("Arbustos inicio"));
             GameObject.Find("Jerry").transform.position = LastLocation.lastPosition;

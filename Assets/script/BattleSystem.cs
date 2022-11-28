@@ -77,6 +77,8 @@ public class BattleSystem : MonoBehaviour
         playerHUD.SetHUD(playerUnit);
         enemyHUD.SetHUD(enemyUnit);
 
+        Debug.Log("funca");
+
         yield return new WaitForSeconds(2f);
 
         state = BattleState.PLAYERTURN;
@@ -135,6 +137,8 @@ public class BattleSystem : MonoBehaviour
         dialogueText1.text = enemyUnit.unitName + " esta atacando";
 
         yield return new WaitForSeconds(1f);
+
+        Debug.Log("llegó");
 
         bool isDead = playerUnit.TakeDamage(enemyUnit.DMG);
 
@@ -455,6 +459,7 @@ public class BattleSystem : MonoBehaviour
             Visible.inv.gameObject.SetActive(true);
             Visible.Visible = true;
             panel2.SetActive(false);
+            interactable = true;
             Inv.InvCombate();
         }
     }

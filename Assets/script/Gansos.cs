@@ -9,7 +9,7 @@ public class Gansos : MonoBehaviour
     public PlayerControler playermove;
     public Bully1 bully1;
     public Animator gansos;
-    private bool movimiento = true;
+    public bool movimiento = true;
     // Start is called before the first frame update
     void Start()
     {
@@ -32,6 +32,7 @@ public class Gansos : MonoBehaviour
             gansos.SetBool("atacando", true);
             canvas.SetActive(true);
             playermove.enabled = false;
+            Debug.Log("Nope");
             bully1.enabled = true;
         }
     }

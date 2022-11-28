@@ -16,7 +16,6 @@ public class Bully1 : MonoBehaviour
     public GameObject miniaturaGc;
     public GameObject miniaturaGb;
     private int index;
-    public GameObject arbustos;
     public Enemies enemies;
     public GameObject canvas;
     public Animator jerry;
@@ -26,6 +25,7 @@ public class Bully1 : MonoBehaviour
     {
         playermove.enabled = false;
         if(textComponent) textComponent.text = string.Empty;
+        Debug.Log("porq estamos aca");
         InicioDiálogo();
     }
 

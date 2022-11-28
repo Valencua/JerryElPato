@@ -802358,7 +802358,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 872132453}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 572, y: 565, z: 0}
+  m_LocalPosition: {x: 317, y: 651, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
@@ -802393,7 +802393,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 872132453}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bcd2b70350cd4c644b03ed40cc9e5eff, type: 3}
   m_Name: 
@@ -802404,6 +802404,7 @@ MonoBehaviour:
     type: 3}
   bully1: {fileID: 6667857393553608899}
   gansos: {fileID: 6667857393553608898}
+  movimiento: 1
 --- !u!60 &872132459
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -878726,7 +878727,7 @@ PrefabInstance:
     - target: {fileID: 6667857393301534888, guid: a70b84241d4341b4d98810c43af5fc3e,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 569
+      value: 648
       objectReference: {fileID: 0}
     - target: {fileID: 6667857393301534888, guid: a70b84241d4341b4d98810c43af5fc3e,
         type: 3}
@@ -878851,6 +878852,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 85a806e6e07239d488f68789ad0bc850, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &6667857393553608900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6667857393553608896}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcd2b70350cd4c644b03ed40cc9e5eff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  jerry: {fileID: 1588742336}
+  canvas: {fileID: 32059376}
+  playermove: {fileID: 1588742337}
+  bully1: {fileID: 6667857393553608899}
+  gansos: {fileID: 6667857393553608898}
+  movimiento: 1
 --- !u!114 &6667857393553608902 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5230823776318850744, guid: a70b84241d4341b4d98810c43af5fc3e,

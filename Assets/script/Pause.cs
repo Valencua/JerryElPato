@@ -65,7 +65,6 @@ public class Pause : MonoBehaviour
         }
         if (SeVe2 == false)
         {
-            Debug.Log("Nosedeberíaver");
             infoint.SetActive(false);
         }
         if (SeVe == false && halcon.dentro == false)

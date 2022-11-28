@@ -42,26 +42,6 @@ public class Megafono : MonoBehaviour
         enemyHUDscript.SetHP(enemyUnit.CurrentHP);
         Battle.dialogueText1.text = playerUnit.unitName + " uso el megafono";
         Debug.Log(playerUnit.unitName + " uso el megafono");
-        if (Hold.Item1 == this.gameObject)
-        {
-            Destroy(Hold.Item1);
-            Hold.Item1 = null;
-        }
-        else if (Hold.Item2 == this.gameObject)
-        {
-            Destroy(Hold.Item2);
-            Hold.Item2 = null;
-        }
-        else if (Hold.Item3 == this.gameObject)
-        {
-            Destroy(Hold.Item3);
-            Hold.Item3 = null;
-        }
-        else if (Hold.Item4 == this.gameObject)
-        {
-            Destroy(Hold.Item4);
-            Hold.Item4 = null;
-        }
 
         if (IsDead)
         {   

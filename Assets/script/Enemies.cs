@@ -20,6 +20,8 @@ public class Enemies : MonoBehaviour
     public int caminando;
     public CanvasInv inv;
     public ItemHolder Hold;
+    public LastLocation posicion;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -27,6 +29,7 @@ public class Enemies : MonoBehaviour
         inv = FindObjectOfType<CanvasInv>();
         anim.SetBool("Caminando", false);
         target = GameObject.Find("Jerry").transform;
+        posicion = GameObject.Find("Location").GetComponent<LastLocation>();
     }
     void OnTriggerStay2D(Collider2D collision)
     {
@@ -68,6 +71,7 @@ public class Enemies : MonoBehaviour
                         }
                     }
                 }
+                posicion.Locate();
                 SceneManager.LoadScene(escena);
             }
         }

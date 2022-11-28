@@ -381,7 +381,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b6bae8c710b40d4489f63ea1818ca39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Mega: {fileID: 0}
+  Item1: {fileID: 0}
+  Item2: {fileID: 0}
+  Item3: {fileID: 0}
+  Item4: {fileID: 0}
   collision: {fileID: 0}
 --- !u!1 &7842862327915305136
 GameObject:
@@ -445,7 +448,10 @@ MonoBehaviour:
   Slot2: {fileID: 4517274204956519359}
   Slot3: {fileID: 2316101664474181584}
   Slot4: {fileID: 7500418245190881230}
-  Mega: {fileID: 0}
+  Item1: {fileID: 0}
+  Item2: {fileID: 0}
+  Item3: {fileID: 0}
+  Item4: {fileID: 0}
   hold: {fileID: 0}
   collision: {fileID: 0}
 --- !u!1 &7931544726096310899

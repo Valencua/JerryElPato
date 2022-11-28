@@ -25,7 +25,7 @@ public class Bully1 : MonoBehaviour
     void Start()
     {
         playermove.enabled = false;
-        textComponent.text = string.Empty;
+        if(textComponent) textComponent.text = string.Empty;
         InicioDiálogo();
     }
 
@@ -128,8 +128,7 @@ public class Bully1 : MonoBehaviour
             jerry.enabled = true;
             enemies.enabled = true;
             Destroy(canvas);
-            textComponent.gameObject.SetActive(false);
-            bully1.enabled = false;
+            Destroy(bully1);
         }
     }
 }

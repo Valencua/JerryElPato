@@ -5,12 +5,27 @@ using UnityEngine;
 public class LastLocation : MonoBehaviour
 {
     public static Vector3 lastPosition;
+    public static LastLocation instance;
 
 
     // Start is called before the first frame update
     void Start()
     {
-        DontDestroyOnLoad(this.gameObject);
+     
+    }
+
+    private void Awake()
+    {
+        DontDestroyOnLoad(gameObject);
+        if (instance = null)
+        {
+            instance = this;
+        }
+        else
+        {
+            Destroy(instance.gameObject);
+        }
+
     }
 
     // Update is called once per frame

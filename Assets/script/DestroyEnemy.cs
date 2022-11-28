@@ -12,6 +12,7 @@ public class DestroyEnemy : MonoBehaviour
         {
             Destroy(GameObject.Find ("Gansochikito"));
             Destroy(GameObject.Find("Arbustos inicio"));
+            GameObject.Find("Jerry").transform.position = LastLocation.lastPosition;
         }
         //else if (GameManager.destruir [1] == false)
         //{

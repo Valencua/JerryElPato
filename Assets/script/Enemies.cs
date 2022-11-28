@@ -29,6 +29,7 @@ public class Enemies : MonoBehaviour
         inv = FindObjectOfType<CanvasInv>();
         anim.SetBool("Caminando", false);
         target = GameObject.Find("Jerry").transform;
+        posicion = GameObject.Find("Location").GetComponent<LastLocation>();
     }
     void OnTriggerStay2D(Collider2D collision)
     {

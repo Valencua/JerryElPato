@@ -379,7 +379,7 @@ PrefabInstance:
     - target: {fileID: 3045082837756169716, guid: 7d8ba4ff15560554788f2b0a02b8954a,
         type: 3}
       propertyPath: m_Name
-      value: Jerry
+      value: JerryC
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7d8ba4ff15560554788f2b0a02b8954a, type: 3}
@@ -653,7 +653,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1bdabcb8987824b4ca955793165bcadd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Bully: {fileID: 0}
 --- !u!1 &385337826
 GameObject:
   m_ObjectHideFlags: 0
@@ -4058,6 +4057,12 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1447759048}
   m_CullTransparentMesh: 0
+--- !u!1 &1462766928 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3045082837756169716, guid: 7d8ba4ff15560554788f2b0a02b8954a,
+    type: 3}
+  m_PrefabInstance: {fileID: 40456616}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1514753973
 GameObject:
   m_ObjectHideFlags: 0
@@ -5136,8 +5141,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea10f5a701869144da496675dcf1ba5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerPrefab: {fileID: 3045082837756169716, guid: 7d8ba4ff15560554788f2b0a02b8954a,
-    type: 3}
+  playerPrefab: {fileID: 1462766928}
   enemyPrefab: {fileID: 1327818876}
   playerUnit: {fileID: 0}
   enemyUnit: {fileID: 0}
